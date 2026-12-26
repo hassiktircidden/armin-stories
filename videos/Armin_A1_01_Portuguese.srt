@@ -1,5 +1,5 @@
 1
-00:00:00,600 --> 00:00:03,219
+00:00:00,600 --> 00:00:03,218
 O Armin abre a mala.
 
 2
@@ -7,15 +7,15 @@ O Armin abre a mala.
 O quê? Sapatos vermelhos grandes? Um nariz vermelho? Uma galinha?
 
 3
-00:00:08,314 --> 00:00:10,540
+00:00:08,314 --> 00:00:10,539
 Esta não é a minha mala!
 
 4
-00:00:10,740 --> 00:00:16,244
+00:00:10,740 --> 00:00:16,243
 A mala dele está com outra pessoa. E o ônibus sai em vinte minutos!
 
 5
-00:00:19,244 --> 00:00:22,427
+00:00:19,243 --> 00:00:22,426
 Este é o Armin. Ele é da Turquia.
 
 6
@@ -23,11 +23,11 @@ Este é o Armin. Ele é da Turquia.
 Hoje é o primeiro dia dele numa escola nova. Ele é o novo professor.
 
 7
-00:00:27,806 --> 00:00:33,805
+00:00:27,806 --> 00:00:33,804
 Meu computador está na minha mala. Minhas aulas estão na minha mala. Ah, não!
 
 8
-00:00:34,005 --> 00:00:38,309
+00:00:34,005 --> 00:00:38,308
 São duas e quarenta. O ônibus sai às três.
 
 9
@@ -35,7 +35,7 @@ São duas e quarenta. O ônibus sai às três.
 O Armin olha para a mala. Não há nenhum nome.
 
 10
-00:00:42,375 --> 00:00:44,629
+00:00:42,375 --> 00:00:44,628
 Mas há dez adesivos.
 
 11
@@ -47,7 +47,7 @@ Japão.
 Brasil.
 
 13
-00:00:47,562 --> 00:00:48,834
+00:00:47,561 --> 00:00:48,834
 Canadá.
 
 14
@@ -55,19 +55,19 @@ Canadá.
 Itália.
 
 15
-00:00:50,154 --> 00:00:51,741
+00:00:50,154 --> 00:00:51,740
 México.
 
 16
-00:00:51,791 --> 00:00:53,099
+00:00:51,790 --> 00:00:53,099
 Polônia.
 
 17
-00:00:53,149 --> 00:00:54,436
+00:00:53,149 --> 00:00:54,435
 Espanha.
 
 18
-00:00:54,486 --> 00:00:55,824
+00:00:54,485 --> 00:00:55,824
 Tailândia.
 
 19
@@ -75,19 +75,19 @@ Tailândia.
 O Reino Unido.
 
 20
-00:00:57,492 --> 00:00:59,302
+00:00:57,491 --> 00:00:59,301
 Os Estados Unidos.
 
 21
-00:00:59,502 --> 00:01:03,355
+00:00:59,502 --> 00:01:03,354
 Dez países! Hmm. De onde você é, palhaço?
 
 22
-00:01:03,555 --> 00:01:06,871
+00:01:03,554 --> 00:01:06,870
 De onde é o palhaço? O que você acha?
 
 23
-00:01:08,871 --> 00:01:11,997
+00:01:08,870 --> 00:01:11,996
 Uma mulher jovem tem uma mala preta.
 
 24
@@ -95,15 +95,15 @@ Uma mulher jovem tem uma mala preta.
 Com licença! Olá. Eu sou o Armin.
 
 25
-00:01:15,293 --> 00:01:18,297
+00:01:15,293 --> 00:01:18,296
 Oi, Armin. Eu sou a Yuki. Você está bem?
 
 26
-00:01:18,497 --> 00:01:21,426
+00:01:18,496 --> 00:01:21,426
 Não! Você é um palhaço?
 
 27
-00:01:22,326 --> 00:01:25,262
+00:01:22,325 --> 00:01:25,262
 Um palhaço? Não! Eu sou estudante.
 
 28
@@ -111,15 +111,15 @@ Um palhaço? Não! Eu sou estudante.
 Ah! Desculpe. De onde você é?
 
 29
-00:01:28,695 --> 00:01:31,051
+00:01:28,694 --> 00:01:31,051
 Eu sou do Japão. E você?
 
 30
-00:01:31,251 --> 00:01:34,732
+00:01:31,251 --> 00:01:34,731
 Eu sou da Turquia. Esta é a minha mala?
 
 31
-00:01:34,932 --> 00:01:39,494
+00:01:34,932 --> 00:01:39,493
 Não, é a minha mala. Mas olhe! Aquele homem também tem uma mala preta.
 
 32
@@ -131,43 +131,43 @@ O homem é muito alto. É muito grande. E não está feliz.
 Com licença. O senhor é do Canadá?
 
 34
-00:01:48,704 --> 00:01:49,900
+00:01:48,703 --> 00:01:49,900
 Não.
 
 35
-00:01:50,100 --> 00:01:52,499
+00:01:50,099 --> 00:01:52,498
 O senhor é dos Estados Unidos?
 
 36
-00:01:52,699 --> 00:01:55,753
+00:01:52,698 --> 00:01:55,753
 Não. Eu sou da Polônia.
 
 37
-00:01:55,953 --> 00:02:00,464
+00:01:55,953 --> 00:02:00,463
 Polônia! A Polônia está na mala! O senhor é um palhaço?
 
 38
-00:02:02,064 --> 00:02:04,266
+00:02:02,063 --> 00:02:04,266
 Eu, um palhaço?
 
 39
-00:02:04,466 --> 00:02:08,887
+00:02:04,465 --> 00:02:08,887
 O homem abre a mala dele. É o computador do Armin?
 
 40
-00:02:09,987 --> 00:02:13,335
+00:02:09,986 --> 00:02:13,335
 Não. É queijo. Muito queijo.
 
 41
-00:02:13,535 --> 00:02:17,767
+00:02:13,534 --> 00:02:17,766
 Eu sou o Adam. Sou cozinheiro. Você não é cozinheiro. E eu não sou um palhaço!
 
 42
-00:02:17,967 --> 00:02:20,302
+00:02:17,967 --> 00:02:20,301
 Mil desculpas.
 
 43
-00:02:20,702 --> 00:02:25,981
+00:02:20,701 --> 00:02:25,980
 São duas e cinquenta e cinco. O Armin corre para o balcão de informações.
 
 44
@@ -175,7 +175,7 @@ São duas e cinquenta e cinco. O Armin corre para o balcão de informações.
 Socorro! Eu sou o Armin. Sou da Turquia. Perdi minha mala e estou atrasado!
 
 45
-00:02:31,915 --> 00:02:36,629
+00:02:31,914 --> 00:02:36,628
 Olá, Armin. Eu sou a Ana. Sou do Brasil. Sua mala é preta?
 
 46
@@ -187,15 +187,15 @@ Sim! Sim! Onde ela está?
 Está com uma senhora. Ela está num ônibus.
 
 48
-00:02:42,701 --> 00:02:44,966
+00:02:42,700 --> 00:02:44,966
 Num ônibus? Que ônibus?
 
 49
-00:02:45,766 --> 00:02:48,285
+00:02:45,765 --> 00:02:48,284
 O seu ônibus! Corra, Armin!
 
 50
-00:02:48,685 --> 00:02:50,464
+00:02:48,685 --> 00:02:50,463
 Duas e cinquenta e oito.
 
 51
@@ -203,23 +203,23 @@ Duas e cinquenta e oito.
 Duas e cinquenta e nove.
 
 52
-00:02:52,617 --> 00:02:55,924
+00:02:52,616 --> 00:02:55,924
 Três horas. As portas do ônibus se fecham.
 
 53
-00:02:56,124 --> 00:02:58,283
+00:02:56,123 --> 00:02:58,282
 Pare! Por favor, pare!
 
 54
-00:03:00,083 --> 00:03:01,990
+00:03:00,082 --> 00:03:01,990
 O ônibus para.
 
 55
-00:03:02,390 --> 00:03:06,231
+00:03:02,389 --> 00:03:06,230
 O Armin está no ônibus. Todos olham para ele.
 
 56
-00:03:06,281 --> 00:03:10,522
+00:03:06,281 --> 00:03:10,521
 Uma senhora também está no ônibus. Ela não está feliz.
 
 57
@@ -227,19 +227,19 @@ Uma senhora também está no ônibus. Ela não está feliz.
 A mala do Armin está ao lado dela.
 
 58
-00:03:13,099 --> 00:03:16,365
+00:03:13,098 --> 00:03:16,365
 Com licença. A senhora é da Espanha?
 
 59
-00:03:16,565 --> 00:03:18,561
+00:03:16,564 --> 00:03:18,561
 Não.
 
 60
-00:03:18,761 --> 00:03:21,117
+00:03:18,760 --> 00:03:21,116
 A senhora é do México?
 
 61
-00:03:21,317 --> 00:03:24,093
+00:03:21,317 --> 00:03:24,092
 Não. Eu sou da Argentina.
 
 62
@@ -247,15 +247,15 @@ Não. Eu sou da Argentina.
 Argentina? Mas a Argentina não está na mala!
 
 63
-00:03:29,464 --> 00:03:33,033
+00:03:29,463 --> 00:03:33,032
 Claro que não. A Argentina é a minha casa!
 
 64
-00:03:33,233 --> 00:03:35,326
+00:03:33,233 --> 00:03:35,325
 Então, a senhora é palhaça?
 
 65
-00:03:36,526 --> 00:03:41,404
+00:03:36,526 --> 00:03:41,403
 O ônibus está em silêncio. A mulher pega o nariz vermelho.
 
 66
@@ -263,23 +263,23 @@ O ônibus está em silêncio. A mulher pega o nariz vermelho.
 Sim, eu sou!
 
 67
-00:03:46,374 --> 00:03:49,868
+00:03:46,373 --> 00:03:49,867
 Todos riem. O Armin também ri.
 
 68
-00:03:50,068 --> 00:03:53,624
+00:03:50,068 --> 00:03:53,623
 Eu sou a Rosa. E você é o Armin. Você é da Turquia.
 
 69
-00:03:53,674 --> 00:03:56,119
+00:03:53,674 --> 00:03:56,118
 E você é o novo professor!
 
 70
-00:03:56,319 --> 00:03:59,156
+00:03:56,318 --> 00:03:59,156
 Sim, eu sou. Mas quem é a senhora?
 
 71
-00:04:00,156 --> 00:04:05,321
+00:04:00,156 --> 00:04:05,320
 Aos domingos eu sou palhaça. Mas hoje é segunda-feira. Hoje eu sou sua chefe!
 
 72
@@ -287,19 +287,19 @@ Aos domingos eu sou palhaça. Mas hoje é segunda-feira. Hoje eu sou sua chefe!
 Ah, não.
 
 73
-00:04:08,351 --> 00:04:14,007
+00:04:08,350 --> 00:04:14,007
 Falta um país na minha mala. Agora não falta mais. Turquia! Bem-vindo, Armin.
 
 74
-00:04:14,407 --> 00:04:18,851
+00:04:14,407 --> 00:04:18,850
 Hora do quiz! Pergunta um. De onde é a Rosa?
 
 75
-00:04:23,001 --> 00:04:25,200
+00:04:23,000 --> 00:04:25,199
 Ela é da Argentina!
 
 76
-00:04:25,400 --> 00:04:29,487
+00:04:25,399 --> 00:04:29,487
 Pergunta dois. Você é do Japão? Sim, ...
 
 77
@@ -307,18 +307,18 @@ Pergunta dois. Você é do Japão? Sim, ...
 Yes, I am! (Sim, eu sou!)
 
 78
-00:04:35,533 --> 00:04:38,868
+00:04:35,533 --> 00:04:38,867
 Pergunta três. Que palavra falta?
 
 79
-00:04:43,018 --> 00:04:44,824
+00:04:43,017 --> 00:04:44,824
 Where are you from? (De onde você é?)
 
 80
-00:04:45,224 --> 00:04:49,194
+00:04:45,223 --> 00:04:49,194
 E você? De onde você é? Conte nos comentários!
 
 81
-00:04:49,244 --> 00:04:54,717
+00:04:49,244 --> 00:04:54,716
 No próximo episódio: o Armin está na nova escola. Mas quem é o professor?
 

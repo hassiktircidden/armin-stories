@@ -9,4 +9,4 @@ def w(l,T):
             e=min(s['t1']+.5,S[i+1]['t0']-.05 if i+1<len(S) else 1e9);o.write(f"{i+1}\n{f(s['t0'])} --> {f(e)}\n{T[i].strip()}\n\n")
 w('English',[s['text'] for s in S])
 L=open('tr.txt',encoding='utf-8').read().strip().split('\n')
-for a,b in zip(L[::2],L[1::2]): w(dict(tr='Turkish',es='Spanish',pt='Portuguese')[a],b.split('|'))
+for a,b in zip(L[::2],L[1::2]): w(dict(tr='Turkish',es='Spanish',pt='Portuguese',ar='Arabic',id='Indonesian')[a],b.split('|'))

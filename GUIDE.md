@@ -4,7 +4,7 @@ YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool bran
 One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
 
 ## What every episode must be
-- Global audience. Everything on screen, title and description in English. Subtitles in English, Turkish, Spanish, Portuguese.
+- Global audience. Everything on screen, title and description in English. Subtitles in English, Turkish, Spanish, Portuguese, Arabic, Indonesian. Title and description translated into the last five.
 - Original story. Do not copy text from any book, film or other channel, and no known characters. Never name a textbook.
 - 5 to 6 minutes, about 520 to 620 words at the level in PLAN.md, short sentences, slow voice (speeds in tts.py stay as they are; the owner likes the voices).
 - The problem starts in the first 10 seconds. A real goal, a deadline or a secret, at least one setback, and a surprise near the end.
@@ -21,7 +21,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 5. Draw stills with `python3 ep.py s SECONDS...`, one for every shot and every key moment. LOOK at them all. Fix cropped heads, covered faces, text overlaps, wrong props, missing glyphs.
 6. `python3 mix.py`, then `bash build.sh Armin_A1_NN_Title_Words.mp4`. Look at 8 or more frames from the finished file.
 7. thumb.py: 2 or 3 word hook, big level tag, no spoiler. 1280x720 jpg. Look at it.
-8. tr.txt (one translation per tl.json segment), then `python3 subs.py Armin_A1_NN`.
+8. tr.txt (one translation per tl.json segment), for tr, es, pt, ar and id, then `python3 subs.py Armin_A1_NN`. Also write Armin_A1_NN_Translations.txt (translated title, at most 100 characters, and description per language) in the format of videos/Armin_A1_01_Translations.txt.
 
 ## Checks before publishing (all must pass, or publish nothing)
 - Length 4:30 to 7:00, audio and video streams the same length, no silent stretch over 8 seconds.
@@ -29,7 +29,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
 ## Publishing
-1. Copy the mp4, jpg and srt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
+1. Copy the mp4, jpg, srt and Translations.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
 2. Media links: https://raw.githubusercontent.com/hassiktircidden/armin-stories/main/videos/FILE (check for HTTP 200).
 3. Date: the first day with no Metricool post, after the latest one already planned or published. Never two on one day, never the same episode twice. Hour: 16:00 Istanbul for the first 10 videos; after that use the channel's own data.
 4. createScheduledPost, network youtube, autoPublish true, privacy public, category EDUCATION, madeForKids false, title from PLAN.md, videoThumbnailUrl set, up to 10 tags. Description: 2 to 3 sentence hook, what you learn, chapters (first 0:00, each at least 10 seconds), a question, 5 hashtags.
