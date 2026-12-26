@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -67,7 +67,13 @@ def main():
         else: raise
     if not ids: print('No videos on the channel yet.');return 0
     eps=[];bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
+    f=os.path.join(ROOT,'remove.json');gone=set(json.load(open(f))) if os.path.exists(f) else set()
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
+        if v['id'] in gone:
+            if v['status'].get('privacyStatus')!='private': print(v['id']+': NOT deleted, it is not private');continue
+            try: call('DELETE','videos',id=v['id']);print(v['id']+': private copy deleted')
+            except ApiError as e: bad+=1;print(v['id']+f': DELETE ERROR {e}')
+            continue
         s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English (?:Course )?#(\d+)',s['title'])
         if not m: continue
         pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False;st=v.get('status',{})
