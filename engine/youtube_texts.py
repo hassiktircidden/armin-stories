@@ -1,6 +1,6 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description, tags or visibility."""
-import json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description or tags. A private video listed in videos/schedule.json gets that publishing time."""
+import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
 LANG={'English':'en','Turkish':'tr','Spanish':'es','Portuguese':'pt','Arabic':'ar','Indonesian':'id'}
@@ -51,11 +51,21 @@ def main():
         if str(e).startswith('404'): ids=[]
         else: raise
     if not ids: print('No videos on the channel yet.');return 0
-    bad=0;done=0
-    for v in call('GET','videos',part='snippet,localizations',id=','.join(ids)).get('items',[]):
+    bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {}
+    for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
         s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English #(\d+)',s['title'])
-        if not m or done>=MAX_VIDEOS: continue
-        pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False
+        if not m: continue
+        pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False;st=v.get('status',{})
+        try:
+            if st.get('privacyStatus')=='private' and pre in plan:
+                if st.get('publishAt'): print(f'{pre}: already scheduled for {st["publishAt"]}')
+                else:
+                    when=datetime.datetime.fromisoformat(plan[pre]).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                    n={k:st[k] for k in('license','embeddable','publicStatsViewable','selfDeclaredMadeForKids') if k in st};n.update(privacyStatus='private',publishAt=when)
+                    r=call('PUT','videos',dict(id=vid,status=n),part='status');print(f'{pre}: scheduled for {r.get("status",{}).get("publishAt")}')
+            else: print(f'{pre}: {st.get("privacyStatus")}')
+        except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: SCHEDULE ERROR {e}')
+        if done>=MAX_VIDEOS: continue
         try:
             have={c['snippet']['language'].split('-')[0] for c in call('GET','captions',part='snippet',videoId=vid).get('items',[]) if c['snippet'].get('trackKind','').lower()!='asr'}
             for name,l in LANG.items():
