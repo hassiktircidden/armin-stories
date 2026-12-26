@@ -29,6 +29,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 
 ## Checks before publishing (all must pass, or publish nothing)
 - Length 8:00 to 11:00, audio and video streams the same length, no silent stretch over 8 seconds.
+- The mp4 must stay under 95 MB (GitHub refuses 100 MB). Expect about 85 MB for 10 minutes; if it is larger, raise the crf value in ep.py by 2. The full render can take longer than one command may run, so start it in the background and wait for it.
 - Script: correct English, right level, quiz answers right, captions match the voice text.
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
