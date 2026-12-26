@@ -4,6 +4,8 @@ YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool bran
 One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
 
 ## What every episode must be
+- PRIORITY (owner's decision, 27 December 2026): teaching comes first. The aim is that a beginner really learns something in every lesson. The drawing style stays 2D: no 3D, do not suggest it again. Small picture improvements are welcome, but never at the cost of the lesson, the story or a clean result. When time or usage is short, spend it on script, clear teaching and checks.
+- Teaching check before the voice is made: can a beginner answer the 3 quiz questions only from what the story showed? Is every target word heard at least 3 times and seen at least once? Is any word above A1 left that is not explained by the picture? Fix it first.
 - Global audience. Everything on screen, title and description in English. Subtitles in English, Turkish, Spanish, Portuguese, Arabic, Indonesian. Title and description translated into the last five.
 - Original story. Do not copy text from any book, film or other channel, and no known characters. Never name a textbook.
 - About 10 minutes (owner's decision, 27 December 2026; episode 1 was 5 minutes), about 1,000 to 1,150 words at the level in PLAN.md, short sentences, slow voice (speeds in tts.py stay as they are; the owner likes the voices).
