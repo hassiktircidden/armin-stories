@@ -6,8 +6,10 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 ## What every episode must be
 - Global audience. Everything on screen, title and description in English. Subtitles in English, Turkish, Spanish, Portuguese, Arabic, Indonesian. Title and description translated into the last five.
 - Original story. Do not copy text from any book, film or other channel, and no known characters. Never name a textbook.
-- 5 to 6 minutes, about 520 to 620 words at the level in PLAN.md, short sentences, slow voice (speeds in tts.py stay as they are; the owner likes the voices).
+- About 10 minutes (owner's decision, 27 December 2026; episode 1 was 5 minutes), about 1,000 to 1,150 words at the level in PLAN.md, short sentences, slow voice (speeds in tts.py stay as they are; the owner likes the voices).
 - The problem starts in the first 10 seconds. A real goal, a deadline or a secret, at least one setback, and a surprise near the end.
+- Ten minutes must come from MORE STORY, never from repetition or slower speech. The owner rejected an earlier 10-minute video because it was long and repetitive. Plan 5 or 6 chapters before writing. Each has its own place or situation, a new event and a small open question at its end, with one big turn near the middle. Key words come back in new situations, not in repeated lines. Before making the voice, read the script once as a bored viewer and cut or replace every part where nothing new happens. If the story only carries 8 minutes, make it 8.
+- Change the picture often: a new shot at least every 6 to 8 seconds, at least 5 different backgrounds.
 - At most 5 speaking characters. Armin is the main one. 6 to 8 key words plus the grammar target, repeated naturally, not as a list.
 - NO TEMPLATE STORIES. Read the scripts of the last episodes first. Change the place, the kind of problem, the structure and the ending. YouTube may refuse to pay for repetitive, mass-produced videos, and viewers get bored. Do not repeat "Armin asks person after person the same question".
 - Each episode works alone. World so far: Armin is Turkish, 24, a new teacher. Rosa (Argentina) is the head teacher, and a clown on Sundays. Yuki (Japan) is a student. Adam (Poland) is a cook. Ana (Brazil) works at the airport information desk.
@@ -26,7 +28,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 9. Write Armin_A1_NN_Comment.txt, the channel's own comment under the video, in English at the episode's level, at most 4 short lines: one easy question that viewers can answer with the grammar of the episode, one honest invitation to subscribe, one teaser for the next episode. New wording every time, no links, no begging, no invented numbers. The workflow posts it once after the video is public. YouTube offers programs no way to pin it.
 
 ## Checks before publishing (all must pass, or publish nothing)
-- Length 4:30 to 7:00, audio and video streams the same length, no silent stretch over 8 seconds.
+- Length 8:00 to 11:00, audio and video streams the same length, no silent stretch over 8 seconds.
 - Script: correct English, right level, quiz answers right, captions match the voice text.
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
@@ -62,6 +64,6 @@ Market research, 27 December 2026 (184 similar videos, 1,166 comments; the sampl
 - Viewers praise slow, clear speech and stories that touch them. Give every episode one honest emotional moment, not only jokes.
 - They mock continuity mistakes (things that appear or vanish, a voice that does not fit the age) and videos that look carelessly AI-made. Check hands, props and people from shot to shot.
 - They ask for a "repeat after me" part with pauses, and for what happens next. From episode 2 on: after the quiz, a short "Say it with Armin" part with 3 key sentences and a pause after each. Leave a real open question for the next episode.
-- Longer videos (over 8 minutes, often compilations) get more views in the recent sample. Do not stretch a story. The owner disliked a long, repetitive one. Decide about compilations with him.
+- Longer videos (over 8 minutes, often compilations) get more views in the recent sample. The owner chose about 10 minutes per episode and does NOT want compilations. Do not make them or suggest them again.
 - Do not copy characters, stories or titles of other channels.
 - engine/research.py with the workflow "Market research (read only)" repeats this. Run it on the first Sunday of each month, delete the run log afterwards, and never publish commenters' names.
