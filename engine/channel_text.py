@@ -21,3 +21,10 @@ def translate():
     if all(loc.get(k,{}).get('description','').strip()==v for k,v in D.items()): print('Translations: already there: '+', '.join(D));return
     loc.update({k:dict(title=title,description=v) for k,v in D.items()});y.call('PUT','channels',dict(id=y.CHANNEL,localizations=loc),part='localizations');print('Translations sent: '+', '.join(D))
 main();translate()
+def look():
+    """Shows how the newest video looks to viewers with other YouTube languages."""
+    up=y.call('GET','channels',part='contentDetails',mine='true')['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+    vid=y.call('GET','playlistItems',part='contentDetails',playlistId=up,maxResults=1)['items'][0]['contentDetails']['videoId']
+    for h in('tr','es','ar'):
+        v=y.call('GET','videos',part='snippet,status',id=vid,hl=h)['items'][0];print('SEEN IN',h,'|',v['status']['privacyStatus'],'|',v['snippet']['localized']['title'],'|',v['snippet']['localized']['description'][:60].replace('\n',' '),'| default',v['snippet'].get('defaultLanguage'),v['snippet'].get('defaultAudioLanguage'))
+look()
