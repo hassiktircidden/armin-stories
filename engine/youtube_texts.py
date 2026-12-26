@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description or tags. A private video listed in videos/schedule.json gets that publishing time."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description or tags. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -65,6 +65,15 @@ def main():
                     r=call('PUT','videos',dict(id=vid,status=n),part='status');print(f'{pre}: scheduled for {r.get("status",{}).get("publishAt")}')
             else: print(f'{pre}: {st.get("privacyStatus")}')
         except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: SCHEDULE ERROR {e}')
+        f=os.path.join(ROOT,pre+'_Comment.txt')
+        try:
+            if st.get('privacyStatus')=='public' and os.path.exists(f):
+                age=datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(s['publishedAt'].replace('Z','+00:00'))
+                if age<datetime.timedelta(days=2):
+                    own=[c for c in call('GET','commentThreads',part='snippet',videoId=vid,maxResults=100,order='time').get('items',[]) if c['snippet']['topLevelComment']['snippet'].get('authorChannelId',{}).get('value')==CHANNEL]
+                    if own: print(f'{pre}: comment is there')
+                    else: call('POST','commentThreads',dict(snippet=dict(videoId=vid,topLevelComment=dict(snippet=dict(textOriginal=open(f,encoding='utf-8').read().strip())))),part='snippet');print(f'{pre}: comment added')
+        except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: COMMENT ERROR {e}')
         if done>=MAX_VIDEOS: continue
         try:
             have={c['snippet']['language'].split('-')[0] for c in call('GET','captions',part='snippet',videoId=vid).get('items',[]) if c['snippet'].get('trackKind','').lower()!='asr'}
