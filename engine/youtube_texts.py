@@ -1,0 +1,75 @@
+"""Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description, tags or visibility."""
+import json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
+CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
+API='https://www.googleapis.com/youtube/v3/'
+LANG={'English':'en','Turkish':'tr','Spanish':'es','Portuguese':'pt','Arabic':'ar','Indonesian':'id'}
+ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','videos')
+MAX_VIDEOS=3
+TOKEN=None
+class ApiError(Exception): pass
+def http(method,url,body=None,headers=None):
+    q=urllib.request.Request(url,data=body,method=method,headers=headers or {})
+    try:
+        with urllib.request.urlopen(q,timeout=60) as r: return json.loads(r.read() or b'{}')
+    except urllib.error.HTTPError as e:
+        try: d=json.loads(e.read()).get('error');m=d.get('message') if isinstance(d,dict) else d
+        except Exception: m=e.reason
+        raise ApiError(f'{e.code}: {m}') from None
+def login():
+    global TOKEN
+    v=[os.environ.get(k,'').strip() for k in('YT_CLIENT_ID','YT_CLIENT_SECRET','YT_REFRESH_TOKEN')]
+    if not all(v): sys.exit('SETUP NOT FINISHED: add the secrets YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN.')
+    b=urllib.parse.urlencode(dict(client_id=v[0],client_secret=v[1],refresh_token=v[2],grant_type='refresh_token')).encode()
+    try: TOKEN=http('POST','https://oauth2.googleapis.com/token',b)['access_token']
+    except ApiError as e: sys.exit(f'LOGIN FAILED ({e}). The keys are wrong or have expired: make a new refresh token.')
+def call(method,path,body=None,**p):
+    h={'Authorization':'Bearer '+TOKEN}
+    if body is not None: h['Content-Type']='application/json; charset=utf-8';body=json.dumps(body).encode()
+    return http(method,API+path+'?'+urllib.parse.urlencode(p),body,h)
+def upload(vid,lang,name,srt):
+    b='b'+uuid.uuid4().hex;meta=json.dumps(dict(snippet=dict(videoId=vid,language=lang,name='')))
+    body=(f'--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n--{b}\r\nContent-Type: application/octet-stream\r\n\r\n').encode()+srt+f'\r\n--{b}--\r\n'.encode()
+    return http('POST','https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet',body,{'Authorization':'Bearer '+TOKEN,'Content-Type':f'multipart/related; boundary={b}'})
+def translations(path):
+    out={}
+    for blk in re.split(r'(?m)^LANGUAGE: ',open(path,encoding='utf-8').read())[1:]:
+        lang,rest=blk.split('\n',1);m=re.match(r'TITLE: (.*)\nDESCRIPTION:\n(.*)',rest,re.S)
+        t,d=m.group(1).strip(),m.group(2).strip()
+        if len(t)>100: raise ValueError(f'title too long: {lang}')
+        out[LANG[lang.strip()]]=(t,d)
+    return out
+def tail(desc):
+    L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')]
+    return ''.join('\n\n'+'\n'.join(x) for x in(ch,tg) if x)
+def main():
+    login();me=call('GET','channels',part='id,contentDetails',mine='true').get('items',[])
+    if not me or me[0]['id']!=CHANNEL: sys.exit("WRONG CHANNEL: the key does not belong to Armin's English Stories. Nothing was changed.")
+    up=me[0]['contentDetails']['relatedPlaylists']['uploads']
+    try: ids=[i['contentDetails']['videoId'] for i in call('GET','playlistItems',part='contentDetails',playlistId=up,maxResults=20).get('items',[])]
+    except ApiError as e:
+        if str(e).startswith('404'): ids=[]
+        else: raise
+    if not ids: print('No videos on the channel yet.');return 0
+    bad=0;done=0
+    for v in call('GET','videos',part='snippet,localizations',id=','.join(ids)).get('items',[]):
+        s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English #(\d+)',s['title'])
+        if not m or done>=MAX_VIDEOS: continue
+        pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False
+        try:
+            have={c['snippet']['language'].split('-')[0] for c in call('GET','captions',part='snippet',videoId=vid).get('items',[]) if c['snippet'].get('trackKind','').lower()!='asr'}
+            for name,l in LANG.items():
+                f=os.path.join(ROOT,f'{pre}_{name}.srt')
+                if l in have or not os.path.exists(f): continue
+                upload(vid,l,name,open(f,'rb').read());changed=True;print(f'{pre}: subtitle added: {name}')
+        except ApiError as e: bad+=1;print(f'{pre}: SUBTITLE ERROR {e}')
+        try:
+            f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {})
+            new={l:dict(title=t,description=d+tail(s.get('description',''))) for l,(t,d) in translations(f).items() if l not in loc} if os.path.exists(f) else {}
+            if new:
+                loc.update(new);sn={k:s[k] for k in('title','description','tags','categoryId') if k in s};sn['defaultLanguage']=s.get('defaultLanguage') or 'en';sn['defaultAudioLanguage']=s.get('defaultAudioLanguage') or 'en'
+                call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: titles added: '+', '.join(new))
+        except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: TITLE ERROR {e}')
+        if changed: done+=1
+    print('Finished.' if not bad else f'Finished with {bad} error(s).');return 1 if bad else 0
+if __name__=='__main__': sys.exit(main())

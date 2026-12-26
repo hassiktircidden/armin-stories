@@ -1,0 +1,20 @@
+name: YouTube subtitles and titles
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 13 * * *'
+    - cron: '37 17 * * *'
+permissions:
+  contents: read
+concurrency: youtube-texts
+jobs:
+  texts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/youtube_texts.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
