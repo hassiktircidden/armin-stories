@@ -1,0 +1,14 @@
+"""Puts videos/Channel_Description.txt on the channel page. Started by hand only. Keeps every other channel setting as it is."""
+import json,os,sys
+import youtube_texts as y
+def main():
+    y.login();me=y.call('GET','channels',part='id,brandingSettings',mine='true').get('items',[])
+    if not me or me[0]['id']!=y.CHANNEL: sys.exit('WRONG CHANNEL. Nothing was changed.')
+    b=me[0]['brandingSettings'];old=json.dumps(b['channel'],ensure_ascii=False);print('BEFORE '+old)
+    new=open(os.path.join(y.ROOT,'Channel_Description.txt'),encoding='utf-8').read().strip()
+    if len(new)>1000: sys.exit('text too long')
+    if b['channel'].get('description','').strip()==new: print('Already there.');return
+    c=dict(b['channel'],description=new);y.call('PUT','channels',dict(id=y.CHANNEL,brandingSettings=dict(channel=c)),part='brandingSettings')
+    n=y.call('GET','channels',part='brandingSettings',mine='true')['items'][0]['brandingSettings'];print('AFTER '+json.dumps(n['channel'],ensure_ascii=False));print('BANNER KEPT',n.get('image')==b.get('image'))
+    print('OTHER SETTINGS KEPT',{k:v for k,v in n['channel'].items() if k!='description'}=={k:v for k,v in b['channel'].items() if k!='description'})
+main()
