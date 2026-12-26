@@ -17,6 +17,7 @@ def translate():
     f=os.path.join(y.ROOT,'Channel_Translations.json')
     if not os.path.exists(f): return
     D=json.load(open(f,encoding='utf-8'));c=y.call('GET','channels',part='localizations,snippet',mine='true')['items'][0];loc=dict(c.get('localizations') or {});title=c['snippet']['title']
+    print('Translations on the channel now:',{k:(len(v.get('description','')),v.get('description','').strip()==D.get(k,'')) for k,v in loc.items()})
     if all(loc.get(k,{}).get('description','').strip()==v for k,v in D.items()): print('Translations: already there: '+', '.join(D));return
     loc.update({k:dict(title=title,description=v) for k,v in D.items()});y.call('PUT','channels',dict(id=y.CHANNEL,localizations=loc),part='localizations');print('Translations sent: '+', '.join(D))
 main();translate()
