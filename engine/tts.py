@@ -24,7 +24,7 @@ k=Kokoro('model.onnx','voices.bin')
 os.makedirs('a',exist_ok=True);t=0.6;SR=24000;prev=None;parts=[]
 for i,s in enumerate(segs):
     v=V[s['spk']];gb=v[0]=='b'
-    say=s['text'].replace('Am I, a clown?','Am I... a clown?').replace('Yes, I...','Yes, I').replace('Where... you','Where, hmm, you').replace('the US','the U.S').replace('The US','The U.S').replace('UK','U.K').replace('Minh','Min').replace('"','').replace('U.K.','U.K.')
+    say=s['text'].replace('Am I, a clown?','Am I... a clown?').replace('Yes, I...','Yes, I').replace('Where... you','Where, hmm, you').replace('You... from','You, hmm, from').replace("No, I'm...","No, I'm").replace('the US','the U.S').replace('The US','The U.S').replace('UK','U.K').replace('Minh','Min').replace('"','').replace('U.K.','U.K.')
     a,_=k.create(say,voice=v,speed=0.76 if s['spk']=='N' else 0.8,lang='en-gb' if gb else 'en-us')
     e=np.where(np.abs(a)>0.008)[0];a=a[max(0,e[0]-600):e[-1]+1800]
     a=a/np.sqrt(np.mean(a[np.abs(a)>0.02]**2))*0.105

@@ -141,6 +141,60 @@ Armin: Oh no.
 @newsticker
 Rosa: One country isn't on my suitcase. Now it is. Turkey! Welcome, Armin.
 #7
+@sum1
+N: Today you learned twelve countries.
+@sum2
+!1.8
+Armin: I am Armin. We also say: I'm Armin.
+!0.5
+Armin: You are Yuki. We also say: You're Yuki.
+@sum3
+!0.6
+N: Now a question. You are from Japan.
+!0.9
+N: Are you from Japan?
+#8
+@say0
+!0.8
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: Where are you from?
+!2.7
+Armin: Where are you from?
+@say2
+!2.6
+Armin: I'm from Turkey.
+!2.7
+Armin: I'm from Turkey.
+@say3
+!2.6
+Armin: Are you from Spain?
+!2.7
+Armin: Are you from Spain?
+@say4
+!2.6
+Armin: No, I'm not.
+!2.4
+Armin: No, I'm not.
+@say5
+!2.4
+Armin: Yes, I am!
+!2.4
+Armin: Yes, I am!
+@talk0
+!2.4
+Armin: Very good! Now answer me.
+@talk1
+!0.5
+Armin: Hello! I'm Armin. Where are you from?
+@talk2
+!5
+Armin: Nice! Are you a student?
+@talk3
+!4.6
+Armin: Great! Nice to meet you!
+#9
 @quiz1
 N: Quiz time! Question one. Where is Rosa from?
 !4.2
@@ -153,6 +207,17 @@ N: Yes, I am!
 N: Question three. Where... you from?
 !4.2
 N: Where are you from?
+@quiz4
+N: Question four. You... from Poland.
+!4.2
+N: You are from Poland.
+@quiz5
+N: Question five. Are you a clown? No, I'm...
+!4.2
+N: No, I'm not!
+@score
+N: How many points? Write your score in the comments!
 @end
+!1
 N: And you? Where are you from? Tell us in the comments!
 N: Next time: Armin is at his new school. But who is the teacher?

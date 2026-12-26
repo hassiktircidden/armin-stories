@@ -34,9 +34,10 @@ tense(tt('very tall')-.5,tt('Is it Armin')-.2,.42);tense(A0,A1,.3);tense(A1,tt('
 p*=g
 env=np.convolve(np.abs(v)[::480],np.ones(40)/40,'same');duck=1-.55*np.clip(np.interp(np.arange(n),np.arange(len(env))*480,env)/.04,0,1)
 fade=np.interp(np.arange(n)/SR,[0,.8,D['total']-3,D['total']],[0,1,1,0])
-out=v*1.0+(m*.05*(1-g)+p*.05/.8)*duck*fade
+ax=np.arange(n)/SR;q0=min(s['t0'] for s in S if s['shot']=='say0');q1=min(s['t0'] for s in S if s['shot']=='end');quiet=np.interp(ax,[q0-1.2,q0-.2,q1-.6,q1+.6],[1,0,0,1])
+out=v*1.0+(m*.05*(1-g)+p*.05/.8)*duck*fade*quiet
 
-def boing(t0,f0=190,f1=520,a=.16):
+def boing(t0,f0=190,f1=520,a=.09):
     t=np.arange(int(.55*SR))/SR;fr=f0+(f1-f0)*np.minimum(1,t/.18)+45*np.sin(2*np.pi*17*t)*np.exp(-t*4);add(out,t0,a*np.sin(2*np.pi*np.cumsum(fr)/SR)*np.exp(-t*5))
 def bell(m_,t0,a=.06): add(out,t0,pluck(m_,1.3,a))
 def pop(t0): t=np.arange(int(.09*SR))/SR;add(out,t0,.12*np.sin(2*np.pi*(420+3500*t)*t)*np.exp(-t*40))
@@ -51,11 +52,11 @@ for s in S:
     if s['shot']=='stickers': pop(s['t0']-.03)
 bell(79,tt('It is two forty')-.35);bell(74,tt('It is two forty')-.1);bell(79,tt('It is two fifty-five')-.35);bell(74,tt('It is two fifty-five')-.1)
 add(out,tt('Three o')-.45,noise(.5,5,300,1800)*.1);add(out,tt('The bus stops')-.9,noise(.8,3,1500,5000)*.09)
-boing(tt('Yes, I am!')-.75);boing(tt('Turkey! Welcome')+1.6 if 0 else tt('Now it is')+2.4,260,600,.08)
-for q in('quiz1','quiz2','quiz3'):
+boing(tt('Yes, I am!')-.75);boing(tt('Turkey! Welcome')+1.6 if 0 else tt('Now it is')+2.4,260,600,.05)
+for q in('quiz1','quiz2','quiz3','quiz4','quiz5'):
     z=[s for s in S if s['shot']==q];a=z[-2]['t1'];b=z[-1]['t0']
-    for i in range(4): add(out,a+.1+i*(b-a)/4,pluck(88,.25,.05))
-    bell(84,b-.12);bell(91,b)
+    for i in range(4): add(out,a+.1+i*(b-a)/4,pluck(88,.25,.03))
+    bell(84,b-.12,.03);bell(91,b,.03)
 sf.write('mix.wav',np.stack([out,out],1).astype(np.float32),SR)
 for s in S:
     if s['text'].startswith(('This is Armin','A young','The man is very','It is two fifty-five','Armin is on the','Quiz')): print(int(s['t0'])//60,int(s['t0'])%60,s['text'])

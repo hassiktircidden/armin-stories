@@ -291,34 +291,134 @@ Ah, não.
 Falta um país na minha mala. Agora não falta mais. Turquia! Bem-vindo, Armin.
 
 74
-00:04:14,407 --> 00:04:18,850
-Hora do quiz! Pergunta um. De onde é a Rosa?
+00:04:14,407 --> 00:04:17,216
+Hoje você aprendeu doze países.
 
 75
-00:04:23,000 --> 00:04:25,199
-Ela é da Argentina!
+00:04:19,216 --> 00:04:22,853
+Eu sou o Armin. Também dizemos: I'm Armin.
 
 76
-00:04:25,399 --> 00:04:29,487
-Pergunta dois. Você é do Japão? Sim, ...
+00:04:23,303 --> 00:04:26,684
+Você é a Yuki. Também dizemos: You're Yuki.
 
 77
-00:04:33,637 --> 00:04:35,333
-Yes, I am! (Sim, eu sou!)
+00:04:27,483 --> 00:04:30,803
+Agora uma pergunta. Você é do Japão.
 
 78
-00:04:35,533 --> 00:04:38,867
-Pergunta três. Que palavra falta?
+00:04:31,653 --> 00:04:33,694
+Você é do Japão?
 
 79
-00:04:43,017 --> 00:04:44,824
-Where are you from? (De onde você é?)
+00:04:34,894 --> 00:04:38,232
+Agora fale você! Ouça e repita.
 
 80
-00:04:45,223 --> 00:04:49,194
-E você? De onde você é? Conte nos comentários!
+00:04:38,831 --> 00:04:40,788
+De onde você é?
 
 81
-00:04:49,244 --> 00:04:54,716
+00:04:43,437 --> 00:04:45,394
+De onde você é?
+
+82
+00:04:48,194 --> 00:04:50,202
+Eu sou da Turquia.
+
+83
+00:04:52,853 --> 00:04:54,860
+Eu sou da Turquia.
+
+84
+00:04:57,661 --> 00:04:59,617
+Você é da Espanha?
+
+85
+00:05:02,267 --> 00:05:04,225
+Você é da Espanha?
+
+86
+00:05:07,024 --> 00:05:08,807
+Não, não sou.
+
+87
+00:05:11,158 --> 00:05:12,942
+Não, não sou.
+
+88
+00:05:15,541 --> 00:05:17,317
+Sim, eu sou!
+
+89
+00:05:19,668 --> 00:05:21,444
+Sim, eu sou!
+
+90
+00:05:24,043 --> 00:05:26,694
+Muito bem! Agora me responda.
+
+91
+00:05:27,394 --> 00:05:30,723
+Olá! Eu sou o Armin. De onde você é?
+
+92
+00:05:35,923 --> 00:05:38,259
+Legal! Você é estudante?
+
+93
+00:05:43,060 --> 00:05:45,468
+Ótimo! Prazer em conhecer você!
+
+94
+00:05:45,867 --> 00:05:50,312
+Hora do quiz! Pergunta um. De onde é a Rosa?
+
+95
+00:05:54,461 --> 00:05:56,661
+Ela é da Argentina!
+
+96
+00:05:56,860 --> 00:06:00,947
+Pergunta dois. Você é do Japão? Sim, ...
+
+97
+00:06:05,098 --> 00:06:06,793
+Yes, I am! (Sim, eu sou!)
+
+98
+00:06:06,994 --> 00:06:10,329
+Pergunta três. Que palavra falta?
+
+99
+00:06:14,478 --> 00:06:16,286
+Where are you from? (De onde você é?)
+
+100
+00:06:16,485 --> 00:06:20,067
+Pergunta quatro. Que palavra falta?
+
+101
+00:06:24,218 --> 00:06:26,281
+You are from Poland. (Você é da Polônia.)
+
+102
+00:06:26,482 --> 00:06:30,257
+Pergunta cinco. Você é um palhaço? Não, ...
+
+103
+00:06:34,408 --> 00:06:36,218
+No, I'm not! (Não, não sou!)
+
+104
+00:06:36,418 --> 00:06:40,166
+Quantos pontos você fez? Escreva seu resultado nos comentários!
+
+105
+00:06:41,367 --> 00:06:45,336
+E você? De onde você é? Conte nos comentários!
+
+106
+00:06:45,387 --> 00:06:50,860
 No próximo episódio: o Armin está na nova escola. Mas quem é o professor?
 

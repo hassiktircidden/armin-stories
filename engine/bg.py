@@ -161,7 +161,7 @@ def hallB(c):
     for i in range(7): rr(c,1300+i*74.3,190,74.3,60,0,['#d9604a','#ffffff'][i%2])
     crowd(c,[720,850,1180],712,.55,9);veil(c,'#dfe9e4',.4);plant(c,660,730,1.1)
 def infodesk(c):
-    airwall(c,'#e6e3f1');awin(c,70,150,420,340,False);rr(c,620,90,760,400,20,'#2f5f9e');ell(c,1000,215,72,72,'#ffffff');T(c,'i',1000,252,110,'#2f5f9e');T(c,'INFORMATION',1000,400,74,'#ffffff');awin(c,1500,150,360,340,False);plant(c,560,730,1.2);plant(c,1440,730,1.2)
+    airwall(c,'#e6e3f1');awin(c,70,150,420,340,False);rr(c,684,176,240,320,20,'#2f5f9e');ell(c,804,290,70,70,'#ffffff');T(c,'i',804,328,108,'#2f5f9e');T(c,'INFO',804,450,70,'#ffffff');awin(c,1500,150,360,340,False);plant(c,560,730,1.2);plant(c,1440,730,1.2)
 def deskfg(c,t):
     rr(c,860,600,760,320,18,'#c98a55');rr(c,830,580,820,46,16,'#e8b27c')
     for x in range(900,1600,110): rr(c,x,650,70,240,10,'#b87a48')

@@ -115,10 +115,10 @@ def inserts(c,b,r,t):
                     for a in range(12): an=a*PI/6;q=min(1,(u-1)/1.5);line(c,[(x+math.cos(an)*(190+40*q),y+math.sin(an)*(165+40*q)),(x+math.cos(an)*(225+50*q),y+math.sin(an)*(200+50*q))],'#ffd84d',10,1-q)
         c.restore()
 _=0
-Q={'quiz1':('Where is Rosa from?',['Spain','Argentina','Mexico'],1,['es','ar','mx']),'quiz2':('Are you from Japan?  Yes, I ___.',['is','are','am'],2,None),'quiz3':('Where ___ you from?',['are','am','is'],0,None)}
+Q={'quiz1':('Where is Rosa from?',['Spain','Argentina','Mexico'],1,['es','ar','mx']),'quiz2':('Are you from Japan?  Yes, I ___.',['is','are','am'],2,None),'quiz3':('Where ___ you from?',['are','am','is'],0,None),'quiz4':('You ___ from Poland.',['am','is','are'],2,None),'quiz5':("Are you a clown?  No, I'm ___.",['not','no','are'],0,None)}
 def quiz(c,b,r,t):
     q,op,an,fl=Q[b];a,z=S[r['seg'][0]],S[r['seg'][-1]];bg.plain(c,'#ffe3a8','#fff6df')
-    rr(c,140,70,1640,300,44,'#1d2b45');T(c,'QUIZ  %s / 3'%b[-1],960,150,46,'#ffd84d');T(c,q,960,280,92 if len(q)<26 else 78,'#ffffff');dn=t>=z['t0']-.05
+    rr(c,140,70,1640,300,44,'#1d2b45');T(c,'TEST  %s / 5'%b[-1],960,150,46,'#ffd84d');T(c,q,960,280,92 if len(q)<26 else 74,'#ffffff');dn=t>=z['t0']-.05
     for i,o in enumerate(op):
         x=170+i*540;g=back((t-r['a']-.5-i*.2)/.35)
         if g<=0: continue
@@ -135,13 +135,73 @@ def splash(c,t):
     a,b=SPL
     if not a<t<b: return
     u=ease((t-a)/.3);v=ease((t-(b-.3))/.3);x0=W*v;x1=W*u;c.save();c.rectangle(x0,0,max(1,x1-x0),H);c.clip();rr(c,0,0,W,H,0,'#1f7f8c');ell(c,1560,640,430,430,'#2a94a2');bag(c,1530,1000,3.4,'#2c2f3a',ST)
-    rr(c,130,190,330,88,44,'#ffd84d');T(c,'A1  |  1',295,252,52,'#1d2b45');T(c,"Armin's English Stories",130,1010,44,'#ffffff','l');T(c,'The Wrong',130,470,150,'#ffffff','l');T(c,'Suitcase',130,640,150,'#ffffff','l');T(c,'Countries',130,780,62,'#ffd84d','l');T(c,'I am / You are',130,860,62,'#ffd84d','l');c.restore()
+    rr(c,130,190,640,88,44,'#ffd84d');T(c,'LESSON 1 OF 40  |  A1',450,250,46,'#1d2b45');T(c,"Armin's A1 English Course",130,1010,44,'#ffffff','l');T(c,'The Wrong',130,470,150,'#ffffff','l');T(c,'Suitcase',130,640,150,'#ffffff','l');T(c,'Countries',130,780,62,'#ffd84d','l');T(c,'I am / You are',130,860,62,'#ffd84d','l');c.restore()
+LES=('sum1','sum2','sum3','say0','say1','say2','say3','say4','say5','talk0','talk1','talk2','talk3','score')
+SAY={'say1':'Where are you from?','say2':"I'm from Turkey.",'say3':'Are you from Spain?','say4':"No, I'm not.",'say5':'Yes, I am!'}
+FL12=ST+['ar','tr'];FN12=['Japan','Brazil','Canada','Italy','Mexico','Poland','Spain','Thailand','The UK','The US','Argentina','Turkey']
+def rich(c,s,x,y,z,al=1):
+    c.select_font_face('Poppins',0,1);c.set_font_size(z);sp=z*.28;ws=s.split();wd=[c.text_extents(w)[4] for w in ws];xx=x-(sum(wd)+sp*(len(ws)-1))/2
+    for w,d in zip(ws,wd): T(c,w,xx,y,z,B.color(w),'l',al);xx+=d+sp
+def panel(c,x,y,w,h): rr(c,x,y+10,w,h,44,'#1c2340',.16);rr(c,x,y,w,h,44,'#fffdf7')
+def tag(c,s,x,y,bgc,fc='#ffffff',w=420): rr(c,x-w/2,y-52,w,76,38,bgc);T(c,s,x,y+3,42,fc)
+def head(c,s): rr(c,460,44,1000,104,52,'#1d2b45');T(c,s,960,116,56,'#ffd84d')
+def bar(c,x,y,w,u): rr(c,x,y,w,30,15,'#d8e6e4');rr(c,x,y,max(30,w*(1-u)),30,15,'#2f9e63')
+def lesson(c,b,r,t,talk,spk):
+    q=[S[i] for i in r['seg']];i=max([k for k,s in enumerate(q) if s['t0']-.15<=t] or [0]);s=q[i];la=t-r['a'];on=t<=s['t1']+.05
+    nxt=next((z['t0'] for z in S if z['t0']>s['t0']+.01),TOT);u=min(1,max(0,(t-s['t1'])/max(.1,nxt-s['t1']-.3)))
+    bg.plain(c,'#cfe8ec','#fdf6e3')
+    ar=lambda x=430,pose='open',mood='happy',f=1:person(c,A,x,1010,1.15,face=f,pose=pose,mood=mood,talk=talk if spk==A and talk>.1 else 0,t=t)
+    if b=='sum1':
+        head(c,'Today you learned')
+        for k,(f,n) in enumerate(zip(FL12,FN12)):
+            g=back((la-.5-k*.17)/.3);x=330+(k%4)*420;y=300+(k//4)*270
+            if g>0: c.save();c.translate(x,y);c.scale(g,g);panel(c,-165,-110,330,236);B.dflag(c,f,-84,-92,168);T(c,n,0,96,42,'#d9541e');c.restore()
+    elif b=='sum2':
+        head(c,'Today you learned');me=i==0
+        ar(420,'self' if me else 'point','happy',0 if me else 1);person(c,'Yuki',1500,990,1.12,face=-1 if not me else 0,pose='rest',mood='happy',t=t)
+        x=960;panel(c,640,250,640,560)
+        for k,(a,z) in enumerate((('I am',"I'm"),('You are',"You're"))):
+            if k>i: continue
+            sg=q[k];y=400+k*260;half=sg['t0']+(sg['t1']-sg['t0'])*.42;g=back((t-sg['t0']+.1)/.3)
+            if g>0: c.save();c.translate(x,y-20);c.scale(g,g);rich(c,a,-170,20,60);c.restore()
+            g=back((t-half)/.3)
+            if g>0: c.save();c.translate(x,y-20);c.scale(g,g);T(c,'=',12,20,60,'#1d2b45');rich(c,z,175,20,60);c.restore()
+            if k==0 and i: line(c,[(700,510),(1220,510)],'#e4dccb',5)
+    elif b=='sum3':
+        head(c,'How do you make a question?');panel(c,230,250,1460,640);mv=ease((t-q[0]['t1']-.15)/.7);qq=mv>=1
+        T(c,'A sentence',960,350,46,'#7c869c') if mv<.5 else T(c,'A question',960,350,46,'#7c869c')
+        X0,X1=560,860;y=590;hop=120*math.sin(PI*mv)
+        for wd_,xa,xb,sg,w,cl in (('You','l','r',-1,250,'#1d2b45'),('are','r','l',1,250,'#0a8577')):
+            xx=(X0*(1-mv)+X1*mv) if wd_=='You' else (X1*(1-mv)+X0*mv)
+            w_=(wd_.lower() if wd_=='You' else 'Are') if mv>.5 else wd_
+            yy=y+sg*hop;rr(c,xx-w/2,yy-95,w,150,30,cl);T(c,w_,xx,yy+8,96,'#ffffff')
+        rr(c,1010,y-95,560,150,30,'#f3e3d3');T(c,'from Japan'+('?' if mv>.5 else '.'),1290,y+6,78,'#d9541e')
+        if qq: T(c,'Change the two words!',960,800,54,'#0a8577')
+    elif b in('say0','talk0'):
+        ar(520,'open','laugh');g=back(la/.4)
+        c.save();c.translate(1230,480);c.scale(max(.01,g),max(.01,g));panel(c,-480,-230,960,460);T(c,'Now you speak!' if b=='say0' else 'Now answer me!',0,-20,104,'#d9541e');T(c,'Listen and repeat.' if b=='say0' else 'Say it out loud.',0,120,64,'#1d2b45');c.restore()
+    elif b in SAY:
+        ar(400,'open' if on else 'rest');head(c,'Listen and repeat   %s / 5'%b[-1]);panel(c,700,290,1120,480);rich(c,SAY[b],1260,540,86)
+        if on: tag(c,'LISTEN',1260,390,'#1d2b45')
+        else: tag(c,'YOUR TURN!',1260,390,'#d9541e');bar(c,860,670,800,u)
+    elif b in('talk1','talk2','talk3'):
+        ar(400,('wave' if b=='talk1' and t<s['t0']+1.2 else 'open') if on else 'rest','laugh' if b=='talk3' else 'happy');head(c,'Talk to Armin')
+        qx={'talk1':'Where are you from?','talk2':'Are you a student?','talk3':'Nice to meet you!'}[b]
+        panel(c,700,220,1120,240);poly(c,[(715,330),(640,380),(715,400)],'#fffdf7');rich(c,qx,1260,372,88)
+        if b!='talk3' and not on:
+            g=back((t-s['t1'])/.35);c.save();c.translate(1260,690);c.scale(max(.01,g),max(.01,g));rr(c,-560,-170,1120,380,44,'#1d2b45');T(c,'YOU',0,-88,46,'#ffd84d')
+            if b=='talk1': T(c,"I'm from ______.",0,40,92,'#ffffff')
+            else: T(c,'Yes, I am.',-275,40,76,'#ffffff');T(c,'/',0,40,76,'#ffd84d');T(c,"No, I'm not.",285,40,76,'#ffffff')
+            c.restore();bar(c,860,825,800,u)
+    elif b=='score':
+        ar(420,'open','laugh');g=back(la/.4);c.save();c.translate(1230,520);c.scale(max(.01,g),max(.01,g));panel(c,-500,-270,1000,540);T(c,'Your points',0,-130,66,'#1d2b45');T(c,'? / 5',0,70,190,'#d9541e');T(c,'Write it in the comments!',0,195,58,'#0a8577');c.restore()
 INS=('inside','cheese','clock1','clock2','stickers','newsticker')
 def frame(t):
     r=next(q for q in R if q['a']<=t<q['b']);idx=[i for i in r['seg'] if S[i]['t0']-.2<=t];ci=idx[-1] if idx else None;cs=S[ci] if idx else None
     talk=B.env[min(len(B.env)-1,int(t*FPS))];spk=cs['spk'] if cs and t<=cs['t1']+.05 else None;b=r['shot'].split(':')[0]
     buf=np.zeros((H,W,4),np.uint8);mk=lambda:cairo.ImageSurface.create_for_data(memoryview(buf.data).cast('B'),cairo.FORMAT_RGB24,W,H,W*4);la=t-r['a']
-    if b in INS or b in Q:
+    if b in LES: sf=mk();c=cairo.Context(sf);lesson(c,b,r,t,talk,spk)
+    elif b in INS or b in Q:
         sf=mk();c=cairo.Context(sf);inserts(c,b,r,t) if b in INS else quiz(c,b,r,t)
     else:
         bgn,cast,_=SH[b];cm=B.cam(r['shot']);j=R.index(r);u=la/max(.1,r['b']-r['a']);z=cm[2]*(1+.04*u);cx,cy=cm[0],cm[1]
@@ -214,10 +274,10 @@ def frame(t):
         if b=='end':
             g=back((t-tt('Next time')+.1)/.4)
             if g>0:
-                c.save();c.translate(960,130);c.scale(g*.78,g*.78);rr(c,-620,-130,1240,260,40,'#1d2b45');T(c,'NEXT STORY  |  A1  |  2',0,-55,42,'#ffd84d');T(c,'Who is the teacher?',0,55,92,'#ffffff');c.restore()
+                c.save();c.translate(960,130);c.scale(g*.78,g*.78);rr(c,-620,-130,1240,260,40,'#1d2b45');T(c,'NEXT: LESSON 2 OF 40',0,-55,42,'#ffd84d');T(c,'Who is the teacher?',0,55,92,'#ffffff');c.restore()
             else: T(c,'Where are YOU from?',960,200,120,'#1f4f9c')
         if cs and cs.get('card'): card(c,*cs['card'],t,-1050 if b=='adam' else 0)
-    if ci is not None and b not in Q and b!='stickers' and t<=cs['t1']+.8 and not(SPL[0]<t<SPL[1]): B.caption(c,ci,t)
+    if ci is not None and b not in Q and b not in LES and b!='stickers' and t<=cs['t1']+.8 and not(SPL[0]<t<SPL[1]): B.caption(c,ci,t)
     hud(c,t) if b not in('clock1','clock2','stickers') else None
     if b in Q or b in('stickers',) or t<KP[0][0]: pass
     splash(c,t)

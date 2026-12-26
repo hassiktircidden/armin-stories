@@ -291,34 +291,134 @@ Oh, tidak.
 Satu negara belum ada di koper saya. Sekarang sudah ada. Turki! Selamat datang, Armin.
 
 74
-00:04:14,407 --> 00:04:18,850
-Waktunya kuis! Pertanyaan satu. Rosa dari mana?
+00:04:14,407 --> 00:04:17,216
+Hari ini kamu belajar dua belas negara.
 
 75
-00:04:23,000 --> 00:04:25,199
-Dia dari Argentina!
+00:04:19,216 --> 00:04:22,853
+Aku Armin. Kita juga bilang: I'm Armin.
 
 76
-00:04:25,399 --> 00:04:29,487
-Pertanyaan dua. Apakah kamu dari Jepang? Ya, ...
+00:04:23,303 --> 00:04:26,684
+Kamu Yuki. Kita juga bilang: You're Yuki.
 
 77
-00:04:33,637 --> 00:04:35,333
-Yes, I am! (Ya, benar!)
+00:04:27,483 --> 00:04:30,803
+Sekarang sebuah pertanyaan. Kamu dari Jepang.
 
 78
-00:04:35,533 --> 00:04:38,867
-Pertanyaan tiga. Kata apa yang hilang?
+00:04:31,653 --> 00:04:33,694
+Apakah kamu dari Jepang?
 
 79
-00:04:43,017 --> 00:04:44,824
-Where are you from? (Kamu dari mana?)
+00:04:34,894 --> 00:04:38,232
+Sekarang giliranmu bicara! Dengarkan dan ulangi.
 
 80
-00:04:45,223 --> 00:04:49,194
-Dan kamu? Kamu dari mana? Ceritakan di kolom komentar!
+00:04:38,831 --> 00:04:40,788
+Kamu dari mana?
 
 81
-00:04:49,244 --> 00:04:54,716
+00:04:43,437 --> 00:04:45,394
+Kamu dari mana?
+
+82
+00:04:48,194 --> 00:04:50,202
+Aku dari Turki.
+
+83
+00:04:52,853 --> 00:04:54,860
+Aku dari Turki.
+
+84
+00:04:57,661 --> 00:04:59,617
+Apakah kamu dari Spanyol?
+
+85
+00:05:02,267 --> 00:05:04,225
+Apakah kamu dari Spanyol?
+
+86
+00:05:07,024 --> 00:05:08,807
+Tidak, bukan.
+
+87
+00:05:11,158 --> 00:05:12,942
+Tidak, bukan.
+
+88
+00:05:15,541 --> 00:05:17,317
+Ya, benar!
+
+89
+00:05:19,668 --> 00:05:21,444
+Ya, benar!
+
+90
+00:05:24,043 --> 00:05:26,694
+Bagus sekali! Sekarang jawab aku.
+
+91
+00:05:27,394 --> 00:05:30,723
+Halo! Aku Armin. Kamu dari mana?
+
+92
+00:05:35,923 --> 00:05:38,259
+Bagus! Apakah kamu pelajar?
+
+93
+00:05:43,060 --> 00:05:45,468
+Hebat! Senang bertemu denganmu!
+
+94
+00:05:45,867 --> 00:05:50,312
+Waktunya kuis! Pertanyaan satu. Rosa dari mana?
+
+95
+00:05:54,461 --> 00:05:56,661
+Dia dari Argentina!
+
+96
+00:05:56,860 --> 00:06:00,947
+Pertanyaan dua. Apakah kamu dari Jepang? Ya, ...
+
+97
+00:06:05,098 --> 00:06:06,793
+Yes, I am! (Ya, benar!)
+
+98
+00:06:06,994 --> 00:06:10,329
+Pertanyaan tiga. Kata apa yang hilang?
+
+99
+00:06:14,478 --> 00:06:16,286
+Where are you from? (Kamu dari mana?)
+
+100
+00:06:16,485 --> 00:06:20,067
+Pertanyaan empat. Kata apa yang hilang?
+
+101
+00:06:24,218 --> 00:06:26,281
+You are from Poland. (Kamu dari Polandia.)
+
+102
+00:06:26,482 --> 00:06:30,257
+Pertanyaan lima. Apakah kamu badut? Bukan, ...
+
+103
+00:06:34,408 --> 00:06:36,218
+No, I'm not! (Bukan!)
+
+104
+00:06:36,418 --> 00:06:40,166
+Berapa poinmu? Tulis hasilmu di kolom komentar!
+
+105
+00:06:41,367 --> 00:06:45,336
+Dan kamu? Kamu dari mana? Ceritakan di kolom komentar!
+
+106
+00:06:45,387 --> 00:06:50,860
 Berikutnya: Armin ada di sekolah barunya. Tapi siapa gurunya?
 

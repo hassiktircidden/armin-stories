@@ -23,6 +23,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
   3. "Now you speak!", about 60 to 75 seconds: 5 useful sentences from the story. Armin says it, silence long enough to repeat, then once more. Then one small dialogue in which the viewer answers for himself ("What do you do?" "I'm a ..."). The most common problem of learners is "I understand, but I can't speak".
   4. "Test", 5 questions with 4 seconds each, and at the end "How many points? Write your score in the comments!" People love to post a score.
   5. One personal question to answer with today's grammar, then the next lesson in one sentence.
+  Episode 1 (version 2) already has parts 2 to 5: function lesson() in ep.py (shots sum1 to sum3, say0 to say5, talk0 to talk3, score) and quiz1 to quiz5, silent music in mix.py. Reuse and adapt them, with a new look or idea now and then.
 
 ## Steps
 1. `bash engine/new.sh NN`, then work in /home/claude/work/NN. It holds a copy of the last episode.

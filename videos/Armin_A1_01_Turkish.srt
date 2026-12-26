@@ -291,34 +291,134 @@ Eyvah.
 Bavulumda bir ülke eksik. Artık var. Türkiye! Hoş geldin Armin.
 
 74
-00:04:14,407 --> 00:04:18,850
-Quiz zamanı! Birinci soru. Rosa nereli?
+00:04:14,407 --> 00:04:17,216
+Bugün on iki ülke öğrendin.
 
 75
-00:04:23,000 --> 00:04:25,199
-O Arjantinli!
+00:04:19,216 --> 00:04:22,853
+Ben Armin. Kısa hali: I'm Armin.
 
 76
-00:04:25,399 --> 00:04:29,487
-İkinci soru. Japonyalı mısın? Evet, ...
+00:04:23,303 --> 00:04:26,684
+Sen Yuki'sin. Kısa hali: You're Yuki.
 
 77
-00:04:33,637 --> 00:04:35,333
-Yes, I am! (Evet, öyleyim!)
+00:04:27,483 --> 00:04:30,803
+Şimdi bir soru. Sen Japonyalısın.
 
 78
-00:04:35,533 --> 00:04:38,867
-Üçüncü soru. Boşluğa ne gelir?
+00:04:31,653 --> 00:04:33,694
+Sen Japonyalı mısın?
 
 79
-00:04:43,017 --> 00:04:44,824
-Where are you from? (Nerelisin?)
+00:04:34,894 --> 00:04:38,232
+Şimdi sen konuş! Dinle ve tekrar et.
 
 80
-00:04:45,223 --> 00:04:49,194
-Ya sen? Sen nerelisin? Yorumlarda bize yaz!
+00:04:38,831 --> 00:04:40,788
+Nerelisin?
 
 81
-00:04:49,244 --> 00:04:54,716
+00:04:43,437 --> 00:04:45,394
+Nerelisin?
+
+82
+00:04:48,194 --> 00:04:50,202
+Ben Türkiyeliyim.
+
+83
+00:04:52,853 --> 00:04:54,860
+Ben Türkiyeliyim.
+
+84
+00:04:57,661 --> 00:04:59,617
+İspanyalı mısın?
+
+85
+00:05:02,267 --> 00:05:04,225
+İspanyalı mısın?
+
+86
+00:05:07,024 --> 00:05:08,807
+Hayır, değilim.
+
+87
+00:05:11,158 --> 00:05:12,942
+Hayır, değilim.
+
+88
+00:05:15,541 --> 00:05:17,317
+Evet, öyleyim!
+
+89
+00:05:19,668 --> 00:05:21,444
+Evet, öyleyim!
+
+90
+00:05:24,043 --> 00:05:26,694
+Çok iyi! Şimdi bana cevap ver.
+
+91
+00:05:27,394 --> 00:05:30,723
+Merhaba! Ben Armin. Nerelisin?
+
+92
+00:05:35,923 --> 00:05:38,259
+Güzel! Öğrenci misin?
+
+93
+00:05:43,060 --> 00:05:45,468
+Harika! Tanıştığımıza memnun oldum!
+
+94
+00:05:45,867 --> 00:05:50,312
+Quiz zamanı! Birinci soru. Rosa nereli?
+
+95
+00:05:54,461 --> 00:05:56,661
+O Arjantinli!
+
+96
+00:05:56,860 --> 00:06:00,947
+İkinci soru. Japonyalı mısın? Evet, ...
+
+97
+00:06:05,098 --> 00:06:06,793
+Yes, I am! (Evet, öyleyim!)
+
+98
+00:06:06,994 --> 00:06:10,329
+Üçüncü soru. Boşluğa ne gelir?
+
+99
+00:06:14,478 --> 00:06:16,286
+Where are you from? (Nerelisin?)
+
+100
+00:06:16,485 --> 00:06:20,067
+Dördüncü soru. Boşluğa ne gelir?
+
+101
+00:06:24,218 --> 00:06:26,281
+You are from Poland. (Sen Polonyalısın.)
+
+102
+00:06:26,482 --> 00:06:30,257
+Beşinci soru. Palyaço musun? Hayır, ...
+
+103
+00:06:34,408 --> 00:06:36,218
+No, I'm not! (Hayır, değilim!)
+
+104
+00:06:36,418 --> 00:06:40,166
+Kaç puan aldın? Puanını yorumlara yaz!
+
+105
+00:06:41,367 --> 00:06:45,336
+Ya sen? Sen nerelisin? Yorumlarda bize yaz!
+
+106
+00:06:45,387 --> 00:06:50,860
 Gelecek bölüm: Armin yeni okulunda. Ama öğretmen kim?
 
