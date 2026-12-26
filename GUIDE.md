@@ -36,4 +36,8 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 5. Set the row in PLAN.md to `planned YYYY-MM-DD` and push.
 
 ## Report (to the owner, in Turkish, short and honest)
-Title, link to the video file, planned date and hour, links of the subtitle files to add in YouTube Studio, a line for the pinned comment, views of earlier videos, problems. Say clearly that nobody has listened to the sound yet. If something failed, say what, and that nothing was published. If the repository is over 3 GB, say so.
+Title, link to the video file, planned date and hour, whether subtitles and translated titles were added to the videos already live, a line for the pinned comment, views of earlier videos, problems. Say clearly that nobody has listened to the sound yet. If something failed, say what, and that nothing was published. If the repository is over 3 GB, say so.
+
+## Subtitles and translated titles (automatic, no computer needed)
+The GitHub Actions workflow "YouTube subtitles and titles" (engine/youtube_texts.py) runs every day about 16:37 and 20:37 Istanbul. For each live video whose title contains `A1 English #N`, it uploads videos/Armin_A1_NN_*.srt and the texts in videos/Armin_A1_NN_Translations.txt. So the file names and the title formula must stay exactly like episode 1.
+In each run, read the log of the last workflow run (gh api repos/hassiktircidden/armin-stories/actions/...). If it says LOGIN FAILED, tell the owner that the YouTube key must be renewed. Never print, read or ask for the keys.
