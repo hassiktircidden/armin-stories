@@ -19,7 +19,7 @@ def http(method,url,body=None,headers=None):
 def login():
     global TOKEN
     v=[os.environ.get(k,'').strip() for k in('YT_CLIENT_ID','YT_CLIENT_SECRET','YT_REFRESH_TOKEN')]
-    if not all(v): sys.exit('SETUP NOT FINISHED: add the secrets YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN.')
+    if not all(v): print('SETUP NOT FINISHED: the three keys are not added yet. Nothing was changed.');sys.exit(0)
     b=urllib.parse.urlencode(dict(client_id=v[0],client_secret=v[1],refresh_token=v[2],grant_type='refresh_token')).encode()
     try: TOKEN=http('POST','https://oauth2.googleapis.com/token',b)['access_token']
     except ApiError as e: sys.exit(f'LOGIN FAILED ({e}). The keys are wrong or have expired: make a new refresh token.')
