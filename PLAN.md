@@ -44,3 +44,12 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 38 | Learn Going to with a Story \| A1 English #38 | Who is the surprise party for? | to do |
 | 39 | Learn Seasons and Future Plans with a Story \| A1 English #39 | Will Armin leave the school? | to do |
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
+
+## Target words (the story must cover them; own sentences only)
+- 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
+- 03: the nationalities of the 12 countries in episode 1 (Spanish, Canadian, Japanese, American, Polish, Argentinian, Thai, British, Turkish, Mexican, Brazilian, Italian). We are / You are / They are, aren't.
+- 04: first name, family name, phone number, email address, spelling a name, asking somebody to repeat.
+- 05: mother, father, parents, son, daughter, children, brother, sister, husband, wife. Possessive 's, my, your, his, her.
+- 06: book, phone, desk, key, table, clock, photo, computer, box, chair, cup, pen. This, that, these, those.
+- 07: numbers 1 to 100, 13 or 30, 14 or 40. What, where, who, how old + is / are.
+- 08: How much is / are, by card, cash, change, here you are.

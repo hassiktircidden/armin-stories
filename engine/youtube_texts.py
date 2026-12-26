@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes description or tags; the title only while a video is still private, from videos/titles.json. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -42,8 +42,8 @@ def translations(path):
 def tail(desc):
     L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')]
     return ''.join('\n\n'+'\n'.join(x) for x in(ch,tg) if x)
-PLAYLIST='Slow English Stories for Beginners | {}'
-ABOUT="Armin's English Stories, level {}: slow, easy animated stories in order. Start with number 1. New episodes are added when they come out."
+PLAYLIST='{} English Course with Slow Stories | Step by Step'
+ABOUT="A step-by-step {} English course. Every slow, animated story teaches one topic, and each lesson builds on the last one. Start with lesson 1. New lessons are added when they come out."
 def playlists(eps):
     """eps: (level, number, video id) of public episodes. One public playlist per level; makes it if missing, never removes anything."""
     have={i['snippet']['title']:i['id'] for i in call('GET','playlists',part='snippet',mine='true',maxResults=50).get('items',[])}
@@ -68,7 +68,7 @@ def main():
     if not ids: print('No videos on the channel yet.');return 0
     eps=[];bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
-        s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English #(\d+)',s['title'])
+        s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English (?:Course )?#(\d+)',s['title'])
         if not m: continue
         pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False;st=v.get('status',{})
         if st.get('privacyStatus')=='public': eps.append((m.group(1),int(m.group(2)),vid))
@@ -99,12 +99,16 @@ def main():
                 upload(vid,l,name,open(f,'rb').read());changed=True;print(f'{pre}: subtitle added: {name}')
         except ApiError as e: bad+=1;print(f'{pre}: SUBTITLE ERROR {e}')
         try:
-            f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];ren=st.get('privacyStatus')=='private' and want!=s['title'] and len(want)<=100 and f'{m.group(1)} English #{int(m.group(2))}' in want
-            if ren: loc={};s['title']=want
-            new={l:dict(title=t,description=d+tail(s.get('description',''))) for l,(t,d) in translations(f).items() if l not in loc} if os.path.exists(f) else {}
+            f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];f=os.path.join(ROOT,pre+'_Description.txt');text=open(f,encoding='utf-8').read().strip() if os.path.exists(f) else s.get('description','')
+            ren=st.get('privacyStatus')=='private' and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want))
+            if ren: loc={};s['title']=want;s['description']=text
+            f=os.path.join(ROOT,pre+'_Translations.txt')
+            if ren: new={l:dict(title=t,description=d+tail(text)) for l,(t,d) in translations(f).items()} if os.path.exists(f) else {}
+            else: new=None
+            if new is None: new={l:dict(title=t,description=d+tail(s.get('description',''))) for l,(t,d) in translations(f).items() if l not in loc} if os.path.exists(f) else {}
             if new or ren:
                 loc.update(new);sn={k:s[k] for k in('title','description','tags','categoryId') if k in s};sn['defaultLanguage']=s.get('defaultLanguage') or 'en';sn['defaultAudioLanguage']=s.get('defaultAudioLanguage') or 'en'
-                call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: '+('main title changed; ' if ren else '')+'titles added: '+', '.join(new))
+                call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: '+('main title and description set; ' if ren else '')+'titles added: '+', '.join(new))
         except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: TITLE ERROR {e}')
         if changed: done+=1
     try:

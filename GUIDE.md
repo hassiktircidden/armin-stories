@@ -12,6 +12,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Change the picture often: a new shot at least every 6 to 8 seconds, at least 5 different backgrounds.
 - At most 5 speaking characters. Armin is the main one. 6 to 8 key words plus the grammar target, repeated naturally, not as a list.
 - NO TEMPLATE STORIES. Read the scripts of the last episodes first. Change the place, the kind of problem, the structure and the ending. YouTube may refuse to pay for repetitive, mass-produced videos, and viewers get bored. Do not repeat "Armin asks person after person the same question".
+- VIEWERS MUST SEE THAT THIS IS A COURSE, not random stories (owner's wish, 27 December 2026). In every episode: (1) after the opening scene, at most 4 seconds, a card "Lesson N of 40", the topic and the grammar; (2) the story really teaches the topic: every key word is said clearly, shown as a picture or label, and used in at least 3 different situations; (3) before the quiz a short "Today you learned" card with the words and the grammar pattern; (4) at the end the next lesson and its topic; (5) the block "LESSON N OF 40" in the description and in the translations, and "Lesson N of 40" in the comment, as in episode 1. Words from earlier lessons come back. Say "course" and "lesson"; never name or hint at a textbook or publisher.
 - Each episode works alone. World so far: Armin is Turkish, 24, a new teacher. Rosa (Argentina) is the head teacher, and a clown on Sundays. Yuki (Japan) is a student. Adam (Poland) is a cook. Ana (Brazil) works at the airport information desk.
 - End: quiz with 3 questions (4 second countdown each), a question for the comments, a teaser for the next episode.
 
@@ -25,7 +26,8 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 7. thumb.py: "SLOW ENGLISH", level badge, 2 to 4 word hook, big face with a clear emotion, no spoiler (see the cover rules under Lessons learned). 1280x720 jpg. Look at it.
 8. tr.txt (one translation per tl.json segment), for tr, es, pt, ar and id, then `python3 subs.py Armin_A1_NN`. Also write Armin_A1_NN_Translations.txt (translated title, at most 100 characters, and description per language) in the format of videos/Armin_A1_01_Translations.txt.
 
-9. Write Armin_A1_NN_Comment.txt, the channel's own comment under the video, in English at the episode's level, at most 4 short lines: one easy question that viewers can answer with the grammar of the episode, one honest invitation to subscribe, one teaser for the next episode. New wording every time, no links, no begging, no invented numbers. The workflow posts it once after the video is public. YouTube offers programs no way to pin it.
+9. Write Armin_A1_NN_Description.txt (the full English description, same as in the upload, as in episode 1).
+10. Write Armin_A1_NN_Comment.txt, the channel's own comment under the video, in English at the episode's level, at most 4 short lines: one easy question that viewers can answer with the grammar of the episode, one honest invitation to subscribe, one teaser for the next episode. New wording every time, no links, no begging, no invented numbers. The workflow posts it once after the video is public. YouTube offers programs no way to pin it.
 
 ## Checks before publishing (all must pass, or publish nothing)
 - Length 8:00 to 11:00, audio and video streams the same length, no silent stretch over 8 seconds.
@@ -34,10 +36,10 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
 ## Title rule (from the market research of 27 December 2026; replaces the titles in PLAN.md, which only give the topic)
-`<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English #N`, at most 90 characters. Example: "This Isn't My Suitcase! 🧳 Slow English Story: Countries | A1 English #1". The end `| A1 English #N` must stay exactly like that. Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
+`<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English Course #N`, at most 90 characters. Example: "This Isn't My Suitcase! 🧳 Slow English Story: Countries | A1 English Course #1". The end `| A1 English Course #N` must stay exactly like that. Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
 
 ## Publishing
-1. Copy the mp4, jpg, srt, Translations.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
+1. Copy the mp4, jpg, srt, Translations.txt, Description.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
 2. Media links: https://raw.githubusercontent.com/hassiktircidden/armin-stories/main/videos/FILE (check for HTTP 200).
 3. Date: the first day after the latest date in videos/schedule.json, never a day in the past, never two on one day, never the same episode twice. Hour: 16:00 Istanbul for the first 10 videos; after that use the channel's own data. Add `"Armin_A1_NN": "YYYY-MM-DDT16:00:00+03:00"` to videos/schedule.json and push BEFORE the upload.
 4. The upload is PRIVATE and happens at once, so that YouTube can process full quality early. Metricool createScheduledPost: network youtube, time 5 minutes from now, autoPublish true, privacy **private**, category EDUCATION, madeForKids false, title by the title rule below, videoThumbnailUrl set, up to 10 tags. Description: 2 to 3 sentence hook, what you learn, chapters (first 0:00, each at least 10 seconds), a question, 5 hashtags. Do not use privacy public.
@@ -49,8 +51,8 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 Title, YouTube link (private until its hour, he can watch it when signed in to the channel) and link to the video file, planned date and hour, whether subtitles and translated titles were added to the videos already live, whether the channel's comment was posted under the last live video (the owner can pin it by hand), views of earlier videos, problems. Say clearly that nobody has listened to the sound yet. If something failed, say what, and that nothing was published. If the repository is over 3 GB, say so.
 
 ## Subtitles and translated titles (automatic, no computer needed)
-The GitHub Actions workflow "YouTube subtitles and titles" (engine/youtube_texts.py) runs every day about 07:37, 12:37, 16:07, 16:37 and 20:37 Istanbul. It gives each private video its publishing time from videos/schedule.json. For each video whose title contains `A1 English #N`, it uploads videos/Armin_A1_NN_*.srt and the texts in videos/Armin_A1_NN_Translations.txt. So the file names and the title formula must stay exactly like episode 1.
-It also keeps one public playlist per level ("Slow English Stories for Beginners | A1") and adds each episode once it is public.
+The GitHub Actions workflow "YouTube subtitles and titles" (engine/youtube_texts.py) runs every day about 07:37, 12:37, 16:07, 16:37 and 20:37 Istanbul. It gives each private video its publishing time from videos/schedule.json. For each video whose title ends with `A1 English Course #N`, it uploads videos/Armin_A1_NN_*.srt and the texts in videos/Armin_A1_NN_Translations.txt. So the file names and the title formula must stay exactly like episode 1.
+It also keeps one public playlist per level ("A1 English Course with Slow Stories | Step by Step") and adds each episode once it is public.
 In each run, read the log of the last workflow run (gh api repos/hassiktircidden/armin-stories/actions/...). If it says LOGIN FAILED, tell the owner that the YouTube key must be renewed. Never print, read or ask for the keys.
 
 ## How the channel is doing (part of the report, from Metricool analytics, network youtube)
