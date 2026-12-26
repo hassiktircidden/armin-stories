@@ -40,8 +40,8 @@ def translations(path):
         out[LANG[lang.strip()]]=(t,d)
     return out
 def tail(desc):
-    L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')]
-    return ''.join('\n\n'+'\n'.join(x) for x in(ch,tg) if x)
+    L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')];ts=[l for l in L if l.startswith('📝')]
+    return ''.join('\n\n'+'\n'.join(x) for x in(ts,ch,tg) if x)
 PLAYLIST='{} English Course with Slow Stories | Step by Step'
 ABOUT="A step-by-step {} English course. Every slow, animated story teaches one topic, and each lesson builds on the last one. Start with lesson 1. New lessons are added when they come out."
 def playlists(eps):
