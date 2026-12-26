@@ -1,0 +1,158 @@
+#0
+@open
+N: Armin opens the suitcase.
+!0.5
+@inside
+Armin: What? Big red shoes? A red nose? A chicken?
+@shock
+Armin: This isn't my bag!
+N: His bag is with another person. And his bus is in twenty minutes!
+!2.6
+#1
+@carousel
+N: This is Armin. He is from Turkey. Today is his first day at a new school. He is the new teacher.
+@carousel:Armin
+Armin: My computer is in my bag. My lessons are in my bag. Oh no!
+@clock1
+N: It is two forty. The bus is at three o'clock.
+@carousel
+N: Armin looks at the suitcase. There is no name. But there are ten stickers.
+@stickers
+N: Japan.
+N: Brazil.
+N: Canada.
+N: Italy.
+N: Mexico.
+N: Poland.
+N: Spain.
+N: Thailand.
+N: The UK.
+N: The US.
+@shock2
+Armin: Ten countries! Hmm. Where are you from, clown?
+N: Where is the clown from? What do you think?
+!1.6
+#2
+@yuki
+N: A young woman has a black suitcase.
+@yuki:Armin
+Armin: Excuse me! Hello. I'm Armin.
+@yuki:Yuki
+Yuki: Hi, Armin. I'm Yuki. Are you OK?
+@yuki:Armin
+Armin: No, I'm not! Are you a clown?
+!0.7
+@yuki:Yuki
+Yuki: A clown? No, I'm not! I'm a student.
+@yuki:Armin
+Armin: Oh! I'm sorry. Where are you from?
+@yuki:Yuki
+Yuki: I'm from Japan. And you?
+@yuki:Armin
+Armin: I'm from Turkey. Is this my bag?
+@yuki:Yuki
+Yuki: No, it's my bag. But look! That man has a black bag, too.
+#3
+@adam
+N: The man is very tall. He is very big. And he isn't happy.
+@adam:Armin
+Armin: Excuse me. Are you from Canada?
+@adam:Adam
+Adam: No.
+@adam:Armin
+Armin: Are you from the US?
+@adam:Adam
+Adam: No, I'm not. I'm from Poland.
+@adam:Armin
+Armin: Poland! Poland is on the suitcase! Are you a clown?
+!1.4
+@adam:Adam
+Adam: Am I, a clown?
+@adam
+N: The man opens his bag. Is it Armin's computer?
+!0.9
+@cheese
+N: No. It's cheese. A lot of cheese.
+@adam:Adam
+Adam: I'm Adam. I'm a cook. You're not a cook. And I'm not a clown!
+@adam:Armin
+Armin: I'm very, very sorry.
+#4
+@clock2
+N: It is two fifty-five. Armin runs to the information desk.
+@desk:Armin
+Armin: Help! I'm Armin. I'm from Turkey. My bag is lost, and I'm late!
+@desk:Ana
+Ana: Hello, Armin. I'm Ana. I'm from Brazil. Is your bag black?
+@desk:Armin
+Armin: Yes! Yes! Where is it?
+@desk:Ana
+Ana: It's with an old woman. She's on a bus.
+@desk:Armin
+Armin: On a bus? What bus?
+!0.6
+@desk:Ana
+Ana: Your bus! Run, Armin!
+#5
+@run
+N: Two fifty-eight.
+N: Two fifty-nine.
+@busgo
+N: Three o'clock. The bus doors close.
+Armin: Stop! Please, stop!
+!1.6
+N: The bus stops.
+#6
+@bus
+N: Armin is on the bus. Everyone looks at him. An old woman is on the bus, too. She isn't happy. His bag is next to her.
+@bus:Armin
+Armin: Excuse me. Are you from Spain?
+@bus:Rosa
+Rosa: No, I'm not.
+@bus:Armin
+Armin: Are you from Mexico?
+@bus:Rosa
+Rosa: No. I'm from Argentina.
+@bus:Armin
+Armin: Argentina? But Argentina isn't on the suitcase!
+@bus:Rosa
+Rosa: Of course not. Argentina is my home!
+@bus:Armin
+Armin: So, are you, a clown?
+!1.0
+@bus
+N: The bus is very quiet. The woman takes the red nose.
+!1.2
+@nose:Rosa
+Rosa: Yes, I am!
+!1.4
+@nose
+N: Everyone laughs. Armin laughs, too.
+@nose:Rosa
+Rosa: I'm Rosa. And you're Armin. You're from Turkey. And you're the new teacher!
+@nose:Armin
+Armin: Yes, I am. But, who are you?
+!0.8
+@nose:Rosa
+Rosa: I'm a clown on Sundays. But today is Monday. Today, I'm your boss!
+!1.2
+@nose:Armin
+Armin: Oh no.
+@newsticker
+Rosa: One country isn't on my suitcase. Now it is. Turkey! Welcome, Armin.
+#7
+@quiz1
+N: Quiz time! Question one. Where is Rosa from?
+!4.2
+N: She's from Argentina!
+@quiz2
+N: Question two. Are you from Japan? Yes, I...
+!4.2
+N: Yes, I am!
+@quiz3
+N: Question three. Where... you from?
+!4.2
+N: Where are you from?
+@end
+N: And you? Where are you from? Tell us in the comments!
+N: Next time: Armin is at his new school. But who is the teacher?

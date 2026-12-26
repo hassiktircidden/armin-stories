@@ -1,0 +1,236 @@
+import cairocffi as cairo, math, random
+PI=math.pi
+def rgb(h): return tuple(int(h[i:i+2],16)/255 for i in (1,3,5))
+def col(c,h,a=1): c.set_source_rgba(*rgb(h),a)
+def shade(h,f):
+    r=[max(0,min(1,v*f)) for v in rgb(h)]; return '#%02x%02x%02x'%tuple(int(v*255) for v in r)
+def ell(c,x,y,rx,ry,h,a=1,rot=0):
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(rx,ry);c.new_path();c.arc(0,0,1,0,2*PI);c.restore();col(c,h,a);c.fill()
+def rr(c,x,y,w,h,r,fill=None,a=1):
+    c.new_path();r=min(r,w/2,h/2)
+    c.arc(x+w-r,y+r,r,-PI/2,0);c.arc(x+w-r,y+h-r,r,0,PI/2);c.arc(x+r,y+h-r,r,PI/2,PI);c.arc(x+r,y+r,r,PI,1.5*PI);c.close_path()
+    if fill: col(c,fill,a);c.fill()
+def poly(c,p,h,a=1):
+    c.new_path();c.move_to(*p[0]);[c.line_to(*q) for q in p[1:]];c.close_path();col(c,h,a);c.fill()
+def line(c,p,h,w,a=1):
+    c.new_path();c.move_to(*p[0]);[c.line_to(*q) for q in p[1:]];col(c,h,a);c.set_line_width(w);c.set_line_cap(1);c.set_line_join(1);c.stroke()
+def curve(c,p,h,w):
+    c.new_path();c.move_to(*p[0]);c.curve_to(*p[1],*p[2],*p[3]);col(c,h);c.set_line_width(w);c.set_line_cap(1);c.stroke()
+
+# skin, hair colour, hair style, top colour, top style, legs colour, height scale, extras
+K=dict(
+ Armin=('#e8b48c','#2b1d18','tousle','#f2b632','hoodie','#34507a',1.0,'badge'),
+ Jack=('#f6cfb4','#c8662e','side','#3d6b57','shirt','#3a3a48',1.12,'badge beard'),
+ Emma=('#f8d6c0','#a8452a','long','#5b7fc4','sweater','#2f3a55',.97,'badge'),
+ Marco=('#e6b48e','#2a201c','side','#c8453c','shirt','#3a3a48',1.03,'badge mous'),
+ Hanna=('#f7d3bb','#e6c06a','bob','#4b9aa8','blazer','#2f3a55',.98,'badge glasses'),
+ Piotr=('#f4ccb0','#8a6a48','short','#6b5aa8','sweater','#3a3a48',1.06,'badge'),
+ Elsa=('#fadcc8','#f0d68c','bun','#e58aa0','sweater','#46506e',1.0,'badge'),
+ Sofia=('#e2ad84','#4a2c20','curly','#2f8f6b','blazer','#2f3a55',.96,'badge'),
+ Yuki=('#f5d2b2','#1f1a22','bob','#e8686a','sweater','#3b4468',.93,'badge'),
+ Wei=('#efc69e','#1f1a22','short','#3f7fb8','hoodie','#30343f',1.02,'badge'),
+ Priya=('#b97c52','#1e1615','braid','#e08a2c','dress','#7a3d78',.95,'badge'),
+ Minh=('#e9bf94','#221c1e','side','#58a55c','shirt','#3a3f55',.97,'badge glasses'),
+ Omar=('#c48a5e','#1d1614','curlys','#e9e2d2','shirt','#5a4a3c',1.06,'badge beard'),
+ Ada=('#7a4a30','#1b1312','afro','#f0b429','dress','#a8452a',1.0,'badge'),
+ Eleni=('#e9b993','#3a241b','long','#5aa6d6','blazer','#38405c',.97,'badge'),
+ Carmen=('#e0a67c','#201715','bun','#d23f4a','dress','#8a2b34',.98,'badge'),
+ Ivan=('#f7d5bf','#b9a27a','short','#46566f','sweater','#30343f',1.1,'badge beard'),
+ Liam=('#eebc96','#d9a648','tousle','#3fa7a0','tee','#8a7350',1.06,'badge'),
+ Ana=('#a86c46','#22160f','curly','#f4d03a','tee','#2e8b57',.98,'badge'),
+ Emily=('#f3c9ac','#8a4b2c','pony','#4668b0','tee','#3a4a70',.99,'badge'),
+ Diego=('#c98f62','#1f1715','short','#3b8f5a','shirt','#3a3340',1.0,'badge mous'),
+ Lucas=('#e6b48e','#4b3222','tousle','#7ec0ea','tee','#33415f',1.05,'badge'),
+ Valentina=('#c99068','#f2efec','bun','#8a4f9e','blazer','#4a3560',.96,'glasses old'),
+)
+_r=random.Random(5)
+for i in range(40):
+    K[f'x{i}']=(_r.choice(['#f6cfb4','#e2ad84','#c48a5e','#7a4a30','#f5d2b2']),_r.choice(['#2b1d18','#8a4b2c','#d9b25a','#1f1a22','#8b8b90']),_r.choice(['short','side','bob','long','bun','curly','tousle','pony','curlys']),_r.choice(['#7fa8c9','#c98a7f','#8fb996','#c9b37f','#a38fc0','#7f8fa8','#d0a0b0']),_r.choice(['shirt','sweater','blazer','tee']),'#4a5068',_r.uniform(.92,1.08),'badge')
+
+def ik(s,h,l1,l2,bend):
+    dx,dy=h[0]-s[0],h[1]-s[1];d=max(1e-3,math.hypot(dx,dy));m=l1+l2-1
+    if d>m: h=(s[0]+dx*m/d,s[1]+dy*m/d);d=m
+    a=math.acos(max(-1,min(1,(l1*l1+d*d-l2*l2)/(2*l1*d))));b=math.atan2(dy,dx)+bend*a
+    return (s[0]+l1*math.cos(b),s[1]+l1*math.sin(b)),h
+
+POSES={ # right-screen hand (hx,hy) and left-screen hand, relative to feet origin
+ 'rest':((88,-212),(-88,-212)),'hold':((42,-292),(-42,-292)),'open':((128,-300),(-128,-300)),
+ 'wave':((150,-470),(-88,-212)),'self':((22,-335),(-88,-212)),'point':((165,-360),(-88,-212)),
+ 'up':((130,-560),(-130,-560)),'clap':((14,-360),(-14,-360)),'eat':((34,-425),(-60,-260)),'desk':((70,-262),(-70,-262)),'show':((95,-400),(-88,-212)),'shy':((22,-262),(-22,-262)),
+}
+def notebook(c,x,y,s=1,rot=0,open_=False,color='#2f6fc4'):
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s)
+    if open_:
+        rr(c,-62,-38,124,78,6,color);rr(c,-57,-36,56,70,3,'#fffaf0');rr(c,1,-36,56,70,3,'#fffaf0')
+    else:
+        rr(c,-34,-44,68,88,7,color);rr(c,-34,-44,14,88,5,shade(color,.75));rr(c,-10,-24,34,18,3,'#ffffff',.85)
+    c.restore()
+
+def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False,look=0,walk=0,item=None,dance=0,legs=True,nose=False,seed=None,blush=0):
+    sk,hc,hs,tc,ts,lc,ht,ex=K[name];ph=(hash_(name)%100)/100*6.28
+    sd=shade(sk,.86);td=shade(tc,.82)
+    c.save();c.translate(x,y);c.scale(s*ht,s*ht)
+    if legs: ell(c,0,4,95,13,'#1c2340',.16)
+    br=math.sin(t*2.1+ph)*2
+    dx=0
+    if dance: dx=math.sin(t*5+ph)*14*dance;br+=abs(math.sin(t*5+ph))*-12*dance
+    drop=105 if sit else 0
+    if walk: br-=abs(math.sin(t*7))*7
+    # legs
+    if legs:
+        if sit:
+            for sg in(-1,1):
+                line(c,[(sg*40,-128),(sg*42,-14)],lc,40);rr(c,sg*42-24+sg*4,-18,48,22,10,'#2c2a33')
+        else:
+            for sg in(-1,1):
+                sw=math.sin(t*7+(PI if sg>0 else 0))*34 if walk else 0
+                k=(sg*30+sw*.4+dx*.5,-112);f=(sg*32+sw,-14-(max(0,sw*.4*sg*-1) if walk else 0))
+                line(c,[(sg*27+dx,-215),k,f],lc,42);rr(c,f[0]-23+sg*4,f[1]-6,48,22,10,'#2c2a33')
+    c.translate(dx,drop+br)
+    if sit and legs:
+        for sg in(-1,1): ell(c,sg*40,-222,32,27,shade(lc,1.12))
+    hx0=face*7;hy=-498
+    bob=math.sin(t*3.3+ph)*1.5+talk*3
+    hd=lambda:(c.translate(hx0*.4,bob),c.translate(0,-425),c.rotate(math.sin(t*1.3+ph)*.018+(dance and math.sin(t*5+ph)*.07)),c.translate(0,425))
+    # back hair
+    c.save();hd()
+    if hs in('long','braid'): rr(c,-78,-560,156,215 if hs=='long' else 150,60,shade(hc,.85))
+    if hs=='bob': rr(c,-82,-565,164,150,58,shade(hc,.85))
+    if hs=='curly':
+        for a in range(11):
+            an=PI*(.86+a*.128);ell(c,math.cos(an)*74,-488+math.sin(an)*72+(30 if a in(0,10) else 0),33,33,shade(hc,.88))
+        for sg in(-1,1): ell(c,sg*78,-440,30,34,shade(hc,.88));ell(c,sg*72,-402,25,25,shade(hc,.88))
+    if hs=='afro': ell(c,0,-530,112,104,hc)
+    if hs=='bun': ell(c,0,-598,34,31,shade(hc,.9))
+    if hs=='pony': c.save();c.translate(-60,-545);c.rotate(.35);ell(c,-22,48,27,72,shade(hc,.85));c.restore()
+    c.restore()
+    # skirt for dress
+    if ts=='dress' and legs and not sit: poly(c,[(-58,-250),(58,-250),(88,-105),(-88,-105)],tc)
+    # torso
+    rr(c,-19,-442,38,50,14,sd)
+    c.new_path();c.move_to(-30,-418);c.curve_to(-70,-412,-82,-396,-80,-360);c.line_to(-66,-206);c.curve_to(-40,-196,40,-196,66,-206);c.line_to(80,-360);c.curve_to(82,-396,70,-412,30,-418);c.curve_to(14,-404,-14,-404,-30,-418);c.close_path();col(c,tc);c.fill()
+    if ts=='shirt':
+        poly(c,[(-32,-422),(-4,-396),(-26,-376)],shade(tc,1.18));poly(c,[(32,-422),(4,-396),(26,-376)],shade(tc,1.18));line(c,[(0,-394),(0,-208)],td,3)
+        for q in range(4): ell(c,7,-370+q*42,3.5,3.5,'#ffffff',.8)
+    if ts=='blazer':
+        poly(c,[(-28,-417),(28,-417),(0,-300)],'#fbf6ee');line(c,[(-28,-417),(0,-300),(28,-417)],td,9);line(c,[(0,-300),(0,-206)],td,3)
+    if ts=='sweater':
+        for q in(-340,-318): line(c,[(-74,q),(74,q)],shade(tc,1.22),8)
+        line(c,[(-28,-414),(-12,-404),(12,-404),(28,-414)],td,8)
+    if ts=='hoodie':
+        line(c,[(-34,-416),(-20,-398),(20,-398),(34,-416)],td,15);line(c,[(-12,-396),(-13,-352)],'#ffffff',4);line(c,[(12,-396),(13,-356)],'#ffffff',4);rr(c,-40,-268,80,46,14,td,.55)
+    if ts=='dress':
+        for q in range(9): ell(c,-52+(q%3)*52,-360+(q//3)*50,6,6,shade(tc,1.35),.7)
+    if 'badge' in ex and pose not in('hold',):
+        line(c,[(-24,-412),(0,-318),(24,-412)],'#1f7f8c',5);rr(c,-24,-322,48,34,5,'#ffffff');rr(c,-24,-322,48,10,4,'#1f7f8c');line(c,[(-14,-301),(14,-301)],'#9aa3b5',4)
+    # arms
+    (rx,ry),(lx,ly)=POSES[pose]
+    if pose=='wave': rx+=math.sin(t*9)*24
+    if pose=='clap': q=abs(math.sin(t*9))*20;rx+=q;lx-=q
+    if pose=='open': ry+=math.sin(t*2.4)*8;ly+=math.sin(t*2.4+1)*8
+    if pose=='eat': ry+=math.sin(t*3)*7
+    if pose in('up',) or dance:
+        ry+=math.sin(t*5+ph)*24;ly+=math.sin(t*5+ph+2)*24
+    if walk: ry+=0;rx+=math.sin(t*7)*20;lx+=math.sin(t*7)*20
+    if face<0 and pose in('point','show','wave'): (rx,ry),(lx,ly)=(-lx,ly),(-rx,ry)
+    front=pose in('hold','clap','self','eat','shy','desk')
+    def arm(sg,h):
+        sh=(sg*68,-384);e,h=ik(sh,h,98,94,sg*(1 if h[1]>-420 else -1)*-1)
+        if ts not in('tee','dress'): line(c,[sh,e,h],td,38)
+        else:
+            line(c,[sh,e,h],sk,27);m=(sh[0]+(e[0]-sh[0])*.6,sh[1]+(e[1]-sh[1])*.6);line(c,[sh,m],td,40)
+        ell(c,h[0],h[1],19,19,sk);return h
+    if pose=='hold' or item=='book':
+        notebook(c,0,-318,1.15,0,True) if pose=='hold' else None
+    hl=arm(-1,(lx,ly));hr=arm(1,(rx,ry))
+    if item=='closed': notebook(c,hr[0] if face>=0 else hl[0],(hr if face>=0 else hl)[1]-34,1.0,.1)
+    if item=='sushi':
+        c.save();c.translate(0,-278);rr(c,-70,-18,140,38,8,'#3a2520')
+        for q in range(4): ell(c,-48+q*32,-14,13,11,'#ffffff');ell(c,-48+q*32,-18,9,6,['#f27d52','#e24b4b'][q%2])
+        c.restore()
+    # head
+    c.save();hd()
+    f=face*13+look*4
+    for sg in(-1,1): ell(c,sg*67-face*6,hy+4,13,17,sd)
+    c.new_path();c.move_to(-67,hy-14);c.curve_to(-70,hy-94,70,hy-94,67,hy-14);c.curve_to(67,hy+48,36,hy+76,0,hy+76);c.curve_to(-36,hy+76,-67,hy+48,-67,hy-14);c.close_path();col(c,sk);c.fill()
+    if 'beard' in ex:
+        c.new_path();c.move_to(-66,hy+4);c.curve_to(-64,hy+58,-36,hy+88,0,hy+88);c.curve_to(36,hy+88,64,hy+58,66,hy+4);c.curve_to(50,hy+22,34,hy+20,f+0,hy+20);c.curve_to(-34,hy+20,-50,hy+22,-66,hy+4);c.close_path();col(c,shade(hc,.95));c.fill()
+    if 'beard' not in ex:
+     for sg in(-1,1): ell(c,sg*41+f*.8,hy+25,14,9,'#ef6f6a',.55 if blush else .24)
+    blink=((t*1.0+ph*1.7)%3.7)<.13
+    sad=mood=='sad' or mood=='nervous'
+    for sg in(-1,1):
+        ex_=sg*25+f;ey=hy+2
+        if blink: line(c,[(ex_-9,ey),(ex_+9,ey)],'#2a2230',5)
+        elif mood=='laugh': curve(c,[(ex_-11,ey+4),(ex_-6,ey-9),(ex_+6,ey-9),(ex_+11,ey+4)],'#2a2230',5.5)
+        else:
+            ell(c,ex_+look*2,ey,8.5,11.5 if mood!='wow' else 14,'#2a2230');ell(c,ex_+3+look*2,ey-4,3,3.6,'#ffffff')
+        by=ey-(27 if mood!='wow' else 35)
+        bi,bo=(by-6,by+4) if sad else (by+10,by-3) if mood=='serious' else (by,by)
+        if sg>0: curve(c,[(ex_-13,bi),(ex_-5,bi-5),(ex_+5,bo-5),(ex_+14,bo+2)],shade(hc,.8) if 'old' not in ex else '#b9b2b0',6)
+        else: curve(c,[(ex_-14,bo+2),(ex_-5,bo-5),(ex_+5,bi-5),(ex_+13,bi)],shade(hc,.8) if 'old' not in ex else '#b9b2b0',6)
+        if 'glasses' in ex: c.new_path();c.arc(ex_,ey+1,20,0,2*PI);col(c,'#3a3346');c.set_line_width(4);c.stroke()
+    if 'glasses' in ex: line(c,[(f-6,hy),(f+6,hy)],'#3a3346',4)
+    if 'old' in ex:
+        for sg in(-1,1): curve(c,[(sg*30+f,hy+30),(sg*36+f,hy+36),(sg*36+f,hy+44),(sg*31+f,hy+50)],sd,3)
+    curve(c,[(f*1.25-3,hy+8),(f*1.25+7,hy+20),(f*1.25+4,hy+24),(f*1.25-5,hy+23)],shade(sk,.74),4)
+    if nose: ell(c,f*1.25,hy+18,19,18,'#e02b2b');ell(c,f*1.25-6,hy+11,5,4,'#ffffff',.8)
+    if 'mous' in ex: curve(c,[(f-21,hy+37),(f-9,hy+25),(f+9,hy+25),(f+21,hy+37)],shade(hc,.95),9)
+    my=hy+43
+    if talk>.12:
+        w=15+5*math.sin(t*8.7+ph);h=4+15*min(1,talk)
+        ell(c,f,my+3,w,h,'#7a2430')
+        if h>9:
+            c.save();c.new_path();c.save();c.translate(f,my+3);c.scale(w,h);c.arc(0,0,1,0,2*PI);c.restore();c.clip();ell(c,f,my+3+h,w*.8,h*.7,'#e8707a');c.rectangle(f-w,my+3-h,2*w,h*.42);col(c,'#ffffff');c.fill();c.restore()
+    elif mood=='laugh':
+        c.new_path();c.move_to(f-24,my-6);c.curve_to(f-20,my+24,f+20,my+24,f+24,my-6);c.close_path();col(c,'#7a2430');c.fill();rr(c,f-19,my-6,38,8,3,'#ffffff')
+    elif mood=='sad': curve(c,[(f-16,my+9),(f-8,my-3),(f+8,my-3),(f+16,my+9)],'#8a3a3a',5)
+    elif mood=='nervous': curve(c,[(f-16,my+3),(f-6,my-5),(f+5,my+9),(f+16,my)],'#8a3a3a',5)
+    elif mood=='serious': curve(c,[(f-15,my+4),(f-6,my+1),(f+6,my+1),(f+15,my+4)],'#8a3a3a',5)
+    elif mood=='wow': ell(c,f,my+3,8,10,'#7a2430')
+    else: curve(c,[(f-19,my-3),(f-10,my+11),(f+10,my+11),(f+19,my-3)],'#8a3a3a',5)
+    # front hair
+    col(c,hc);c.new_path()
+    if hs in('short','side','tousle','bob','long','pony','bun','braid','curlys','curly','afro'):
+        top=hy-88
+        c.move_to(-72,hy-2);c.curve_to(-86,top+4,-40,top-14,0,top-12);c.curve_to(44,top-14,86,top+6,72,hy-2)
+        if hs in('short',): c.curve_to(66,hy-34,52,hy-44,40,hy-46);c.line_to(-40,hy-46);c.curve_to(-52,hy-44,-66,hy-34,-72,hy-2)
+        elif hs in('side',): c.curve_to(66,hy-30,56,hy-40,48,hy-48);c.curve_to(10,hy-34,-30,hy-46,-42,hy-62);c.curve_to(-56,hy-44,-64,hy-30,-72,hy-2)
+        elif hs=='tousle':
+            c.curve_to(68,hy-28,60,hy-36,54,hy-44)
+            for px in(34,12,-10,-32,-52): c.line_to(px+12,hy-34-(px%3)*4);c.line_to(px,hy-54)
+            c.curve_to(-62,hy-38,-68,hy-24,-72,hy-2)
+        elif hs=='bob': c.curve_to(70,hy-24,64,hy-34,60,hy-38);c.line_to(-60,hy-38);c.curve_to(-64,hy-34,-70,hy-24,-72,hy-2)
+        else: c.curve_to(60,hy-30,34,hy-52,14,hy-62);c.curve_to(-20,hy-46,-56,hy-36,-72,hy-2)
+        c.close_path();c.fill()
+    if hs=='tousle':
+        for px,r in((-40,.5),(-10,.1),(22,-.3),(48,-.6)): c.save();c.translate(px,hy-92);c.rotate(-r);poly(c,[(-20,14),(2,-18),(20,14)],hc);c.restore()
+    if hs in('bob',):
+        for sg in(-1,1): rr(c,sg*68-13,hy-40,26,92,12,hc)
+    if hs=='long':
+        for sg in(-1,1): rr(c,sg*71-13,hy-34,26,150,13,hc)
+    if hs=='braid':
+        for q in range(6): ell(c,70+q*2,hy+16+q*27,16-q,17,hc)
+        rr(c,64,hy+172,26,9,4,'#e8486a')
+    if hs in('curlys','curly','afro'):
+        for q in range(7): ell(c,-60+q*20,hy-66-14*math.sin(q/6*PI),20,20,hc)
+    c.restore()
+    if item=='pizza':
+        c.save();c.translate(hr[0]-4,hr[1]-16);c.rotate(-.5);poly(c,[(-30,-26),(30,-26),(0,42)],'#f4c04c');rr(c,-34,-36,68,16,8,'#c98540');ell(c,-8,-8,8,8,'#c8402f');ell(c,9,4,7,7,'#c8402f');c.restore()
+    c.restore()
+def hash_(n): return sum((i+3)*ord(ch)*7 for i,ch in enumerate(n))
+
+for k_ in list(K): K[k_]=K[k_][:7]+(K[k_][7].replace('badge','').strip(),)
+K['Adam']=('#f4ccb0','#6b4a30','short','#4f5d73','sweater','#30343f',1.2,'beard')
+K['Rosa']=('#e0aa82','#e9e5e2','bun','#7a3f94','blazer','#4a3560',.95,'old')
+def bag(c,x,y,s=1,color='#2c2f3a',flags=None,tr=False):
+    """standing suitcase, base at y"""
+    c.save();c.translate(x,y);c.scale(s,s);ell(c,0,4,92,11,'#1c2340',.18)
+    rr(c,-26,-268,52,62,12,'#8d94a3');rr(c,-15,-258,30,54,8,'#dfe3ea',.6)
+    for q in(-52,52): ell(c,q,-5,11,11,'#15171d')
+    rr(c,-82,-222,164,212,20,color);rr(c,-82,-222,164,212,20,'#ffffff',.05)
+    for q in(-44,0,44): rr(c,q-3,-206,6,180,3,'#ffffff',.09)
+    if flags:
+        import base
+        for i,k in enumerate(flags): c.save();c.translate([-42,8,44,-30,30,-46,12,46,-20,30][i],[-186,-182,-150,-142,-112,-100,-76,-66,-46,-34][i]);c.rotate([-.2,.12,-.1,.15,.22,-.12,-.18,.1,.08,-.15][i]);base.dflag(c,k,-20,-15,40);c.restore()
+    c.restore()

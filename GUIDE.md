@@ -1,0 +1,39 @@
+# Armin's English Stories: production guide
+
+YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool brand id 9296421, time zone Europe/Istanbul.
+One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
+
+## What every episode must be
+- Global audience. Everything on screen, title and description in English. Subtitles in English, Turkish, Spanish, Portuguese.
+- Original story. Do not copy text from any book, film or other channel, and no known characters. Never name a textbook.
+- 5 to 6 minutes, about 520 to 620 words at the level in PLAN.md, short sentences, slow voice (speeds in tts.py stay as they are; the owner likes the voices).
+- The problem starts in the first 10 seconds. A real goal, a deadline or a secret, at least one setback, and a surprise near the end.
+- At most 5 speaking characters. Armin is the main one. 6 to 8 key words plus the grammar target, repeated naturally, not as a list.
+- NO TEMPLATE STORIES. Read the scripts of the last episodes first. Change the place, the kind of problem, the structure and the ending. YouTube may refuse to pay for repetitive, mass-produced videos, and viewers get bored. Do not repeat "Armin asks person after person the same question".
+- Each episode works alone. World so far: Armin is Turkish, 24, a new teacher. Rosa (Argentina) is the head teacher, and a clown on Sundays. Yuki (Japan) is a student. Adam (Poland) is a cook. Ana (Brazil) works at the airport information desk.
+- End: quiz with 3 questions (4 second countdown each), a question for the comments, a teaser for the next episode.
+
+## Steps
+1. `bash engine/new.sh NN`, then work in /home/claude/work/NN. It holds a copy of the last episode.
+2. Write script.txt. `#n` scene, `@shot` or `@shot:Name` (close-up), `!1.5` extra pause, `Speaker: text`. Speakers and voices are in tts.py (V); add new ones there and in rig.py (K).
+3. `python3 tts.py` makes voice.wav and tl.json (about 3 minutes).
+4. Rewrite ep.py for the new story: SH (shots, cast, camera), inserts, props, quiz Q, splash, clock or other tension device. New backgrounds go in bg.py. ep.py finds lines with tt('text'), so update every tt() call. Do the same in mix.py and thumb.py.
+5. Draw stills with `python3 ep.py s SECONDS...`, one for every shot and every key moment. LOOK at them all. Fix cropped heads, covered faces, text overlaps, wrong props, missing glyphs.
+6. `python3 mix.py`, then `bash build.sh Armin_A1_NN_Title_Words.mp4`. Look at 8 or more frames from the finished file.
+7. thumb.py: 2 or 3 word hook, big level tag, no spoiler. 1280x720 jpg. Look at it.
+8. tr.txt (one translation per tl.json segment), then `python3 subs.py Armin_A1_NN`.
+
+## Checks before publishing (all must pass, or publish nothing)
+- Length 4:30 to 7:00, audio and video streams the same length, no silent stretch over 8 seconds.
+- Script: correct English, right level, quiz answers right, captions match the voice text.
+- Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
+
+## Publishing
+1. Copy the mp4, jpg and srt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
+2. Media links: https://raw.githubusercontent.com/hassiktircidden/armin-stories/main/videos/FILE (check for HTTP 200).
+3. Date: the first day with no Metricool post, after the latest one already planned or published. Never two on one day, never the same episode twice. Hour: 16:00 Istanbul for the first 10 videos; after that use the channel's own data.
+4. createScheduledPost, network youtube, autoPublish true, privacy public, category EDUCATION, madeForKids false, title from PLAN.md, videoThumbnailUrl set, up to 10 tags. Description: 2 to 3 sentence hook, what you learn, chapters (first 0:00, each at least 10 seconds), a question, 5 hashtags.
+5. Set the row in PLAN.md to `planned YYYY-MM-DD` and push.
+
+## Report (to the owner, in Turkish, short and honest)
+Title, link to the video file, planned date and hour, links of the subtitle files to add in YouTube Studio, a line for the pinned comment, views of earlier videos, problems. Say clearly that nobody has listened to the sound yet. If something failed, say what, and that nothing was published. If the repository is over 3 GB, say so.

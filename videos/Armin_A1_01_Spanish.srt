@@ -1,0 +1,324 @@
+1
+00:00:00,600 --> 00:00:03,219
+Armin abre la maleta.
+
+2
+00:00:03,919 --> 00:00:08,114
+¿Qué? ¿Zapatos rojos grandes? ¿Una nariz roja? ¿Un pollo?
+
+3
+00:00:08,314 --> 00:00:10,540
+¡Esta no es mi maleta!
+
+4
+00:00:10,740 --> 00:00:16,244
+Su maleta la tiene otra persona. ¡Y su autobús sale en veinte minutos!
+
+5
+00:00:19,244 --> 00:00:22,427
+Este es Armin. Es de Turquía.
+
+6
+00:00:22,477 --> 00:00:27,606
+Hoy es su primer día en una escuela nueva. Es el nuevo profesor.
+
+7
+00:00:27,806 --> 00:00:33,805
+Mi ordenador está en mi maleta. Mis clases están en mi maleta. ¡Oh, no!
+
+8
+00:00:34,005 --> 00:00:38,309
+Son las dos y cuarenta. El autobús sale a las tres.
+
+9
+00:00:38,509 --> 00:00:42,325
+Armin mira la maleta. No hay ningún nombre.
+
+10
+00:00:42,375 --> 00:00:44,629
+Pero hay diez pegatinas.
+
+11
+00:00:44,829 --> 00:00:46,169
+Japón.
+
+12
+00:00:46,219 --> 00:00:47,512
+Brasil.
+
+13
+00:00:47,562 --> 00:00:48,834
+Canadá.
+
+14
+00:00:48,884 --> 00:00:50,104
+Italia.
+
+15
+00:00:50,154 --> 00:00:51,741
+México.
+
+16
+00:00:51,791 --> 00:00:53,099
+Polonia.
+
+17
+00:00:53,149 --> 00:00:54,436
+España.
+
+18
+00:00:54,486 --> 00:00:55,824
+Tailandia.
+
+19
+00:00:55,874 --> 00:00:57,442
+El Reino Unido.
+
+20
+00:00:57,492 --> 00:00:59,302
+Estados Unidos.
+
+21
+00:00:59,502 --> 00:01:03,355
+¡Diez países! Hmm. ¿De dónde eres, payaso?
+
+22
+00:01:03,555 --> 00:01:06,871
+¿De dónde es el payaso? ¿Qué crees tú?
+
+23
+00:01:08,871 --> 00:01:11,997
+Una mujer joven tiene una maleta negra.
+
+24
+00:01:12,197 --> 00:01:15,093
+¡Disculpa! Hola. Soy Armin.
+
+25
+00:01:15,293 --> 00:01:18,297
+Hola, Armin. Soy Yuki. ¿Estás bien?
+
+26
+00:01:18,497 --> 00:01:21,426
+¡No! ¿Eres un payaso?
+
+27
+00:01:22,326 --> 00:01:25,262
+¿Un payaso? ¡No! Soy estudiante.
+
+28
+00:01:25,462 --> 00:01:28,495
+¡Oh! Lo siento. ¿De dónde eres?
+
+29
+00:01:28,695 --> 00:01:31,051
+Soy de Japón. ¿Y tú?
+
+30
+00:01:31,251 --> 00:01:34,732
+Soy de Turquía. ¿Esta es mi maleta?
+
+31
+00:01:34,932 --> 00:01:39,494
+No, es mi maleta. ¡Pero mira! Ese hombre también tiene una maleta negra.
+
+32
+00:01:39,894 --> 00:01:45,048
+El hombre es muy alto. Es muy grande. Y no está contento.
+
+33
+00:01:45,248 --> 00:01:48,504
+Disculpe. ¿Es usted de Canadá?
+
+34
+00:01:48,704 --> 00:01:49,900
+No.
+
+35
+00:01:50,100 --> 00:01:52,499
+¿Es de Estados Unidos?
+
+36
+00:01:52,699 --> 00:01:55,753
+No. Soy de Polonia.
+
+37
+00:01:55,953 --> 00:02:00,464
+¡Polonia! ¡Polonia está en la maleta! ¿Es usted un payaso?
+
+38
+00:02:02,064 --> 00:02:04,266
+¿Yo, un payaso?
+
+39
+00:02:04,466 --> 00:02:08,887
+El hombre abre su maleta. ¿Es el ordenador de Armin?
+
+40
+00:02:09,987 --> 00:02:13,335
+No. Es queso. Mucho queso.
+
+41
+00:02:13,535 --> 00:02:17,767
+Soy Adam. Soy cocinero. Tú no eres cocinero. ¡Y yo no soy un payaso!
+
+42
+00:02:17,967 --> 00:02:20,302
+Lo siento mucho, mucho.
+
+43
+00:02:20,702 --> 00:02:25,981
+Son las dos y cincuenta y cinco. Armin corre al mostrador de información.
+
+44
+00:02:26,181 --> 00:02:31,715
+¡Ayuda! Soy Armin. Soy de Turquía. ¡He perdido mi maleta y llego tarde!
+
+45
+00:02:31,915 --> 00:02:36,629
+Hola, Armin. Soy Ana. Soy de Brasil. ¿Tu maleta es negra?
+
+46
+00:02:36,829 --> 00:02:39,122
+¡Sí! ¡Sí! ¿Dónde está?
+
+47
+00:02:39,322 --> 00:02:42,501
+La tiene una mujer mayor. Está en un autobús.
+
+48
+00:02:42,701 --> 00:02:44,966
+¿En un autobús? ¿Qué autobús?
+
+49
+00:02:45,766 --> 00:02:48,285
+¡Tu autobús! ¡Corre, Armin!
+
+50
+00:02:48,685 --> 00:02:50,464
+Las dos y cincuenta y ocho.
+
+51
+00:02:50,514 --> 00:02:52,417
+Las dos y cincuenta y nueve.
+
+52
+00:02:52,617 --> 00:02:55,924
+Las tres. Las puertas del autobús se cierran.
+
+53
+00:02:56,124 --> 00:02:58,283
+¡Pare! ¡Por favor, pare!
+
+54
+00:03:00,083 --> 00:03:01,990
+El autobús para.
+
+55
+00:03:02,390 --> 00:03:06,231
+Armin está en el autobús. Todos lo miran.
+
+56
+00:03:06,281 --> 00:03:10,522
+También hay una mujer mayor en el autobús. No está contenta.
+
+57
+00:03:10,572 --> 00:03:12,899
+La maleta de Armin está a su lado.
+
+58
+00:03:13,099 --> 00:03:16,365
+Disculpe. ¿Es usted de España?
+
+59
+00:03:16,565 --> 00:03:18,561
+No.
+
+60
+00:03:18,761 --> 00:03:21,117
+¿Es de México?
+
+61
+00:03:21,317 --> 00:03:24,093
+No. Soy de Argentina.
+
+62
+00:03:24,293 --> 00:03:29,264
+¿Argentina? ¡Pero Argentina no está en la maleta!
+
+63
+00:03:29,464 --> 00:03:33,033
+Claro que no. ¡Argentina es mi casa!
+
+64
+00:03:33,233 --> 00:03:35,326
+Entonces, ¿es usted un payaso?
+
+65
+00:03:36,526 --> 00:03:41,404
+El autobús está en silencio. La mujer toma la nariz roja.
+
+66
+00:03:42,804 --> 00:03:44,774
+¡Sí, lo soy!
+
+67
+00:03:46,374 --> 00:03:49,868
+Todos se ríen. Armin también se ríe.
+
+68
+00:03:50,068 --> 00:03:53,624
+Soy Rosa. Y tú eres Armin. Eres de Turquía.
+
+69
+00:03:53,674 --> 00:03:56,119
+¡Y eres el nuevo profesor!
+
+70
+00:03:56,319 --> 00:03:59,156
+Sí, lo soy. Pero, ¿quién es usted?
+
+71
+00:04:00,156 --> 00:04:05,321
+Los domingos soy payasa. Pero hoy es lunes. ¡Hoy soy tu jefa!
+
+72
+00:04:06,721 --> 00:04:08,151
+Oh, no.
+
+73
+00:04:08,351 --> 00:04:14,007
+Falta un país en mi maleta. Ahora ya está. ¡Turquía! Bienvenido, Armin.
+
+74
+00:04:14,407 --> 00:04:18,851
+¡Hora del quiz! Pregunta uno. ¿De dónde es Rosa?
+
+75
+00:04:23,001 --> 00:04:25,200
+¡Es de Argentina!
+
+76
+00:04:25,400 --> 00:04:29,487
+Pregunta dos. ¿Eres de Japón? Sí, ...
+
+77
+00:04:33,637 --> 00:04:35,333
+Yes, I am! (¡Sí, lo soy!)
+
+78
+00:04:35,533 --> 00:04:38,868
+Pregunta tres. ¿Qué palabra falta?
+
+79
+00:04:43,018 --> 00:04:44,824
+Where are you from? (¿De dónde eres?)
+
+80
+00:04:45,224 --> 00:04:49,194
+¿Y tú? ¿De dónde eres? ¡Cuéntanos en los comentarios!
+
+81
+00:04:49,244 --> 00:04:54,717
+Próximo episodio: Armin está en su nueva escuela. Pero, ¿quién es el profesor?
+

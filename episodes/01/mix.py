@@ -1,0 +1,61 @@
+import numpy as np,soundfile as sf,json
+from scipy.signal import resample_poly,butter,sosfilt
+D=json.load(open('tl.json'));S=D['segs'];SR=48000
+v,_=sf.read('voice.wav');v=resample_poly(v,2,1);n=int(D['total']*SR);v=np.pad(v,(0,max(0,n-len(v))))[:n]
+def f(m): return 440*2**((m-69)/12)
+def pluck(m,d=2.2,a=1):
+    t=np.arange(int(d*SR))/SR;return a*np.exp(-t*2.6)*(1-np.exp(-t*300))*(np.sin(2*np.pi*f(m)*t)+.35*np.sin(4*np.pi*f(m)*t)*np.exp(-t*3)+.1*np.sin(6*np.pi*f(m)*t)*np.exp(-t*5))
+def pad(m,d):
+    t=np.arange(int(d*SR))/SR;e=np.minimum(1,t/.9)*np.minimum(1,(d-t)/.9);return e*(np.sin(2*np.pi*f(m)*t)+np.sin(2*np.pi*f(m)*1.003*t))*.25
+rng=np.random.default_rng(1);bar=3.2;ch=[(60,64,67,71),(57,60,64,67),(53,57,60,64),(55,59,62,67)]
+loop=np.zeros(int(bar*16*SR)+4*SR)
+def add(x,t,s): i=int(t*SR);x[i:i+len(s)]+=s[:max(0,len(x)-i)]
+for b in range(16):
+    c=ch[b%4]
+    for m in c[:3]: add(loop,b*bar,pad(m-12,bar+.8))
+    for q in range(8):
+        if q in(0,3,4,6) or rng.random()<.35: add(loop,b*bar+q*bar/8,pluck(c[int(rng.integers(0,4))]+12,a=.5))
+L=int(bar*16*SR);loop[:len(loop)-L]+=loop[L:];loop=loop[:L]
+m=np.tile(loop,n//L+1)[:n];m/=np.abs(m).max()
+p=np.zeros(n);g=np.zeros(n)
+def tt(q,k='t0'): return [s for s in S if q in s['text']][0][k]
+def noise(d,k,lo,hi=None):
+    x=rng.normal(size=int(d*SR));x=sosfilt(butter(2,lo if not hi else [lo,hi],'hp' if not hi else 'bp',fs=SR,output='sos'),x);return x*np.exp(-np.arange(len(x))/SR*k)
+def kick(d=.3,f0=62): t=np.arange(int(d*SR))/SR;return np.sin(2*np.pi*(f0*t+9*(1-np.exp(-t*30))))*np.exp(-t*11)
+def tense(a,b,st):
+    t=a;i=0
+    while t<b:
+        add(p,t,pluck([45,45,57,45,48,45,57,52][i%8],.5,.5));add(p,t,noise(.04,90,5000)*(.2 if i%2 else .1))
+        if i%4==0: add(p,t,kick()*.6)
+        t+=st;i+=1
+    ax=np.arange(n)/SR;np.maximum(g,np.interp(ax,[a-.1,a+.6,b-.5,b],[0,1,1,0]),out=g)
+A0,A1=tt('It is two fifty-five')-.5,tt('Two fifty-eight')-.3
+tense(tt('very tall')-.5,tt('Is it Armin')-.2,.42);tense(A0,A1,.3);tense(A1,tt('The bus stops')-.8,.19)
+p*=g
+env=np.convolve(np.abs(v)[::480],np.ones(40)/40,'same');duck=1-.55*np.clip(np.interp(np.arange(n),np.arange(len(env))*480,env)/.04,0,1)
+fade=np.interp(np.arange(n)/SR,[0,.8,D['total']-3,D['total']],[0,1,1,0])
+out=v*1.0+(m*.05*(1-g)+p*.05/.8)*duck*fade
+
+def boing(t0,f0=190,f1=520,a=.16):
+    t=np.arange(int(.55*SR))/SR;fr=f0+(f1-f0)*np.minimum(1,t/.18)+45*np.sin(2*np.pi*17*t)*np.exp(-t*4);add(out,t0,a*np.sin(2*np.pi*np.cumsum(fr)/SR)*np.exp(-t*5))
+def bell(m_,t0,a=.06): add(out,t0,pluck(m_,1.3,a))
+def pop(t0): t=np.arange(int(.09*SR))/SR;add(out,t0,.12*np.sin(2*np.pi*(420+3500*t)*t)*np.exp(-t*40))
+def horn(t0):
+    t=np.arange(int(.35*SR))/SR;add(out,t0,.05*np.sign(np.sin(2*np.pi*330*t))*np.exp(-t*2)*np.minimum(1,(.35-t)/.05))
+s=S[1];d=s['t1']-s['t0']
+for k in(.17,.5,.78): pop(s['t0']+d*k)
+horn(s['t0']+d*.5+.1)
+x=tt('in twenty minutes','t1')+.4
+for i,m_ in enumerate((72,76,79,84)): bell(m_,x+i*.13)
+for s in S:
+    if s['shot']=='stickers': pop(s['t0']-.03)
+bell(79,tt('It is two forty')-.35);bell(74,tt('It is two forty')-.1);bell(79,tt('It is two fifty-five')-.35);bell(74,tt('It is two fifty-five')-.1)
+add(out,tt('Three o')-.45,noise(.5,5,300,1800)*.1);add(out,tt('The bus stops')-.9,noise(.8,3,1500,5000)*.09)
+boing(tt('Yes, I am!')-.75);boing(tt('Turkey! Welcome')+1.6 if 0 else tt('Now it is')+2.4,260,600,.08)
+for q in('quiz1','quiz2','quiz3'):
+    z=[s for s in S if s['shot']==q];a=z[-2]['t1'];b=z[-1]['t0']
+    for i in range(4): add(out,a+.1+i*(b-a)/4,pluck(88,.25,.05))
+    bell(84,b-.12);bell(91,b)
+sf.write('mix.wav',np.stack([out,out],1).astype(np.float32),SR)
+for s in S:
+    if s['text'].startswith(('This is Armin','A young','The man is very','It is two fifty-five','Armin is on the','Quiz')): print(int(s['t0'])//60,int(s['t0'])%60,s['text'])
