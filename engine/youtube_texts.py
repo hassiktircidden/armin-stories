@@ -42,6 +42,21 @@ def translations(path):
 def tail(desc):
     L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')]
     return ''.join('\n\n'+'\n'.join(x) for x in(ch,tg) if x)
+PLAYLIST='Slow English Stories for Beginners | {}'
+ABOUT="Armin's English Stories, level {}: slow, easy animated stories in order. Start with number 1. New episodes are added when they come out."
+def playlists(eps):
+    """eps: (level, number, video id) of public episodes. One public playlist per level; makes it if missing, never removes anything."""
+    have={i['snippet']['title']:i['id'] for i in call('GET','playlists',part='snippet',mine='true',maxResults=50).get('items',[])}
+    for lv in sorted({e[0] for e in eps}):
+        name=PLAYLIST.format(lv);pid=have.get(name);inside=set()
+        if not pid: pid=call('POST','playlists',dict(snippet=dict(title=name,description=ABOUT.format(lv),defaultLanguage='en'),status=dict(privacyStatus='public')),part='snippet,status')['id'];print('playlist made: '+name)
+        else:
+            tok=''
+            while True:
+                r=call('GET','playlistItems',part='contentDetails',playlistId=pid,maxResults=50,**(dict(pageToken=tok) if tok else {}));inside|={i['contentDetails']['videoId'] for i in r.get('items',[])};tok=r.get('nextPageToken')
+                if not tok: break
+        for _,n,vid in sorted(e for e in eps if e[0]==lv):
+            if vid not in inside: call('POST','playlistItems',dict(snippet=dict(playlistId=pid,resourceId=dict(kind='youtube#video',videoId=vid))),part='snippet');print(f'playlist {lv}: episode {n} added')
 def main():
     login();me=call('GET','channels',part='id,contentDetails',mine='true').get('items',[])
     if not me or me[0]['id']!=CHANNEL: sys.exit("WRONG CHANNEL: the key does not belong to Armin's English Stories. Nothing was changed.")
@@ -51,11 +66,12 @@ def main():
         if str(e).startswith('404'): ids=[]
         else: raise
     if not ids: print('No videos on the channel yet.');return 0
-    bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
+    eps=[];bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
         s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English #(\d+)',s['title'])
         if not m: continue
         pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False;st=v.get('status',{})
+        if st.get('privacyStatus')=='public': eps.append((m.group(1),int(m.group(2)),vid))
         try:
             if st.get('privacyStatus')=='private' and pre in plan:
                 if st.get('publishAt'): print(f'{pre}: already scheduled for {st["publishAt"]}')
@@ -91,5 +107,8 @@ def main():
                 call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: '+('main title changed; ' if ren else '')+'titles added: '+', '.join(new))
         except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: TITLE ERROR {e}')
         if changed: done+=1
+    try:
+        if eps: playlists(eps)
+    except (ApiError,KeyError) as e: bad+=1;print(f'PLAYLIST ERROR {e}')
     print('Finished.' if not bad else f'Finished with {bad} error(s).');return 1 if bad else 0
 if __name__=='__main__': sys.exit(main())

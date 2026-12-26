@@ -50,6 +50,7 @@ Title, YouTube link (private until its hour, he can watch it when signed in to t
 
 ## Subtitles and translated titles (automatic, no computer needed)
 The GitHub Actions workflow "YouTube subtitles and titles" (engine/youtube_texts.py) runs every day about 07:37, 12:37, 16:07, 16:37 and 20:37 Istanbul. It gives each private video its publishing time from videos/schedule.json. For each video whose title contains `A1 English #N`, it uploads videos/Armin_A1_NN_*.srt and the texts in videos/Armin_A1_NN_Translations.txt. So the file names and the title formula must stay exactly like episode 1.
+It also keeps one public playlist per level ("Slow English Stories for Beginners | A1") and adds each episode once it is public.
 In each run, read the log of the last workflow run (gh api repos/hassiktircidden/armin-stories/actions/...). If it says LOGIN FAILED, tell the owner that the YouTube key must be renewed. Never print, read or ask for the keys.
 
 ## How the channel is doing (part of the report, from Metricool analytics, network youtube)
