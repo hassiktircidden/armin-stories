@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes title, description or tags. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes description or tags; the title only while a video is still private, from videos/titles.json. A private video listed in videos/schedule.json gets that publishing time. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -51,7 +51,7 @@ def main():
         if str(e).startswith('404'): ids=[]
         else: raise
     if not ids: print('No videos on the channel yet.');return 0
-    bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {}
+    bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
         s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English #(\d+)',s['title'])
         if not m: continue
@@ -83,11 +83,12 @@ def main():
                 upload(vid,l,name,open(f,'rb').read());changed=True;print(f'{pre}: subtitle added: {name}')
         except ApiError as e: bad+=1;print(f'{pre}: SUBTITLE ERROR {e}')
         try:
-            f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {})
+            f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];ren=st.get('privacyStatus')=='private' and want!=s['title'] and len(want)<=100 and f'{m.group(1)} English #{int(m.group(2))}' in want
+            if ren: loc={};s['title']=want
             new={l:dict(title=t,description=d+tail(s.get('description',''))) for l,(t,d) in translations(f).items() if l not in loc} if os.path.exists(f) else {}
-            if new:
+            if new or ren:
                 loc.update(new);sn={k:s[k] for k in('title','description','tags','categoryId') if k in s};sn['defaultLanguage']=s.get('defaultLanguage') or 'en';sn['defaultAudioLanguage']=s.get('defaultAudioLanguage') or 'en'
-                call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: titles added: '+', '.join(new))
+                call('PUT','videos',dict(id=vid,snippet=sn,localizations=loc),part='snippet,localizations');changed=True;print(f'{pre}: '+('main title changed; ' if ren else '')+'titles added: '+', '.join(new))
         except (ApiError,ValueError) as e: bad+=1;print(f'{pre}: TITLE ERROR {e}')
         if changed: done+=1
     print('Finished.' if not bad else f'Finished with {bad} error(s).');return 1 if bad else 0

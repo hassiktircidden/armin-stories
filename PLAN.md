@@ -1,6 +1,6 @@
 # Series plan, level A1
 
-Story questions are ideas; a better one may replace them. After episode 40 stop and ask the owner for the A2 topic list.
+The Title column gives the topic only; the real title follows the title rule in GUIDE.md. Story questions are ideas; a better one may replace them. After episode 40 stop and ask the owner for the A2 topic list.
 
 | # | Title | Story question | Status |
 |---|---|---|---|

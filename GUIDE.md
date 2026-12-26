@@ -30,11 +30,14 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Script: correct English, right level, quiz answers right, captions match the voice text.
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
+## Title rule (from the market research of 27 December 2026; replaces the titles in PLAN.md, which only give the topic)
+`<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English #N`, at most 90 characters. Example: "This Isn't My Suitcase! 🧳 Slow English Story: Countries | A1 English #1". The end `| A1 English #N` must stay exactly like that. Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
+
 ## Publishing
 1. Copy the mp4, jpg, srt, Translations.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
 2. Media links: https://raw.githubusercontent.com/hassiktircidden/armin-stories/main/videos/FILE (check for HTTP 200).
 3. Date: the first day after the latest date in videos/schedule.json, never a day in the past, never two on one day, never the same episode twice. Hour: 16:00 Istanbul for the first 10 videos; after that use the channel's own data. Add `"Armin_A1_NN": "YYYY-MM-DDT16:00:00+03:00"` to videos/schedule.json and push BEFORE the upload.
-4. The upload is PRIVATE and happens at once, so that YouTube can process full quality early. Metricool createScheduledPost: network youtube, time 5 minutes from now, autoPublish true, privacy **private**, category EDUCATION, madeForKids false, title from PLAN.md (formula exactly as in episode 1), videoThumbnailUrl set, up to 10 tags. Description: 2 to 3 sentence hook, what you learn, chapters (first 0:00, each at least 10 seconds), a question, 5 hashtags. Do not use privacy public.
+4. The upload is PRIVATE and happens at once, so that YouTube can process full quality early. Metricool createScheduledPost: network youtube, time 5 minutes from now, autoPublish true, privacy **private**, category EDUCATION, madeForKids false, title by the title rule below, videoThumbnailUrl set, up to 10 tags. Description: 2 to 3 sentence hook, what you learn, chapters (first 0:00, each at least 10 seconds), a question, 5 hashtags. Do not use privacy public.
    Wait until getScheduledPosts shows PUBLISHED with a YouTube id. Then start the workflow: `gh api -X POST repos/hassiktircidden/armin-stories/actions/workflows/youtube-texts.yml/dispatches -f ref=main`, wait, read its log. It must say `scheduled for ...` with the right time, 6 subtitles and 5 titles. This was tested with episode 1 on 27 December 2026.
    If the log shows an error, start it once more. It also runs by itself at about 07:37, 12:37, 16:07, 16:37 and 20:37 Istanbul and repairs what is missing. If the video is still not scheduled, say so clearly at the top of the report.
 5. Set the row in PLAN.md to `planned YYYY-MM-DD` and push.
@@ -54,4 +57,11 @@ Fields: YTEV01 subscribers, YTEV02 views, YTEV05/06 gained and lost, YTVV05/06/0
 - The owner wants the truth, not praise. Never invent a number: if a value is missing or late, say so. Click-through rate and the retention curve are not available here, only in YouTube Studio.
 
 ## Lessons learned
-(none yet)
+Market research, 27 December 2026 (184 similar videos, 1,166 comments; the sample favours successful videos, so these are hints, not proof):
+- Titles that show a problem in a story do far better than titles that start with "Learn ...". Everyday family and home situations are the strongest subjects (a thief in the house, a stomach ache, the first day at school).
+- Viewers praise slow, clear speech and stories that touch them. Give every episode one honest emotional moment, not only jokes.
+- They mock continuity mistakes (things that appear or vanish, a voice that does not fit the age) and videos that look carelessly AI-made. Check hands, props and people from shot to shot.
+- They ask for a "repeat after me" part with pauses, and for what happens next. From episode 2 on: after the quiz, a short "Say it with Armin" part with 3 key sentences and a pause after each. Leave a real open question for the next episode.
+- Longer videos (over 8 minutes, often compilations) get more views in the recent sample. Do not stretch a story. The owner disliked a long, repetitive one. Decide about compilations with him.
+- Do not copy characters, stories or titles of other channels.
+- engine/research.py with the workflow "Market research (read only)" repeats this. Run it on the first Sunday of each month, delete the run log afterwards, and never publish commenters' names.
