@@ -41,3 +41,13 @@ Title, link to the video file, planned date and hour, whether subtitles and tran
 ## Subtitles and translated titles (automatic, no computer needed)
 The GitHub Actions workflow "YouTube subtitles and titles" (engine/youtube_texts.py) runs every day about 16:37 and 20:37 Istanbul. For each live video whose title contains `A1 English #N`, it uploads videos/Armin_A1_NN_*.srt and the texts in videos/Armin_A1_NN_Translations.txt. So the file names and the title formula must stay exactly like episode 1.
 In each run, read the log of the last workflow run (gh api repos/hassiktircidden/armin-stories/actions/...). If it says LOGIN FAILED, tell the owner that the YouTube key must be renewed. Never print, read or ask for the keys.
+
+## How the channel is doing (part of the report, from Metricool analytics, network youtube)
+Fields: YTEV01 subscribers, YTEV02 views, YTEV05/06 gained and lost, YTVV05/06/07/08/09/11/17 per video (url, views, watch minutes, average view duration, likes, comments, title), YTDP01/02 countries, YTTS01/02 traffic sources.
+- Every day, 3 to 5 lines: subscribers and change since yesterday, views of the last videos, average view duration as a share of the video length (goal about 30%), one honest sentence on what it means. Few views in the first weeks are normal; say when there is too little data to judge.
+- Every Sunday, a longer part: best and weakest video and the likely reason, countries, where viewers come from, and 1 or 2 concrete changes for the next week. Apply them to the next episodes and write them under "Lessons learned" at the end of this file.
+- After 10 published videos: a full, blunt review. Is it worth going on like this? Check the language decision (viewer countries), the publishing hour, the episode length, and whether one video a day is right.
+- The owner wants the truth, not praise. Never invent a number: if a value is missing or late, say so. Click-through rate and the retention curve are not available here, only in YouTube Studio.
+
+## Lessons learned
+(none yet)
