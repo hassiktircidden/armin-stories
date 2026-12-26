@@ -13,4 +13,10 @@ def main():
     time.sleep(45)
     n=y.call('GET','channels',part='brandingSettings',mine='true')['items'][0]['brandingSettings'];print('AFTER '+json.dumps(n['channel'],ensure_ascii=False));print('BANNER KEPT',n.get('image')==b.get('image'))
     print('OTHER SETTINGS KEPT',{k:v for k,v in n['channel'].items() if k!='description'}=={k:v for k,v in b['channel'].items() if k!='description'})
-main()
+def translate():
+    f=os.path.join(y.ROOT,'Channel_Translations.json')
+    if not os.path.exists(f): return
+    D=json.load(open(f,encoding='utf-8'));c=y.call('GET','channels',part='localizations,snippet',mine='true')['items'][0];loc=dict(c.get('localizations') or {});title=c['snippet']['title']
+    if all(loc.get(k,{}).get('description','').strip()==v for k,v in D.items()): print('Translations: already there: '+', '.join(D));return
+    loc.update({k:dict(title=title,description=v) for k,v in D.items()});y.call('PUT','channels',dict(id=y.CHANNEL,localizations=loc),part='localizations');print('Translations sent: '+', '.join(D))
+main();translate()
