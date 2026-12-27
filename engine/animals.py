@@ -4,7 +4,9 @@ import youtube_texts as y
 now=datetime.datetime.now(datetime.timezone.utc);ago=lambda d:(now-datetime.timedelta(days=d)).strftime('%Y-%m-%dT%H:%M:%SZ')
 Q=[(q,'tr',365) for q in('hayvanlar hakkında ilginç bilgiler','gelincik hayvan','kedi köpek ilginç bilgi','vahşi hayvanlar ilginç','hayvan sırları')]+[(q,'tr',0) for q in('hayvanlar ilginç bilgiler','hayvan 3d animasyon')]
 Q+=[(q,'en',365) for q in('animal facts','3d animation animal','animal anatomy 3d','how animals work animation','ferret','cat facts','dog facts','wild animals facts','sea creatures facts','insect facts','bird facts','animal rescue','funny animals','animal comparison','animal survival 3d animation','why do animals','horse','snake 3d animation')]
-Q+=[(q,'en',0) for q in('animal facts','3d animation animal facts','animal x ray skeleton','weasel ferret')]
+Q+=[(q,'en',0) for q in('3d animation animal facts','weasel ferret')]
+Q+=[(q,'en',90) for q in('animal facts','3d animation animal','animals')]+[('hayvanlar ilginç bilgiler','tr',90),('hayvanlar','tr',90)]
+Q+=[('animal facts','en',-455),('animals','en',-455),('hayvanlar','tr',-455)]
 Q+=[('datos curiosos animales','es',365),('curiosidades animais','pt',365),('janwar facts','hi',365),('fakta hewan unik','id',365),('факты о животных','ru',365)]
 used=0
 def call(path,cost=1,**p):
@@ -25,7 +27,8 @@ def main():
         for q,l,dd in Q:
             p=dict(part='id',type='video',q=q,order='viewCount',videoDuration='short',maxResults=50,relevanceLanguage=l)
             if l=='tr':p['regionCode']='TR'
-            if dd:p['publishedAfter']=ago(dd)
+            if dd>0:p['publishedAfter']=ago(dd)
+            if dd<0:p['publishedAfter']=ago(-dd);p['publishedBefore']=ago(-dd-90)
             try:
                 for i in call('search',100,**p).get('items',[]): src.setdefault(i['id']['videoId'],f'{q}/{l}/{dd}')
             except y.ApiError as e:
