@@ -7,10 +7,10 @@ concurrency: research
 jobs:
   texts:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python3 engine/research.py
+      - run: python3 engine/animals.py
         env:
           YT_CLIENT_ID: 987225232000-doch0mkmc13q7e6qjjtbj97191jq8vl9.apps.googleusercontent.com
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
