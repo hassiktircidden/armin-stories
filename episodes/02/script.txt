@@ -1,0 +1,323 @@
+#0
+@open
+N: Armin opens the door of Room Four.
+@open:Armin
+Armin: Hello! I'm Armin. I'm the new teacher.
+@open:Omar
+Omar: The teacher? No, no. I'm the teacher!
+@open
+N: Two teachers, and one class. Who is the real teacher?
+!4.2
+#1
+@school
+N: It is Monday, four o'clock. This is Armin's first day at his new school.
+N: Rosa is his boss. But where is Rosa? She isn't here.
+@front:Omar
+Omar: You're a new student. And you're late! Sit down, please.
+@front:Armin
+Armin: A student? No! I'm not a student. I'm...
+@front:Omar
+Omar: Sit down, please!
+@desks
+N: Armin sits down. The woman next to him is Yuki, from the airport!
+@desks:Yuki
+Yuki: Armin! Hello! You're in my class!
+@desks:Armin
+Armin: Yuki! Who is he?
+@desks:Yuki
+Yuki: He's Omar. He's our teacher. He's very good!
+@desks:Armin
+Armin: But I'm the teacher!
+@desks:Yuki
+Yuki: Shh!
+@front
+Omar: Today's lesson is jobs. Look at the pictures.
+@card1
+Omar: She is a doctor.
+@card2
+Omar: He is a nurse.
+@card3
+Omar: She is a pilot.
+@card4
+Omar: He is a farmer.
+@teach1
+!0.5
+Armin: Stop! One minute, please. This is important.
+@teach1a
+Armin: One man: he. He is a nurse.
+Armin: One woman: she. She is a pilot.
+@teach1b
+Armin: The job word is the same for a man and a woman.
+Armin: He is a doctor. She is a doctor.
+@front:Omar
+!0.6
+Omar: And you, Armin? What's your job?
+@desks:Armin
+Armin: I'm a teacher!
+@front:Omar
+Omar: Very good! A very good sentence!
+@desks:Armin
+Armin: No, no! I'm the teacher! The new teacher!
+@front:Omar
+Omar: Excellent!
+@desks
+N: Everyone laughs. Armin's face is red.
+@front
+N: Omar is a very good teacher. But look at his eyes. He is very tired. Why?
+!0.8
+#2
+@break
+N: It is four thirty. Break time! Omar isn't in the room. But his big bag is on a chair.
+@fall
+!0.6
+N: Oh no! The bag is on the floor!
+@coat
+N: A white coat.
+Yuki: Is he a doctor?
+@hat
+N: A pilot's hat.
+Yuki: Is he a pilot?
+@shirt
+N: And a football shirt.
+Armin: Is he a football player?
+@teach2
+!0.5
+Armin: Stop! How do we make a question?
+!0.4
+Armin: He is a pilot.
+!1.2
+Armin: Is he a pilot?
+@teach2b
+Armin: Yes, he is. No, he isn't.
+@break2
+!0.6
+Yuki: A doctor, a pilot, and a football player?
+Armin: Three jobs? No! Who is this man?
+@book
+N: There is one more thing in the bag. It is a green book.
+N: Today's lesson is in the book. Every word! And there is a name. Leila.
+@break2
+Armin: Leila? Who is she?
+!0.8
+#3
+@corridor
+N: A woman is at the school door. She isn't happy.
+@corridor:Emma
+Emma: Hello. I'm Emma. I'm an office worker from the city.
+@corridor:Rosa
+Rosa: Oh! Hello, Emma. You're early!
+@corridor:Emma
+Emma: One question, Rosa. Who is the teacher in Room Four?
+@corridor:Rosa
+Rosa: The teacher? Oh! He's... he's very good!
+@corridor:Emma
+Emma: Is he a real teacher?
+!0.8
+@corridor
+N: Rosa is quiet.
+@corridor:Emma
+Emma: No real teacher, no class! I'm in Room Four at five o'clock.
+@corridor2
+N: Emma walks away. Armin is behind the door.
+@corridor2:Armin
+Armin: Rosa! Is Omar a teacher?
+!0.6
+@corridor2:Rosa
+Rosa: No, he isn't. Where is he? Quick, Armin!
+!0.8
+#4
+@street
+N: It is four fifty. Armin runs out of the school.
+N: Omar is in the street. He's next to a yellow car. It's a taxi!
+@street:Armin
+Armin: Omar! You're a taxi driver!
+@street:Omar
+Omar: Yes, I am. I'm a taxi driver.
+@street:Armin
+Armin: But the white coat? The hat? The football shirt?
+@street:Omar
+Omar: Ha! People are always late. And their things are always in my taxi!
+@lost
+Omar: She's a doctor. This is her coat.
+Omar: He's a pilot. This is his hat.
+Omar: He's a football player. This is his shirt.
+@street:Armin
+Armin: And who is Leila? Is she a pilot, too?
+@street:Omar
+!0.9
+N: Omar isn't happy now. He has a photo in his hand.
+@photo
+!0.5
+Omar: No, she isn't a pilot. She's my wife.
+Omar: Leila is the teacher in Room Four. She's the real teacher.
+@street:Armin
+Armin: Where is she now?
+@hospital
+!0.6
+Omar: She's in hospital. She's very ill.
+Omar: Every day she asks: Are my students OK?
+@street:Omar
+Omar: So, at night, I'm a taxi driver. And in the day, I'm Leila.
+!1.2
+@street:Armin
+Armin: You're a good man, Omar.
+@street:Omar
+Omar: No. I'm a tired man.
+@street
+!0.6
+N: It is four fifty-nine. Oh no! Emma!
+Armin: Run, Omar!
+!0.6
+#5
+@final
+N: Five o'clock. Emma is in Room Four.
+@final:Emma
+Emma: Who is the teacher here?
+@final:Omar
+!0.6
+Omar: I'm sorry. I'm not a teacher. I'm a taxi driver.
+@final:Emma
+Emma: A taxi driver? Then this class is closed!
+@fdesks:Yuki
+Yuki: No! He's a very good teacher! Ask me a question!
+@final:Emma
+Emma: OK. Who is this man? What's his job?
+@fdesks
+Yuki: He's Liam. He's a farmer.
+Emma: And this woman? Is she a farmer, too?
+Yuki: No, she isn't. She's a nurse.
+@final:Emma
+Emma: Very good. And who am I?
+@fdesks:Yuki
+Yuki: You're an office worker. And you aren't happy!
+@fdesks
+!0.5
+N: Everyone laughs. Emma laughs, too!
+@final:Emma
+Emma: Your English is good. But where is the teacher?
+@final:Armin
+!0.5
+Armin: Here! I'm Armin. I'm the teacher!
+@final:Emma
+Emma: You? No, you're a student!
+@final:Rosa
+Rosa: No, he isn't! He's from Turkey, and he's our new teacher!
+@final
+N: Emma looks at Armin. She looks at Omar. Then she takes a pen.
+@paper
+!0.5
+N: Teacher in Room Four: Armin.
+Emma: The class is open!
+!0.8
+#6
+@after
+N: Everyone is happy. But Omar isn't. He takes his bag. He is at the door.
+@after:Armin
+Armin: Omar! Wait!
+@phone
+!1.6
+N: It's his phone. It's a nurse from the hospital.
+@after:Armin
+!0.6
+Armin: Is it Leila? Is she OK?
+@after:Omar
+!1.4
+Omar: She's OK! She's at home! My Leila is at home!
+@gift
+N: Omar gives the green book to Armin.
+Omar: This is Leila's book. Now it's your book, teacher.
+@after:Armin
+Armin: Thank you, Omar. You're a real teacher, too.
+@taxi
+!0.6
+N: It is evening. Emma is late, but it's OK. Omar is a taxi driver!
+@flags
+N: But what is this? There is a new bag in his taxi. And in the bag are two flags.
+!0.8
+#7
+@sum1
+N: Today you learned eight jobs.
+N: Doctor.
+N: Nurse.
+N: Teacher.
+N: Pilot.
+N: Farmer.
+N: Taxi driver.
+N: Office worker.
+N: Football player.
+@sum2
+!0.8
+Armin: He is a doctor. We also say: He's a doctor.
+!0.5
+Armin: She is a pilot. We also say: She's a pilot.
+#8
+@say0
+!0.8
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: What's your job?
+!2.6
+Armin: What's your job?
+@say2
+!2.6
+Armin: She's a doctor.
+!2.6
+Armin: She's a doctor.
+@say3
+!2.6
+Armin: He's a taxi driver.
+!2.7
+Armin: He's a taxi driver.
+@say4
+!2.6
+Armin: Is he a teacher?
+!2.6
+Armin: Is he a teacher?
+@say5
+!2.6
+Armin: No, he isn't.
+!2.4
+Armin: No, he isn't.
+@talk0
+!2.4
+Armin: Very good! Now answer me.
+@talk1
+!0.5
+Armin: Hello! What's your job?
+@talk2
+!5
+Armin: Nice! Look at this woman. Is she a nurse?
+@talk3
+!5
+Armin: Great! She's a pilot. And what's his job?
+@talk4
+!4.6
+Armin: Yes! He's a farmer. Good work!
+#9
+@quiz1
+N: Test time! Question one. What's her job?
+!4.2
+N: She's a doctor!
+@quiz2
+N: Question two. Look at the man. Which word is right?
+!4.2
+N: He is a nurse.
+@quiz3
+N: Question three. Make a question.
+!4.2
+N: Is she a farmer?
+@quiz4
+N: Question four. Is Omar a pilot?
+!4.2
+N: No, he isn't.
+@quiz5
+N: Question five. Who is Leila?
+!4.2
+N: She's the real teacher.
+@score
+N: How many points? Write your score in the comments!
+@end
+!0.8
+N: And you? What's your job? Tell us in the comments!
+N: Next lesson: two flags, one football team. Where are they from?

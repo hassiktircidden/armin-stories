@@ -4,5 +4,5 @@ from PIL import Image
 H=os.path.dirname(os.path.abspath(__file__));n=sys.argv[1];out=os.path.join(sys.argv[2],str(int(n)))
 def w(i,q): o=io.BytesIO();i.save(o,'WEBP',quality=q);return 'data:image/webp;base64,'+base64.b64encode(o.getvalue()).decode()
 s=open(f'{H}/{n}.html',encoding='utf-8').read();a=w(Image.open(H+'/armin.png').convert('RGBA').crop((90,125,530,640)),88)
-f={k:w(Image.open(f'{H}/../flags/{k}.png').convert('RGB').resize((320,240)),80) for k in re.findall(r"(\w\w):'",re.search(r'const N=\{(.*?)\}',s).group(1))} if '@FLAGS@' in s else {}
+f={k:w(Image.open(f'{H}/pic/{k}.png' if os.path.exists(f'{H}/pic/{k}.png') else f'{H}/../flags/{k}.png').convert('RGB').resize((320,240)),80) for k in re.findall(r"(\w\w):'",re.search(r'const N=\{(.*?)\}',s).group(1))} if '@FLAGS@' in s else {}
 s=s.replace('@HI@',a).replace('@OK@',a).replace('@FLAGS@',json.dumps(f));os.makedirs(out,exist_ok=True);open(out+'/index.html','w',encoding='utf-8').write(s);print(out,len(s))

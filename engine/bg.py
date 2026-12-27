@@ -191,3 +191,101 @@ def bus(c,x,y,t,mv,door=0):
         ell(c,q,-22,66,66,'#22252e');ell(c,q,-22,32,32,'#c9ced8')
         for a in range(4): an=a*PI/2+(t*9 if mv else 0);line(c,[(q,-22),(q+math.cos(an)*30,-22+math.sin(an)*30)],'#7d8594',6)
     ell(c,486,-120,13,18,'#ffe9a0');c.restore()
+
+# ---------- lesson 2: the school ----------
+def glow(c,pts,a=.16):
+    """soft window light on wall or floor"""
+    g=cairo.LinearGradient(pts[0][0],pts[0][1],pts[2][0],pts[2][1]);g.add_color_stop_rgba(0,1,.95,.75,a);g.add_color_stop_rgba(1,1,.95,.75,0)
+    c.new_path();c.move_to(*pts[0]);[c.line_to(*p) for p in pts[1:]];c.close_path();c.set_source(g);c.fill()
+def vignette(c,a=.16):
+    g=cairo.RadialGradient(960,520,560,960,540,1250);g.add_color_stop_rgba(0,0,0,0,0);g.add_color_stop_rgba(1,.1,.08,.2,a);c.set_source(g);c.paint()
+def shelf(c,x,y,w,n=9,seed=1):
+    r=random.Random(seed);rr(c,x+4,y+6,w,14,3,'#1c2340',.16);q=x+8
+    while q<x+w-26:
+        bw=r.randint(16,30);h=r.randint(60,96);rr(c,q,y-h,bw,h,3,r.choice(['#c8553d','#3f7fb8','#e0a23c','#4b9a78','#6b5aa8','#d8c9a8','#2f5f6f']));rr(c,q+3,y-h+12,bw-6,7,1,'#ffffff',.55);q+=bw+2
+        if r.random()<.12: q+=22
+    rr(c,x,y,w,14,3,'#a9764c')
+def classC(c): classA(c,False)
+def classA(c,full=True):
+    room(c,'#eef0e2','#c9a077',720)
+    window(c,60,170,330,340);glow(c,[(110,735),(430,735),(760,1080),(320,1080)],.28)
+    rr(c,520,128,860,432,16,'#1c2340',.16);rr(c,520,116,860,432,16,'#b98a5c');rr(c,538,134,824,396,8,'#2f6b5d')
+    T(c,'Monday',660,200,42,'#e9f3ea');T(c,'JOBS',1050,232,92,'#ffe08a')
+    if full: T(c,"He is  =  He's",1050,330,56,'#ffffff');T(c,"She is  =  She's",1050,410,56,'#ffffff')
+    if full: line(c,[(800,440),(1300,440)],'#e9f3ea',4,.5);T(c,'Lesson 2',1050,500,40,'#bfe0cd')
+    rr(c,560,546,180,12,4,'#a9764c');rr(c,590,538,46,9,3,'#ffffff');rr(c,650,538,34,9,3,'#ffe08a')
+    rr(c,1520,170,270,540,10,'#8a5a3c');rr(c,1538,188,234,522,6,'#b97a4e');rr(c,1572,220,166,180,8,'#bfe3f2');ell(c,1560,470,11,11,'#f4d06a');rr(c,1575,108,160,52,12,'#1d2b45');T(c,'Room 4',1655,146,34,'#ffd84d')
+    plant(c,1445,735,1.0);vignette(c)
+def deskT(c):
+    """teacher's desk, in front of the board"""
+    rr(c,205,905,330,14,7,'#1c2340',.18);rr(c,190,690,360,30,10,'#d9a56c');rr(c,206,718,328,190,6,'#b9824f');rr(c,226,740,130,60,6,'#a87243');rr(c,226,812,130,60,6,'#a87243')
+    for i,k in enumerate(('#c8553d','#3f7fb8','#e0a23c')): rr(c,220+i*6,676-i*16,110,15,3,k)
+    ell(c,480,676,20,20,'#d92f36');line(c,[(480,658),(486,646)],'#4b7a3a',5)
+def classB(c):
+    """the students' side of the same room"""
+    room(c,'#e8ebdc','#c9a077',720);window(c,1470,150,360,330);glow(c,[(1500,735),(1850,735),(1500,1080),(1050,1080)],.25)
+    shelf(c,120,330,470,seed=3);shelf(c,120,470,470,seed=8);rr(c,700,150,300,220,10,'#1c2340',.14);rr(c,700,140,300,220,10,'#c9a27c');rr(c,716,156,268,188,4,'#fdf6e3')
+    for i,(x,y,h) in enumerate(((742,176,'#ffd84d'),(832,180,'#9fd3de'),(906,174,'#f0a48c'),(760,258,'#b6dba0'),(858,262,'#e7c0e0'))): c.save();c.translate(x,y);c.rotate([-.05,.04,-.03,.05,-.04][i]);rr(c,0,0,70,62,3,h);line(c,[(10,20),(56,20)],'#5d6b78',4,.6);line(c,[(10,36),(46,36)],'#5d6b78',4,.6);c.restore()
+    rr(c,1080,130,300,250,10,'#ffffff');ell(c,1230,240,82,82,'#8fcbe0')
+    for x,y,a,b in((1195,215,34,26),(1255,250,30,40),(1215,285,24,16),(1270,195,20,14)): ell(c,x,y,a,b,'#8cbf7a')
+    T(c,'HELLO, WORLD',1230,364,28,'#1d2b45');plant(c,650,735,1.05);vignette(c)
+def desksfg(c,xs,y=985):
+    for x in xs:
+        rr(c,x-150,y-238,300,26,10,'#e3b27c');rr(c,x-138,y-212,276,120,6,'#c58d58');rr(c,x-138,y-212,276,14,0,'#1c2340',.16)
+        for sg in(-1,1): line(c,[(x+sg*125,y-92),(x+sg*125,y+30)],'#6b7383',12)
+        rr(c,x-60,y-250,84,14,3,'#ffffff');line(c,[(x+40,y-243),(x+88,y-247)],'#3f7fb8',6)
+def corr(c):
+    airwall(c,'#e6ded0','#b9c4c0',715);rr(c,0,470,1920,234,0,'#7fa8a4',.55)
+    rr(c,80,120,290,585,10,'#6b4a34');rr(c,96,136,258,570,6,'#8fb9c4');line(c,[(225,136),(225,705)],'#6b4a34',12);T(c,'ENTRANCE',225,100,36,'#1d2b45')
+    for i in range(6): x=470+i*92;rr(c,x,300,86,404,6,['#4b8a96','#e0a23c','#c8604a'][i%3]);[line(c,[(x+20,330+q*14),(x+66,330+q*14)],'#1c2340',4,.3) for q in range(4)];rr(c,x+66,500,10,30,3,'#f3efe4')
+    rr(c,1090,140,300,220,10,'#c9a27c');rr(c,1104,154,272,192,4,'#fdf6e3');T(c,'CITY LANGUAGE',1240,214,30,'#1d2b45');T(c,'SCHOOL',1240,250,30,'#1d2b45');rr(c,1130,275,220,14,4,'#f0a48c');rr(c,1130,300,160,14,4,'#9fd3de')
+    rr(c,1520,170,270,535,10,'#8a5a3c');rr(c,1538,188,234,518,6,'#b97a4e');rr(c,1572,220,166,180,8,'#bfe3f2');ell(c,1560,470,11,11,'#f4d06a');rr(c,1575,108,160,52,12,'#1d2b45');T(c,'Room 4',1655,146,34,'#ffd84d')
+    glow(c,[(100,725),(350,725),(720,1080),(300,1080)],.35);plant(c,1450,735,1);plant(c,1850,735,1.1);vignette(c)
+def schoolend(c): school_(c,False,False)
+def school_(c,night=False,sg=True):
+    if night: grad(c,0,0,1920,700,'#25305e','#d98a6b');[ell(c,(i*337)%1920,(i*91)%260,2.5,2.5,'#ffffff',.8) for i in range(40)];ell(c,1650,130,46,46,'#fff3cf')
+    else: grad(c,0,0,1920,700,'#9fd8ee','#f3f4e4');cloud(c,260,130,1.4);cloud(c,1650,110,1.3)
+    r=random.Random(12);x=0
+    while x<1920:
+        w=r.randint(120,210);h=r.randint(140,300)
+        if not 330<x+w/2<1390: rr(c,x,600-h,w,h,3,'#4a4f78' if night else r.choice(['#c9dbe2','#dbd0c4','#bfd0d8']));[rr(c,x+16+a*40,600-h+22+b*54,22,30,2,('#ffd98a' if r.random()<.5 else '#5d6390') if night else '#ffffff',.85) for a in range((w-20)//40) for b in range(int(h//62))]
+        x+=w+6
+    wl='#8f5a4c' if night else '#c9775a';rr(c,360,190,1040,430,6,wl);rr(c,340,168,1080,34,6,'#d9c7ad' if not night else '#8a7f86')
+    if sg: rr(c,560,218,640,72,10,'#1d2b45');T(c,'CITY LANGUAGE SCHOOL',880,268,42,'#ffd84d')
+    for xx in(400,520,640,1010,1130,1250):
+        for y in(320,470):
+            if y==470 and 0: continue
+            rr(c,xx-6,y-6,100,112,6,'#efe3cf' if not night else '#b7a7a0');rr(c,xx,y,88,100,3,'#ffd98a' if night else '#a9d3e4');line(c,[(xx+44,y),(xx+44,y+100)],'#ffffff',5,.8)
+    rr(c,790,400,180,222,8,'#efe3cf' if not night else '#b7a7a0');rr(c,804,414,152,208,4,'#5d4030');line(c,[(880,414),(880,620)],'#3f2a20',5);ell(c,868,520,6,6,'#f4d06a');ell(c,892,520,6,6,'#f4d06a')
+    rr(c,770,616,220,14,3,'#e6dccb')
+    rr(c,0,620,1920,130,0,'#d3cdbf' if not night else '#77728a')
+    for i in range(20): line(c,[(i*104,622),(i*104-20,748)],'#1c2340',2,.12)
+    rr(c,0,740,1920,340,0,'#6a707c' if not night else '#3c4058');rr(c,0,734,1920,16,0,'#eeeae0' if not night else '#8d8aa2')
+    for x in range(-40,1920,260): rr(c,x,960,140,14,4,'#f4f1e6',.9)
+    g='#6fae72' if not night else '#3f5f62';tree(c,250,690,1.25,g);tree(c,1530,690,1.35,g)
+    vignette(c,.2)
+def schoolday(c): school_(c)
+def schoolnight(c): school_(c,True)
+def taxi(c,x,y,t=0,mv=False,heads=(),s=1,lights=False,flip=False):
+    c.save();c.translate(x,y+(math.sin(t*20)*2 if mv else 0));c.scale(-s if flip else s,s);ell(c,0,8,350,20,'#1c2340',.28)
+    if lights: g=cairo.LinearGradient(330,0,900,0);g.add_color_stop_rgba(0,1,.94,.69,.45);g.add_color_stop_rgba(1,1,.94,.69,0);c.new_path();c.move_to(330,-110);c.line_to(900,-190);c.line_to(900,30);c.line_to(330,-70);c.close_path();c.set_source(g);c.fill()
+    c.new_path();c.move_to(-215,-150);c.curve_to(-180,-262,-130,-275,-60,-275);c.line_to(70,-275);c.curve_to(130,-275,160,-230,205,-150);c.close_path();col(c,'#e9b21e');c.fill()
+    for a in(((-185,-152),(-150,-240),(-120,-252),(-14,-252),(-14,-152)),((6,-152),(6,-252),(66,-252),(110,-248),(170,-152))): poly(c,a,'#bfe6f3' if not lights else '#7f8fb8')
+    for hx,k in heads:
+        sk,hc=K[k][0],K[k][1];ell(c,hx,-196,25,29,sk);c.new_path();c.arc(hx,-200,27,PI,2*PI);c.close_path();col(c,hc);c.fill();c.rectangle(hx-32,-170,64,20);col(c,K[k][3]);c.fill();ell(c,hx+9,-198,3,4,'#2a2230');ell(c,hx+20,-198,2.5,4,'#2a2230')
+    rr(c,-335,-158,670,124,34,'#f7c62f');rr(c,-335,-96,670,18,0,'#ffffff',.25)
+    for i in range(26): 
+        for j in range(2): 
+            if (i+j)%2: rr(c,-312+i*24,-104+j*12,24,12,0,'#23262f')
+    line(c,[(-4,-150),(-4,-46)],'#d9a51c',4);rr(c,-60,-136,34,8,4,'#b88a14');rr(c,130,-136,34,8,4,'#b88a14')
+    rr(c,-66,-316,126,42,10,'#23262f');T(c,'TAXI',-3,-283,34,'#ffd84d') if not flip else None
+    if flip: c.save();c.scale(-1,1);T(c,'TAXI',3,-283,34,'#ffd84d');c.restore()
+    ell(c,322,-112,12,18,'#fff3c4');rr(c,-336,-126,12,34,4,'#d6293a')
+    for q in(-205,205):
+        ell(c,q,-30,56,56,'#22252e');ell(c,q,-30,28,28,'#c9ced8')
+        for a in range(4): an=a*PI/2+(t*8 if mv else 0);line(c,[(q,-30),(q+math.cos(an)*26,-30+math.sin(an)*26)],'#7d8594',5)
+    c.restore()
+def hospital(c):
+    room(c,'#dcebee','#b7c9c6',740);window(c,120,150,420,360,'#a8cfe8')
+    rr(c,1500,180,250,330,10,'#ffffff');rr(c,1600,215,50,130,8,'#d6293a');rr(c,1560,255,130,50,8,'#d6293a');T(c,'HOSPITAL',1625,440,40,'#1d2b45')
+    vignette(c,.2)

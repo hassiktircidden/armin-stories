@@ -1,0 +1,612 @@
+1
+00:00:00,600 --> 00:00:03,936
+Armin, dört numaralı sınıfın kapısını açıyor.
+
+2
+00:00:04,136 --> 00:00:07,641
+Merhaba! Ben Armin. Ben yeni öğretmenim.
+
+3
+00:00:07,841 --> 00:00:11,785
+Öğretmen mi? Hayır, hayır. Öğretmen benim!
+
+4
+00:00:11,984 --> 00:00:16,954
+İki öğretmen ve bir sınıf. Gerçek öğretmen kim?
+
+5
+00:00:21,554 --> 00:00:27,448
+Günlerden pazartesi, saat dört. Armin'in yeni okulundaki ilk günü.
+
+6
+00:00:27,498 --> 00:00:32,245
+Rosa onun patronu. Ama Rosa nerede? Burada değil.
+
+7
+00:00:32,445 --> 00:00:37,381
+Sen yeni bir öğrencisin. Üstelik geç kaldın! Otur lütfen.
+
+8
+00:00:37,581 --> 00:00:41,051
+Öğrenci mi? Hayır! Ben öğrenci değilim. Ben...
+
+9
+00:00:41,250 --> 00:00:44,189
+Otur lütfen!
+
+10
+00:00:44,389 --> 00:00:50,301
+Armin oturuyor. Yanındaki kadın Yuki, havaalanındaki Yuki!
+
+11
+00:00:50,502 --> 00:00:52,963
+Armin! Merhaba! Benim sınıfımdasın!
+
+12
+00:00:53,162 --> 00:00:55,222
+Yuki! Bu adam kim?
+
+13
+00:00:55,423 --> 00:00:58,825
+O Omar. Bizim öğretmenimiz. Çok iyidir!
+
+14
+00:00:59,024 --> 00:01:01,112
+Ama öğretmen benim!
+
+15
+00:01:01,313 --> 00:01:03,171
+Şşt!
+
+16
+00:01:03,371 --> 00:01:08,102
+Bugünkü dersimiz meslekler. Resimlere bakın.
+
+17
+00:01:08,302 --> 00:01:10,513
+O (kadın) bir doktor.
+
+18
+00:01:10,713 --> 00:01:12,936
+O (erkek) bir hemşire.
+
+19
+00:01:13,137 --> 00:01:15,500
+O (kadın) bir pilot.
+
+20
+00:01:15,700 --> 00:01:17,993
+O (erkek) bir çiftçi.
+
+21
+00:01:18,694 --> 00:01:22,762
+Dur! Bir dakika lütfen. Bu önemli.
+
+22
+00:01:22,962 --> 00:01:25,633
+Bir erkek: he. "He is a nurse": O bir hemşire.
+
+23
+00:01:25,683 --> 00:01:28,816
+Bir kadın: she. "She is a pilot": O bir pilot.
+
+24
+00:01:29,016 --> 00:01:33,082
+Meslek kelimesi erkek ve kadın için aynıdır.
+
+25
+00:01:33,132 --> 00:01:36,338
+He is a doctor. She is a doctor. (İkisi de: O bir doktor.)
+
+26
+00:01:37,138 --> 00:01:40,685
+Ya sen Armin? Senin mesleğin ne?
+
+27
+00:01:40,885 --> 00:01:42,671
+Ben öğretmenim!
+
+28
+00:01:42,871 --> 00:01:46,781
+Çok iyi! Çok güzel bir cümle!
+
+29
+00:01:46,981 --> 00:01:50,486
+Hayır, hayır! Öğretmen benim! Yeni öğretmen!
+
+30
+00:01:50,686 --> 00:01:52,471
+Mükemmel!
+
+31
+00:01:52,671 --> 00:01:56,515
+Herkes gülüyor. Armin'in yüzü kızarıyor.
+
+32
+00:01:56,715 --> 00:02:02,758
+Omar çok iyi bir öğretmen. Ama gözlerine bak. Çok yorgun.
+
+33
+00:02:02,808 --> 00:02:04,007
+Neden?
+
+34
+00:02:05,206 --> 00:02:10,233
+Saat dört buçuk. Teneffüs! Omar sınıfta değil.
+
+35
+00:02:10,283 --> 00:02:13,002
+Ama büyük çantası bir sandalyenin üstünde.
+
+36
+00:02:13,801 --> 00:02:16,856
+Olamaz! Çanta yerde!
+
+37
+00:02:17,056 --> 00:02:18,846
+Beyaz bir önlük.
+
+38
+00:02:19,045 --> 00:02:20,769
+O bir doktor mu?
+
+39
+00:02:20,968 --> 00:02:22,877
+Bir pilot şapkası.
+
+40
+00:02:23,076 --> 00:02:24,801
+O bir pilot mu?
+
+41
+00:02:25,002 --> 00:02:27,037
+Ve bir futbol forması.
+
+42
+00:02:27,236 --> 00:02:29,591
+O bir futbolcu mu?
+
+43
+00:02:30,290 --> 00:02:33,098
+Dur! Soruyu nasıl kuruyoruz?
+
+44
+00:02:33,449 --> 00:02:35,336
+O bir pilot. (He is a pilot.)
+
+45
+00:02:36,486 --> 00:02:38,358
+O bir pilot mu? (Is he a pilot?)
+
+46
+00:02:38,557 --> 00:02:41,501
+Evet, öyle. Hayır, değil.
+
+47
+00:02:42,300 --> 00:02:45,719
+Doktor, pilot ve futbolcu mu?
+
+48
+00:02:45,919 --> 00:02:49,442
+Üç meslek mi? Hayır! Kim bu adam?
+
+49
+00:02:49,641 --> 00:02:54,048
+Çantada bir şey daha var. Yeşil bir defter.
+
+50
+00:02:54,098 --> 00:03:00,109
+Bugünkü ders bu defterde. Her kelimesi! Bir de isim var. Leila.
+
+51
+00:03:00,308 --> 00:03:02,349
+Leila mı? O kim?
+
+52
+00:03:03,550 --> 00:03:07,436
+Okulun kapısında bir kadın var. Mutlu değil.
+
+53
+00:03:07,635 --> 00:03:12,127
+Merhaba. Ben Emma. Şehir dairesinden bir ofis çalışanıyım.
+
+54
+00:03:12,328 --> 00:03:14,957
+Ah! Merhaba Emma. Erken geldin!
+
+55
+00:03:15,157 --> 00:03:19,775
+Bir soru, Rosa. Dört numaralı sınıfın öğretmeni kim?
+
+56
+00:03:19,974 --> 00:03:23,116
+Öğretmen mi? Ah! O... o çok iyi!
+
+57
+00:03:23,316 --> 00:03:25,896
+Gerçek bir öğretmen mi?
+
+58
+00:03:26,896 --> 00:03:28,985
+Rosa susuyor.
+
+59
+00:03:29,185 --> 00:03:34,467
+Gerçek öğretmen yoksa sınıf da yok! Saat beşte dört numaralı sınıftayım.
+
+60
+00:03:34,667 --> 00:03:38,873
+Emma uzaklaşıyor. Armin kapının arkasında.
+
+61
+00:03:39,074 --> 00:03:41,944
+Rosa! Omar öğretmen mi?
+
+62
+00:03:42,745 --> 00:03:46,018
+Hayır, değil. Nerede o? Çabuk, Armin!
+
+63
+00:03:47,217 --> 00:03:51,298
+Saat dördü elli geçiyor. Armin okuldan dışarı koşuyor.
+
+64
+00:03:51,348 --> 00:03:57,127
+Omar sokakta. Sarı bir arabanın yanında. Bu bir taksi!
+
+65
+00:03:57,328 --> 00:04:00,025
+Omar! Sen taksi şoförüsün!
+
+66
+00:04:00,224 --> 00:04:04,216
+Evet, öyleyim. Ben taksi şoförüyüm.
+
+67
+00:04:04,415 --> 00:04:08,395
+Peki ya beyaz önlük? Şapka? Futbol forması?
+
+68
+00:04:08,596 --> 00:04:14,509
+Ha! İnsanlar hep geç kalıyor. Eşyaları da hep benim taksimde kalıyor!
+
+69
+00:04:14,710 --> 00:04:18,377
+O bir doktor. Bu onun önlüğü.
+
+70
+00:04:18,427 --> 00:04:22,093
+O bir pilot. Bu onun şapkası.
+
+71
+00:04:22,144 --> 00:04:26,235
+O bir futbolcu. Bu onun forması.
+
+72
+00:04:26,435 --> 00:04:30,040
+Peki Leila kim? O da mı pilot?
+
+73
+00:04:31,141 --> 00:04:35,622
+Omar şimdi mutlu değil. Elinde bir fotoğraf var.
+
+74
+00:04:36,322 --> 00:04:40,430
+Hayır, o pilot değil. O benim eşim.
+
+75
+00:04:40,480 --> 00:04:46,014
+Leila dört numaralı sınıfın öğretmeni. Gerçek öğretmen o.
+
+76
+00:04:46,214 --> 00:04:48,050
+Şimdi nerede?
+
+77
+00:04:48,850 --> 00:04:52,586
+Hastanede. Çok hasta.
+
+78
+00:04:52,637 --> 00:04:57,153
+Her gün soruyor: Öğrencilerim iyi mi?
+
+79
+00:04:57,353 --> 00:05:02,908
+Yani geceleri taksi şoförüyüm. Gündüzleri ise Leila'yım.
+
+80
+00:05:04,309 --> 00:05:06,690
+Sen iyi bir adamsın Omar.
+
+81
+00:05:06,891 --> 00:05:10,202
+Hayır. Ben yorgun bir adamım.
+
+82
+00:05:11,002 --> 00:05:14,617
+Saat beşe bir var. Olamaz! Emma!
+
+83
+00:05:14,817 --> 00:05:16,615
+Koş Omar!
+
+84
+00:05:17,615 --> 00:05:21,267
+Saat beş. Emma dört numaralı sınıfta.
+
+85
+00:05:21,468 --> 00:05:24,235
+Buranın öğretmeni kim?
+
+86
+00:05:25,035 --> 00:05:30,324
+Özür dilerim. Ben öğretmen değilim. Ben taksi şoförüyüm.
+
+87
+00:05:30,524 --> 00:05:34,442
+Taksi şoförü mü? O zaman bu sınıf kapandı!
+
+88
+00:05:34,642 --> 00:05:38,406
+Hayır! O çok iyi bir öğretmen! Bana bir soru sor!
+
+89
+00:05:38,605 --> 00:05:42,324
+Tamam. Bu adam kim? Mesleği ne?
+
+90
+00:05:42,524 --> 00:05:44,747
+O Liam. O bir çiftçi.
+
+91
+00:05:44,947 --> 00:05:48,317
+Peki bu kadın? O da mı çiftçi?
+
+92
+00:05:48,517 --> 00:05:50,781
+Hayır, değil. O bir hemşire.
+
+93
+00:05:50,980 --> 00:05:53,802
+Çok iyi. Peki ben kimim?
+
+94
+00:05:54,002 --> 00:05:57,112
+Sen bir ofis çalışanısın. Ve mutlu değilsin!
+
+95
+00:05:57,812 --> 00:06:01,081
+Herkes gülüyor. Emma da gülüyor!
+
+96
+00:06:01,281 --> 00:06:05,141
+İngilizceniz iyi. Ama öğretmen nerede?
+
+97
+00:06:05,841 --> 00:06:08,596
+Burada! Ben Armin. Öğretmen benim!
+
+98
+00:06:08,797 --> 00:06:11,430
+Sen mi? Hayır, sen öğrencisin!
+
+99
+00:06:11,629 --> 00:06:15,752
+Hayır, değil! O Türkiyeli ve bizim yeni öğretmenimiz!
+
+100
+00:06:15,952 --> 00:06:21,382
+Emma, Armin'e bakıyor. Omar'a bakıyor. Sonra bir kalem alıyor.
+
+101
+00:06:22,081 --> 00:06:25,202
+Dört numaralı sınıfın öğretmeni: Armin.
+
+102
+00:06:25,403 --> 00:06:27,862
+Sınıf açık!
+
+103
+00:06:29,062 --> 00:06:35,300
+Herkes mutlu. Ama Omar değil. Çantasını alıyor. Kapıda duruyor.
+
+104
+00:06:35,500 --> 00:06:37,362
+Omar! Bekle!
+
+105
+00:06:39,161 --> 00:06:42,956
+Bu onun telefonu. Arayan, hastaneden bir hemşire.
+
+106
+00:06:43,755 --> 00:06:46,629
+Leila mı? İyi mi?
+
+107
+00:06:48,228 --> 00:06:53,007
+İyi! Evde! Leila'm evde!
+
+108
+00:06:53,208 --> 00:06:56,514
+Omar yeşil defteri Armin'e veriyor.
+
+109
+00:06:56,714 --> 00:07:01,526
+Bu Leila'nın defteri. Artık senin defterin, öğretmen.
+
+110
+00:07:01,726 --> 00:07:05,802
+Teşekkürler Omar. Sen de gerçek bir öğretmensin.
+
+111
+00:07:06,603 --> 00:07:13,095
+Akşam oldu. Emma geç kaldı ama sorun değil. Omar bir taksi şoförü!
+
+112
+00:07:13,295 --> 00:07:17,408
+Ama bu ne? Taksisinde yeni bir çanta var.
+
+113
+00:07:17,458 --> 00:07:20,048
+Ve çantanın içinde iki bayrak var.
+
+114
+00:07:21,249 --> 00:07:23,752
+Bugün sekiz meslek öğrendin.
+
+115
+00:07:23,802 --> 00:07:25,156
+Doktor.
+
+116
+00:07:25,206 --> 00:07:26,466
+Hemşire.
+
+117
+00:07:26,516 --> 00:07:27,841
+Öğretmen.
+
+118
+00:07:27,891 --> 00:07:29,175
+Pilot.
+
+119
+00:07:29,225 --> 00:07:30,450
+Çiftçi.
+
+120
+00:07:30,500 --> 00:07:32,276
+Taksi şoförü.
+
+121
+00:07:32,326 --> 00:07:34,077
+Ofis çalışanı.
+
+122
+00:07:34,127 --> 00:07:35,947
+Futbolcu.
+
+123
+00:07:36,947 --> 00:07:40,928
+He is a doctor. Şöyle de deriz: He's a doctor.
+
+124
+00:07:41,379 --> 00:07:45,392
+She is a pilot. Şöyle de deriz: She's a pilot.
+
+125
+00:07:46,593 --> 00:07:49,928
+Şimdi sen konuş! Dinle ve tekrar et.
+
+126
+00:07:50,528 --> 00:07:52,470
+Mesleğin ne?
+
+127
+00:07:55,019 --> 00:07:56,959
+Mesleğin ne?
+
+128
+00:07:59,759 --> 00:08:01,644
+O (kadın) bir doktor.
+
+129
+00:08:04,194 --> 00:08:06,077
+O (kadın) bir doktor.
+
+130
+00:08:08,877 --> 00:08:11,160
+O (erkek) bir taksi şoförü.
+
+131
+00:08:13,810 --> 00:08:16,093
+O (erkek) bir taksi şoförü.
+
+132
+00:08:18,892 --> 00:08:20,829
+O (erkek) bir öğretmen mi?
+
+133
+00:08:23,379 --> 00:08:25,314
+O (erkek) bir öğretmen mi?
+
+134
+00:08:28,115 --> 00:08:29,961
+Hayır, değil.
+
+135
+00:08:32,311 --> 00:08:34,157
+Hayır, değil.
+
+136
+00:08:36,756 --> 00:08:39,408
+Çok iyi! Şimdi bana cevap ver.
+
+137
+00:08:40,107 --> 00:08:42,504
+Merhaba! Mesleğin ne?
+
+138
+00:08:47,703 --> 00:08:51,197
+Güzel! Bu kadına bak. O bir hemşire mi?
+
+139
+00:08:56,398 --> 00:09:00,277
+Harika! O bir pilot. Peki bu adamın mesleği ne?
+
+140
+00:09:05,076 --> 00:09:08,049
+Evet! O bir çiftçi. Aferin!
+
+141
+00:09:08,450 --> 00:09:12,163
+Test zamanı! Birinci soru. Bu kadının mesleği ne?
+
+142
+00:09:16,312 --> 00:09:18,192
+O bir doktor!
+
+143
+00:09:18,393 --> 00:09:22,836
+İkinci soru. Adama bak. Hangi kelime doğru?
+
+144
+00:09:26,986 --> 00:09:28,655
+O (he) bir hemşire.
+
+145
+00:09:28,855 --> 00:09:31,990
+Üçüncü soru. Bir soru cümlesi kur.
+
+146
+00:09:36,140 --> 00:09:37,880
+O (kadın) bir çiftçi mi?
+
+147
+00:09:38,081 --> 00:09:41,591
+Dördüncü soru. Omar pilot mu?
+
+148
+00:09:45,740 --> 00:09:47,490
+Hayır, değil.
+
+149
+00:09:47,691 --> 00:09:50,744
+Beşinci soru. Leila kim?
+
+150
+00:09:54,894 --> 00:09:57,168
+O gerçek öğretmen.
+
+151
+00:09:57,369 --> 00:10:01,118
+Kaç puan aldın? Puanını yorumlara yaz!
+
+152
+00:10:02,118 --> 00:10:06,211
+Ya sen? Senin mesleğin ne? Yorumlarda bize yaz!
+
+153
+00:10:06,261 --> 00:10:11,696
+Sonraki ders: iki bayrak, bir futbol takımı. Onlar nereli?
+
