@@ -603,10 +603,18 @@ Dia guru yang sebenarnya.
 Berapa poinmu? Tulis skormu di kolom komentar!
 
 152
-00:10:02,118 --> 00:10:06,211
-Dan kamu? Apa pekerjaanmu? Ceritakan di kolom komentar!
+00:10:02,018 --> 00:10:06,511
+Mau lebih? Kerjakan tes besar! Dua puluh pertanyaan.
 
 153
-00:10:06,261 --> 00:10:11,696
+00:10:06,761 --> 00:10:10,139
+Gratis. Tautannya ada di bawah video.
+
+154
+00:10:11,139 --> 00:10:15,234
+Dan kamu? Apa pekerjaanmu? Ceritakan di kolom komentar!
+
+155
+00:10:15,283 --> 00:10:20,716
 Pelajaran berikutnya: dua bendera, satu tim sepak bola. Dari mana mereka?
 

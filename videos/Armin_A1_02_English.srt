@@ -603,10 +603,18 @@ She's the real teacher.
 How many points? Write your score in the comments!
 
 152
-00:10:02,118 --> 00:10:06,211
-And you? What's your job? Tell us in the comments!
+00:10:02,018 --> 00:10:06,511
+Do you want more? Do the big test! Twenty questions.
 
 153
-00:10:06,261 --> 00:10:11,696
+00:10:06,761 --> 00:10:10,139
+It's free. The link is under the video.
+
+154
+00:10:11,139 --> 00:10:15,234
+And you? What's your job? Tell us in the comments!
+
+155
+00:10:15,283 --> 00:10:20,716
 Next lesson: two flags, one football team. Where are they from?
 

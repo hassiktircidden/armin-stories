@@ -603,10 +603,18 @@ Ela é a professora de verdade.
 Quantos pontos? Escreva a sua pontuação nos comentários!
 
 152
-00:10:02,118 --> 00:10:06,211
-E você? Qual é a sua profissão? Conte para nós nos comentários!
+00:10:02,018 --> 00:10:06,511
+Quer mais? Faça o teste grande! Vinte perguntas.
 
 153
-00:10:06,261 --> 00:10:11,696
+00:10:06,761 --> 00:10:10,139
+É grátis. O link está embaixo do vídeo.
+
+154
+00:10:11,139 --> 00:10:15,234
+E você? Qual é a sua profissão? Conte para nós nos comentários!
+
+155
+00:10:15,283 --> 00:10:20,716
 Próxima lição: duas bandeiras, um time de futebol. De onde eles são?
 

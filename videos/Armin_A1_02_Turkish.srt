@@ -603,10 +603,18 @@ O gerçek öğretmen.
 Kaç puan aldın? Puanını yorumlara yaz!
 
 152
-00:10:02,118 --> 00:10:06,211
-Ya sen? Senin mesleğin ne? Yorumlarda bize yaz!
+00:10:02,018 --> 00:10:06,511
+Daha fazlasını ister misin? Büyük testi çöz! Yirmi soru.
 
 153
-00:10:06,261 --> 00:10:11,696
+00:10:06,761 --> 00:10:10,139
+Ücretsiz. Link videonun altında.
+
+154
+00:10:11,139 --> 00:10:15,234
+Ya sen? Senin mesleğin ne? Yorumlarda bize yaz!
+
+155
+00:10:15,283 --> 00:10:20,716
 Sonraki ders: iki bayrak, bir futbol takımı. Onlar nereli?
 

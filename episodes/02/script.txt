@@ -317,6 +317,11 @@ N: Question five. Who is Leila?
 N: She's the real teacher.
 @score
 N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Do you want more? Do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
 @end
 !0.8
 N: And you? What's your job? Tell us in the comments!

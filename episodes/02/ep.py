@@ -227,7 +227,7 @@ def splash(c,t):
     u=ease((t-a)/.3);v=ease((t-(b-.3))/.3);x0=W*v;x1=W*u;c.save();c.rectangle(x0,0,max(1,x1-x0),H);c.clip();rr(c,0,0,W,H,0,'#6b4aa0');ell(c,1500,620,470,470,'#7d5bb5')
     for i,(n,x,y) in enumerate((('Doctor',1190,170),('PilotM',1530,170),('Taxi',1190,570),('Farmer',1530,570))): portrait(c,n,x,y,290,340,t)
     rr(c,120,150,640,88,44,'#ffd84d');T(c,'LESSON 2 OF 40  |  A1',440,210,46,'#1d2b45');T(c,"Armin's A1 English Course",120,1000,44,'#ffffff','l');T(c,'The Real',120,430,150,'#ffffff','l');T(c,'Teacher',120,600,150,'#ffffff','l');T(c,'Jobs',120,760,76,'#ffb488','l');T(c,'He is / She is / Is he?',120,860,62,'#7fe0cf','l');c.restore()
-LES=('teach1','teach1a','teach1b','teach2','teach2b','sum1','sum2','say0','say1','say2','say3','say4','say5','talk0','talk1','talk2','talk3','talk4','score')
+LES=('teach1','teach1a','teach1b','teach2','teach2b','sum1','sum2','say0','say1','say2','say3','say4','say5','talk0','talk1','talk2','talk3','talk4','score','bigtest')
 SAY={'say1':"What's your job?",'say2':"She's a doctor.",'say3':"He's a taxi driver.",'say4':'Is he a teacher?','say5':"No, he isn't."}
 SAYP={'say2':'Doctor','say3':'Taxi','say4':'Taxi','say5':'Taxi'}
 SUM=(('Doctor.','Doctor','doctor'),('Nurse.','Nurse','nurse'),('Teacher.','Leila','teacher'),('Pilot.','Pilot','pilot'),('Farmer.','Farmer','farmer'),('Taxi driver.','Taxi','taxi driver'),('Office worker.','Emma','office worker'),('Football player.','Foot','football player'))
@@ -304,6 +304,11 @@ def lesson(c,b,r,t,talk,spk):
             elif b=='talk2': T(c,'Yes, she is.',-212,40,62,'#ffffff');T(c,'/',0,40,62,'#ffd84d');T(c,"No, she isn't.",214,40,56,'#ffffff')
             else: T(c,"He's a ______.",0,40,92,'#ffffff')
             c.restore();bar(c,x-350,825,700,u)
+    elif b=='bigtest':
+        ar(430,'open','laugh' if i==0 else 'happy');g=back(la/.4);c.save();c.translate(1240,500);c.scale(max(.01,g),max(.01,g));panel(c,-500,-330,1000,660);rr(c,-250,-290,500,84,42,'#d6293a');T(c,'BIG TEST',0,-228,58,'#ffffff');T(c,'20 questions',0,-60,118,'#1d2b45');T(c,'Free. No account.',0,40,54,'#0a8577')
+        k=min(1,max(0,(t-q[1]['t0']+.1)/.35)) if len(q)>1 else 0
+        if k>0: rr(c,-430,110,860,170,40,'#ffd84d',k);T(c,'The link is under the video',0,190,52,'#1d2b45','c',k);y=228+math.sin(t*5)*8;line(c,[(0,y-14),(0,y+22)],'#1d2b45',9);line(c,[(-22,y+4),(0,y+26),(22,y+4)],'#1d2b45',9)
+        c.restore()
     elif b=='score':
         ar(420,'open','laugh');g=back(la/.4);c.save();c.translate(1230,520);c.scale(max(.01,g),max(.01,g));panel(c,-500,-270,1000,540);T(c,'Your points',0,-130,66,'#1d2b45');T(c,'? / 5',0,70,190,'#d9541e');T(c,'Write it in the comments!',0,195,58,'#0a8577');c.restore()
 # small picture card for a job word in the dialogue
