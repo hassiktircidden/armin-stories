@@ -13,6 +13,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - The problem starts in the first 10 seconds. A real goal, a deadline or a secret, at least one setback, and a surprise near the end.
 - Ten minutes must come from MORE STORY, never from repetition or slower speech. The owner rejected an earlier 10-minute video because it was long and repetitive. Plan 5 or 6 chapters before writing. Each has its own place or situation, a new event and a small open question at its end, with one big turn near the middle. Key words come back in new situations, not in repeated lines. Before making the voice, read the script once as a bored viewer and cut or replace every part where nothing new happens. If the story only carries 8 minutes, make it 8.
 - Change the picture often: a new shot at least every 6 to 8 seconds, at least 5 different backgrounds.
+- Armin keeps his face, hair and yellow hoodie, but gets one small thing that fits the story (hat, scarf, apron, glasses, bag), as the owner wished at the start.
 - At most 5 speaking characters. Armin is the main one. 6 to 8 key words plus the grammar target, repeated naturally, not as a list.
 - NO TEMPLATE STORIES. Read the scripts of the last episodes first. Change the place, the kind of problem, the structure and the ending. YouTube may refuse to pay for repetitive, mass-produced videos, and viewers get bored. Do not repeat "Armin asks person after person the same question".
 - VIEWERS MUST SEE THAT THIS IS A COURSE, not random stories (owner's wish, 27 December 2026). In every episode: (1) after the opening scene, at most 4 seconds, a card "Lesson N of 40", the topic and the grammar; (2) the story really teaches the topic: every key word is said clearly, shown as a picture or label, and used in at least 3 different situations; (3) after the story the "Today you learned" card; (4) at the end the next lesson and its topic; (5) the block "LESSON N OF 40" in the description and in the translations, and "Lesson N of 40" in the comment, as in episode 1. Words from earlier lessons come back. Say "course" and "lesson"; never name or hint at a textbook or publisher.
@@ -22,8 +23,9 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
   2. "Today you learned", 20 to 30 seconds: the words with pictures and the grammar pattern.
   3. "Now you speak!", about 60 to 75 seconds: 5 useful sentences from the story. Armin says it, silence long enough to repeat, then once more. Then one small dialogue in which the viewer answers for himself ("What do you do?" "I'm a ..."). The most common problem of learners is "I understand, but I can't speak".
   4. "Test", 5 questions with 4 seconds each, and at the end "How many points? Write your score in the comments!" People love to post a score.
-  5. One personal question to answer with today's grammar, then the next lesson in one sentence.
-  Episode 1 (version 2) already has parts 2 to 5: function lesson() in ep.py (shots sum1 to sum3, say0 to say5, talk0 to talk3, score) and quiz1 to quiz5, silent music in mix.py. Reuse and adapt them, with a new look or idea now and then.
+  5. BIG TEST card, in EVERY lesson without exception (owner's wish, he asked for it twice): Armin says "Do you want more? Do the big test! Twenty questions." and "It's free. The link is under the video." Shot bigtest in episodes/02/ep.py, about 9 seconds, right after the score card. Vary the wording a little.
+  6. One personal question to answer with today's grammar, then the next lesson in one sentence.
+  Episode 2 already has parts 2 to 6: function lesson() in ep.py (shots sum1 to sum3, say0 to say5, talk0 to talk3, score, bigtest) and quiz1 to quiz5, silent music in mix.py. Reuse and adapt them, with a new look or idea now and then.
 
 ## Steps
 1. `bash engine/new.sh NN`, then work in /home/claude/work/NN. It holds a copy of the last episode.
@@ -46,6 +48,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Length 8:00 to 11:00, audio and video streams the same length, no silent stretch over 8 seconds.
 - The mp4 must stay under 95 MB (GitHub refuses 100 MB). Expect about 85 MB for 10 minutes; if it is larger, raise the crf value in ep.py by 2. The full render can take longer than one command may run, so start it in the background and wait for it.
 - Script: correct English, right level, quiz answers right, captions match the voice text.
+- The script has the bigtest part and the subtitles in all languages have its lines.
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
 ## Title rule (from the market research of 27 December 2026; replaces the titles in PLAN.md, which only give the topic)
@@ -56,7 +59,7 @@ The owner found these mistakes himself in lesson 1 and was sad about it. He must
 1. Do cover, title, story sentence, description and translations use the same key word?
 2. Do cover, title, card in the video, description, comment and test page show the same lesson number, topic and grammar?
 3. Does the cover look like one of a series next to the cover of the last lesson? Put both beside each other at 320x180.
-4. Does everything the texts promise exist: number of test questions, chapters at the right second, link that opens, next lesson's topic as in PLAN.md?
+4. Does Armin mention the 20 question test in the video, with its card, and is the link in the description and in the comment? Does everything the texts promise exist: number of test questions, chapters at the right second, link that opens, next lesson's topic as in PLAN.md?
 5. Is any sign, word or face cut off or covered?
 6. Would a beginner of 15, 40 or 65 know in 3 seconds what he will learn?
 Fix every "no" and look again. In the report, write one line: what this last look found and what was fixed.
@@ -74,6 +77,8 @@ Fix every "no" and look again. In the report, write one line: what this last loo
 Title, YouTube link (private until its hour, he can watch it when signed in to the channel) and link to the video file, planned date and hour, whether subtitles and translated titles were added to the videos already live, whether the channel's comment was posted under the last live video (the owner can pin it by hand), views of earlier videos, problems. Say clearly that nobody has listened to the sound yet. If something failed, say what, and that nothing was published. If the repository is over 3 GB, say so.
 
 No Shorts: the owner decided on 27 December 2026 that this is a channel for long lessons only. Do not make Shorts or suggest them again.
+Other reminders, once each, in the report: after 10 public lessons, the full review and which subtitle languages to add (candidates Hindi, Bengali, Vietnamese, Russian; use our own viewer countries), and the best publishing hour. When lessons get about 100 test comments a month, ask him whether he wants the "best scores" list that he wished for (nicknames only, no other data).
+If a video has to be made again before it is public: upload the new version as private, put the id of the old one in videos/hold.json and start the workflow. It then loses its time and title but is not deleted. Deleting needs the owner's yes.
 Promotion reminder: in the first report after 6 lessons are public, remind the owner once that he wanted to promote the channel, and suggest honest posts that he shares himself, as the channel's owner, in forums and groups that allow it. Prepare nothing and publish nothing for this before he says yes. Never fake reviews, invented users or bought views.
 
 ## Subtitles and translated titles (automatic, no computer needed)

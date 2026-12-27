@@ -67,12 +67,22 @@ def main():
         else: raise
     if not ids: print('No videos on the channel yet.');return 0
     eps=[];bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
+    f=os.path.join(ROOT,'hold.json');hold=set(json.load(open(f))) if os.path.exists(f) else set()
     f=os.path.join(ROOT,'remove.json');gone=set(json.load(open(f))) if os.path.exists(f) else set()
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
         if v['id'] in gone:
             if v['status'].get('privacyStatus')!='private': print(v['id']+': NOT deleted, it is not private');continue
             try: call('DELETE','videos',id=v['id']);print(v['id']+': private copy deleted')
             except ApiError as e: bad+=1;print(v['id']+f': DELETE ERROR {e}')
+            continue
+        if v['id'] in hold:
+            # replaced version: stays private, loses its publishing time and its lesson title; nothing is deleted
+            t=v['snippet'];z=v['status'];old='OLD VERSION, do not publish: '+t['title'].replace('#','no. ')
+            if z.get('privacyStatus')!='private': print(v['id']+': on hold list but not private, nothing changed');continue
+            try:
+                if z.get('publishAt'): call('PUT','videos',dict(id=v['id'],status=dict({k:z[k] for k in('license','embeddable','publicStatsViewable','selfDeclaredMadeForKids') if k in z},privacyStatus='private')),part='status');print(v['id']+': old version, publishing time removed')
+                if not t['title'].startswith('OLD VERSION'): call('PUT','videos',dict(id=v['id'],snippet=dict({k:t[k] for k in('description','tags','categoryId','defaultLanguage','defaultAudioLanguage') if k in t},title=old[:100])),part='snippet');print(v['id']+': old version, renamed')
+            except ApiError as e: bad+=1;print(v['id']+f': HOLD ERROR {e}')
             continue
         s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English (?:Course )?#(\d+)',s['title'])
         if not m: continue

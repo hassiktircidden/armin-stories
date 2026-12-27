@@ -55,3 +55,35 @@ Lesson 2: its online test is online since 27 December 2026.
 - 06: book, phone, desk, key, table, clock, photo, computer, box, chair, cup, pen. This, that, these, those.
 - 07: numbers 1 to 100, 13 or 30, 14 or 40. What, where, who, how old + is / are.
 - 08: How much is / are, by card, cash, change, here you are.
+- 09: train station, hotel, cafe, bank, restaurant, supermarket, cinema, park, market, bookshop, house, flat. There is / There are, There isn't / There aren't any.
+- 10: bathroom, bedroom, kitchen, living room; bed, lift, oven, shower, toilet, TV, wifi. Is there a...? Are there any...? Yes, there is. No, there aren't.
+- 11: busy, quiet, big, small, old, new, cheap, expensive, good, bad. Adjective before the noun: a cheap hotel; It's cheap.
+- 12: near here, go straight on, go past, go down, turn left, turn right, next to, on the left / right. Excuse me, where's the...?
+- 13: hair (blonde, brown, red, grey), eyes (blue, brown, green), a beard, in his 20s / in her 50s. He's got / She's got, hasn't got.
+- 14: bag, bottle of water, camera, coat, credit card, food, keys, money, passport, phone, sunglasses, tickets. Have you got...? Has she got...?
+- 15: go, visit, take, try, drink, see, come. Do it! Don't do it!
+- 16: What time is it? o'clock, five past, quarter past, half past, twenty to, quarter to. It's at (seven forty-five).
+- 17: the seven days; get up, have breakfast / lunch / dinner, go to work, work, go home, watch TV, study, go to bed. I / you / we / they + verb, don't. On Mondays.
+- 18: by bus, train, taxi, car, boat, bike; walk, cycle, drive, travel, leave, arrive. Do you...? Yes, I do. How / What time do you...?
+- 19: bread, cakes, cheese, chicken, chocolate, coffee, eggs, fish, meat, milk, salad, sandwiches, sugar, tea. always, usually, often, sometimes, never.
+- 20: What would you like? I'd like..., please. Would you like a drink / sugar? How much is that? Here you are.
+- 21: in the morning / afternoon / evening, at night, at the weekend, every day, every week. He works, she goes, he watches, doesn't.
+- 22: clean the bathroom, cook dinner, feed the dog, go to the supermarket, make the beds, walk the dog, do the washing, wash the dishes. Does he...? Yes, he does.
+- 23: build a website, dance, draw, fly a plane, make a cake, play football, ride a horse, sing, speak two languages, swim. can / can't, Can you...?
+- 24: Can I (use your bike), please? Can you (walk the dog), please? Yes, you can. Sure. No problem. I'm sorry, I can't.
+- 25: cloud, field, flower, hill, island, lake, mountain, river, sea, sky, tree; north, south, east, west. What, Where, When, Who, How many, How much.
+- 26: the twelve months, dates (first to thirty-first), birthday. was / were, wasn't / weren't, there was / there were.
+- 27: cold - hot, dark - light, difficult - easy, fast - slow, happy - sad, high - low, long - short, old - young. Was it...? Were they...? How was it?
+- 28: single, return, platform, next train, leaves, arrives. A ticket to..., please. What time is the next train? Which platform?
+- 29: regular verbs: lived, travelled, watched, played, talked, liked, wanted, studied, helped. didn't + verb. When I was young.
+- 30: ate, bought, broke, felt, forgot, got up, had, lost, met, ran, saw, spoke, took, went. yesterday.
+- 31: go for a walk, go shopping, go to restaurants, have a good time, relax, stay in a hotel, swim in the sea, visit a museum. Did you...? Yes, I did. Where did you go?
+- 32: Good morning / afternoon / evening. How are you? How are things? I'm fine, thanks. And you? Not bad. How was your weekend? See you later. Goodbye.
+- 33: at, below, in, next to, in front of, on, above, between, behind. me, you, him, her, it, us, them.
+- 34: do exercise, listen to music, play cards, use the internet, read a book, watch a film. like / love / enjoy / hate + -ing.
+- 35: take a course, use a dictionary, take / pass / fail an exam, do homework, go to the library, make notes, know the answer, remember a word. Why...? Because...
+- 36: Let's...! Shall we...? What / When / Where shall we...? That's a great idea. Sorry, I don't like it.
+- 37: start a company, join a club, make friends, change jobs, spend time with, try a new sport, build a house, move to. I'd like to / I'd love to. Would you like to...?
+- 38: party, snacks, drinks, dessert, sandwiches, salad, fruit, play games, listen to music, talk to friends, dance. I'm going to..., isn't going to.
+- 39: spring, summer, autumn, winter; next week / month / year, in March, on 5 May, for three days. Are you going to...? What are you going to do?
+- 40: Would you like to come? Would you like to have dinner with us? I'd love to, thanks. That would be great. Sorry, I can't, because... Let's meet at 12.
