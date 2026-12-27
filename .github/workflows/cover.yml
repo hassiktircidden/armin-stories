@@ -1,0 +1,22 @@
+name: Set cover
+on:
+  workflow_dispatch:
+    inputs:
+      lesson:
+        description: Lesson code, for example A1_01
+        required: true
+permissions:
+  contents: read
+concurrency: set-cover
+jobs:
+  texts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/set_cover.py "$LESSON"
+        env:
+          LESSON: ${{ inputs.lesson }}
+          YT_CLIENT_ID: 987225232000-doch0mkmc13q7e6qjjtbj97191jq8vl9.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
