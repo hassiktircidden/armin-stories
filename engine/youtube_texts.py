@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt; on a public video it only adds the 'how it is made' line (NOTE) when nothing else in the description differs. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -42,6 +42,8 @@ def translations(path):
 def tail(desc):
     L=desc.split('\n');ch=[l for l in L if re.match(r'\d+:\d\d ',l)];tg=[l for l in L if l.startswith('#')];ts=[l for l in L if l.startswith('📝')]
     return ''.join('\n\n'+'\n'.join(x) for x in(ts,ch,tg) if x)
+NOTE='🎨'
+def plain(d): return [l.strip() for l in d.split('\n') if l.strip() and not l.startswith(NOTE)]
 PLAYLIST='{} English Course with Slow Stories | Step by Step'
 ABOUT="A step-by-step {} English course. Every slow, animated story teaches one topic, and each lesson builds on the last one. Start with lesson 1. New lessons are added when they come out."
 def playlists(eps):
@@ -117,6 +119,7 @@ def main():
         try:
             f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];f=os.path.join(ROOT,pre+'_Description.txt');text=open(f,encoding='utf-8').read().strip() if os.path.exists(f) else s.get('description','')
             ren=st.get('privacyStatus')=='private' and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want))
+            if st.get('privacyStatus')=='public' and NOTE in text and NOTE not in s.get('description','') and plain(text)==plain(s.get('description','')) and len(text)<=4900: ren=True;want=s['title']
             if ren: loc={};s['title']=want;s['description']=text
             f=os.path.join(ROOT,pre+'_Translations.txt')
             if ren: new={l:dict(title=t,description=d+tail(text)) for l,(t,d) in translations(f).items()} if os.path.exists(f) else {}
