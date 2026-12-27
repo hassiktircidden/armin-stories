@@ -51,6 +51,16 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 ## Title rule (from the market research of 27 December 2026; replaces the titles in PLAN.md, which only give the topic)
 `<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English Course #N`, at most 90 characters. Example: "This Isn't My Bag! 🧳 Slow English Story: Countries | A1 English Course #1". The end `| A1 English Course #N` must stay exactly like that. The title, the hook on the cover and the sentence in the story use the SAME key word (not "bag" on the cover and "suitcase" in the title). Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
 
+## Last look with the owner's eyes (before every upload, no exceptions)
+The owner found these mistakes himself in lesson 1 and was sad about it. He must not have to. Put the cover, title, description, comment, test page and 12 frames of the video side by side and answer in writing, one line each, in the working notes:
+1. Do cover, title, story sentence, description and translations use the same key word?
+2. Do cover, title, card in the video, description, comment and test page show the same lesson number, topic and grammar?
+3. Does the cover look like one of a series next to the cover of the last lesson? Put both beside each other at 320x180.
+4. Does everything the texts promise exist: number of test questions, chapters at the right second, link that opens, next lesson's topic as in PLAN.md?
+5. Is any sign, word or face cut off or covered?
+6. Would a beginner of 15, 40 or 65 know in 3 seconds what he will learn?
+Fix every "no" and look again. In the report, write one line: what this last look found and what was fixed.
+
 ## Publishing
 1. Copy the mp4, jpg, srt, Translations.txt, Description.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
 2. Media links: https://raw.githubusercontent.com/hassiktircidden/armin-stories/main/videos/FILE (check for HTTP 200).
