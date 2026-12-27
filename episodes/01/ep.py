@@ -136,7 +136,7 @@ def splash(c,t):
     if not a<t<b: return
     u=ease((t-a)/.3);v=ease((t-(b-.3))/.3);x0=W*v;x1=W*u;c.save();c.rectangle(x0,0,max(1,x1-x0),H);c.clip();rr(c,0,0,W,H,0,'#1f7f8c');ell(c,1560,640,430,430,'#2a94a2');bag(c,1530,1000,3.4,'#2c2f3a',ST)
     rr(c,130,190,640,88,44,'#ffd84d');T(c,'LESSON 1 OF 40  |  A1',450,250,46,'#1d2b45');T(c,"Armin's A1 English Course",130,1010,44,'#ffffff','l');T(c,'The Wrong',130,470,150,'#ffffff','l');T(c,'Suitcase',130,640,150,'#ffffff','l');T(c,'Countries',130,780,62,'#ffd84d','l');T(c,'I am / You are',130,860,62,'#ffd84d','l');c.restore()
-LES=('sum1','sum2','sum3','say0','say1','say2','say3','say4','say5','talk0','talk1','talk2','talk3','score')
+LES=('sum1','sum2','sum3','say0','say1','say2','say3','say4','say5','talk0','talk1','talk2','talk3','score','bigtest')
 SAY={'say1':'Where are you from?','say2':"I'm from Turkey.",'say3':'Are you from Spain?','say4':"No, I'm not.",'say5':'Yes, I am!'}
 FL12=ST+['ar','tr'];FN12=['Japan','Brazil','Canada','Italy','Mexico','Poland','Spain','Thailand','The UK','The US','Argentina','Turkey']
 def rich(c,s,x,y,z,al=1):
@@ -193,6 +193,11 @@ def lesson(c,b,r,t,talk,spk):
             if b=='talk1': T(c,"I'm from ______.",0,40,92,'#ffffff')
             else: T(c,'Yes, I am.',-275,40,76,'#ffffff');T(c,'/',0,40,76,'#ffd84d');T(c,"No, I'm not.",285,40,76,'#ffffff')
             c.restore();bar(c,860,825,800,u)
+    elif b=='bigtest':
+        ar(430,'open','laugh' if i==0 else 'happy');g=back(la/.4);c.save();c.translate(1240,500);c.scale(max(.01,g),max(.01,g));panel(c,-500,-330,1000,660);rr(c,-250,-290,500,84,42,'#d6293a');T(c,'BIG TEST',0,-228,58,'#ffffff');T(c,'20 questions',0,-60,118,'#1d2b45');T(c,'Free. No account.',0,40,54,'#0a8577')
+        k=min(1,max(0,(t-q[1]['t0']+.1)/.35)) if len(q)>1 else 0
+        if k>0: rr(c,-430,110,860,170,40,'#ffd84d',k);T(c,'The link is under the video',0,190,52,'#1d2b45','c',k);y=228+math.sin(t*5)*8;line(c,[(0,y-14),(0,y+22)],'#1d2b45',9);line(c,[(-22,y+4),(0,y+26),(22,y+4)],'#1d2b45',9)
+        c.restore()
     elif b=='score':
         ar(420,'open','laugh');g=back(la/.4);c.save();c.translate(1230,520);c.scale(max(.01,g),max(.01,g));panel(c,-500,-270,1000,540);T(c,'Your points',0,-130,66,'#1d2b45');T(c,'? / 5',0,70,190,'#d9541e');T(c,'Write it in the comments!',0,195,58,'#0a8577');c.restore()
 INS=('inside','cheese','clock1','clock2','stickers','newsticker')
