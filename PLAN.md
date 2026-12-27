@@ -5,7 +5,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | # | Title | Story question | Status |
 |---|---|---|---|
 | 01 | Learn Countries and I am / You are with a Story \| A1 English #1 | The wrong suitcase: whose clown things are these? | planned 2026-12-27 |
-| 02 | Learn Jobs and He is / She is with a Story \| A1 English #2 | Who is the real teacher at the new school? | to do |
+| 02 | Learn Jobs and He is / She is with a Story \| A1 English #2 | Who is the real teacher at the new school? | planned 2026-12-28 |
 | 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | to do |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | to do |
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | to do |
@@ -44,6 +44,8 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 38 | Learn Going to with a Story \| A1 English #38 | Who is the surprise party for? | to do |
 | 39 | Learn Seasons and Future Plans with a Story \| A1 English #39 | Will Armin leave the school? | to do |
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
+
+Open: the online test for lesson 2 is ready (engine/test/02.html, checked) but not online, because the run of 27 December had no access to arminenglish.github.io. When the access is there: build and push it, then add the test line to videos/Armin_A1_02_Description.txt and the link to Armin_A1_02_Comment.txt (only works by itself while the video is private, before 28 December 16:00).
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
