@@ -192,11 +192,11 @@ Sí, lo es. No, no lo es.
 
 49
 00:02:49,641 --> 00:02:54,048
-Hay una cosa más en la bolsa. Es un cuaderno verde.
+Hay una cosa más en la bolsa. Es un libro verde.
 
 50
 00:02:54,098 --> 00:03:00,109
-La lección de hoy está en el cuaderno. ¡Cada palabra! Y hay un nombre. Leila.
+La lección de hoy está en el libro. ¡Cada palabra! Y hay un nombre. Leila.
 
 51
 00:03:00,308 --> 00:03:02,349
@@ -428,11 +428,11 @@ Es su teléfono. Es una enfermera del hospital.
 
 108
 00:06:53,208 --> 00:06:56,514
-Omar le da el cuaderno verde a Armin.
+Omar le da el libro verde a Armin.
 
 109
 00:06:56,714 --> 00:07:01,526
-Este es el cuaderno de Leila. Ahora es tu cuaderno, profesor.
+Este es el libro de Leila. Ahora es tu libro, profesor.
 
 110
 00:07:01,726 --> 00:07:05,802
