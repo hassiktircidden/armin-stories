@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Bu Benim Valizim Değil! 🧳 Yavaş İngilizce Hikaye: Ülkeler | A1 İngilizce Kursu #1
+TITLE: Bu Benim Çantam Değil! 🧳 Yavaş İngilizce Hikaye: Ülkeler | A1 İngilizce Kursu #1
 DESCRIPTION:
 Armin havaalanında bir bavul açıyor. Kırmızı ayakkabılar mı? Kırmızı bir burun mu? Bir tavuk mu? Bu onun çantası değil! Otobüsü 20 dakika sonra. Bavulun sahibini bulabilecek mi?
 Yavaş ve kolay bir hikayeyle 12 ülkeyi, "I am", "You are" ve "Where are you from?" kalıplarını öğren (A1).
@@ -35,7 +35,7 @@ DESCRIPTION:
 📘 الدرس 1 من 40: دورة الإنجليزية A1 مع أرمين. كل قصة تعلّم موضوعًا واحدًا، والدروس مرتبة خطوة بخطوة. الدرس التالي: المهن و "He is" و "She is".
 
 LANGUAGE: Indonesian
-TITLE: Ini Bukan Koperku! 🧳 Cerita Bahasa Inggris Pelan: Negara | Kursus Bahasa Inggris A1 #1
+TITLE: Ini Bukan Tasku! 🧳 Cerita Bahasa Inggris Pelan: Negara | Kursus Bahasa Inggris A1 #1
 DESCRIPTION:
 Armin membuka koper di bandara. Sepatu merah? Hidung merah? Ayam? Ini bukan tasnya! Busnya berangkat 20 menit lagi. Bisakah dia menemukan pemiliknya?
 Pelajari 12 negara dan latih "I am", "You are", dan "Where are you from?" dengan cerita yang pelan dan mudah untuk pemula (A1).

@@ -49,7 +49,7 @@ One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add per
 - Every looked-at frame is clean. Names that a voice may misread are respelled in the `say` line of tts.py.
 
 ## Title rule (from the market research of 27 December 2026; replaces the titles in PLAN.md, which only give the topic)
-`<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English Course #N`, at most 90 characters. Example: "This Isn't My Suitcase! 🧳 Slow English Story: Countries | A1 English Course #1". The end `| A1 English Course #N` must stay exactly like that. Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
+`<what happens, 3 to 6 words, true to the story>! <one emoji> Slow English Story: <topic> | A1 English Course #N`, at most 90 characters. Example: "This Isn't My Bag! 🧳 Slow English Story: Countries | A1 English Course #1". The end `| A1 English Course #N` must stay exactly like that. The title, the hook on the cover and the sentence in the story use the SAME key word (not "bag" on the cover and "suitcase" in the title). Never promise something that does not happen. Translated titles follow the same idea. The title in videos/titles.json, if there is one for the episode, wins while the video is private.
 
 ## Publishing
 1. Copy the mp4, jpg, srt, Translations.txt, Description.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
