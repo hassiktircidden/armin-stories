@@ -82,7 +82,7 @@ Other reminders, once each, in the report: after 10 public lessons, the full rev
 If a video has to be made again before it is public: upload the new version as private, put the id of the old one in videos/hold.json and start the workflow. It then loses its time and title but is not deleted. Deleting needs the owner's yes.
 Course reminder: in the first report after 3 lessons are public, tell the owner once that the playlist can now become a YouTube Course (badge, own "Courses" tab, viewers' progress). YouTube asks for at least 3 videos and it can only be set on a computer in YouTube Studio: Content > Playlists > three dots beside the playlist > set as course. Do not create a second playlist for it. After he did it, check that the next episode was still added to the same playlist.
 
-Two lessons a day: the owner asked about it on 27 December 2026. It stays at ONE a day until he decides. In the report after 7 public lessons, tell him how the nights went (finished alone or not, faults found, usage problems) and what viewers did, and ask him to decide.
+Two lessons a day: the owner decided on 27 December 2026 to stay at ONE a day until 10 lessons are public. In the full review after 10 public lessons, tell him how the nights went (finished alone or not, faults found, usage problems) and what viewers did, and ask him to decide then. Do not raise it earlier.
 
 Promotion reminder: in the first report after 6 lessons are public, remind the owner once that he wanted to promote the channel, and suggest honest posts that he shares himself, as the channel's owner, in forums and groups that allow it. Prepare nothing and publish nothing for this before he says yes. Never fake reviews, invented users or bought views.
 
