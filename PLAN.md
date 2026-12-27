@@ -45,7 +45,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 39 | Learn Seasons and Future Plans with a Story \| A1 English #39 | Will Armin leave the school? | to do |
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
 
-Open: the online test for lesson 2 is ready (engine/test/02.html, checked) but not online, because the run of 27 December had no access to arminenglish.github.io. When the access is there: build and push it, then add the test line to videos/Armin_A1_02_Description.txt and the link to Armin_A1_02_Comment.txt (only works by itself while the video is private, before 28 December 16:00).
+Lesson 2: its online test is online since 27 December 2026.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
