@@ -94,6 +94,8 @@ Course reminder: in the first report after 3 lessons are public, tell the owner 
 
 Two lessons a day: the owner decided on 27 December 2026 to stay at ONE a day until 10 lessons are public. In the full review after 10 public lessons, tell him how the nights went (finished alone or not, faults found, usage problems) and what viewers did, and ask him to decide then. Do not raise it earlier.
 
+Metricool plan reminder (owner's wish, 28 December 2026): in the first report after 10 lessons are public, remind him once to decide about a paid Metricool plan, together with the full review, because he wants to decide by how the channel is doing. Tell him the current price (look it up), how many uploads of this month's free limit are used (the free plan allowed 20 posts a month in December 2026; count them with getScheduledPosts), and on which date the free limit and then the waiting lessons run out. Buying is his decision and his step; never buy or change a plan. If more than 15 uploads of a month are used before that and the plan is still free, warn him earlier.
+
 Promotion reminder: in the first report after 6 lessons are public, remind the owner once that he wanted to promote the channel, and suggest honest posts that he shares himself, as the channel's owner, in forums and groups that allow it. Prepare nothing and publish nothing for this before he says yes. Never fake reviews, invented users or bought views.
 
 ## Subtitles and translated titles (automatic, no computer needed)
