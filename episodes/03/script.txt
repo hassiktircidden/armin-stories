@@ -1,0 +1,335 @@
+#0
+@open
+N: Six o'clock. A big football match!
+@open:Armin
+Armin: Help! I'm a teacher! I'm not a football player!
+@twoflags
+N: One team, two flags. Why? And why is Armin here?
+!4.2
+#1
+@taxi
+N: It is Tuesday, four o'clock. Armin is in Omar's taxi.
+@cab:Omar
+Omar: Look at this green bag, Armin. It isn't my bag.
+@bagin
+N: There are two flags in the bag. One is Italian. One is Brazilian.
+@cab:Armin
+Armin: Italian and Brazilian? Who are they?
+@cab:Omar
+Omar: They're a football team. Look! There is a paper, too.
+@note
+N: Café Mondo. Football match. Tuesday, six o'clock.
+@cab:Omar
+Omar: That's today! Their bag is here, but they aren't!
+@cab:Armin
+Armin: Quick, Omar! To the café!
+#2
+@cafe
+N: Café Mondo is small. There are flags on the wall.
+@cafe:Carla
+Carla: Enzo, look! Our bag is here!
+@cafe:Enzo
+Enzo: Our bag! Thank you! You are good men!
+@cafe:Omar
+Omar: Are you Italian?
+@cafe:Enzo
+Enzo: Yes, I am. I'm Italian. And Carla, my wife, is Brazilian.
+@cafe:Armin
+Armin: Ah! Two people, two flags!
+@cafe:Carla
+!0.6
+Carla: No, Armin. It isn't so easy.
+@cafe
+N: Carla looks at the bag. She is sad. Why?
+@cafe:Enzo
+!0.5
+Enzo: Come! This is our team!
+@pair1
+Carla: They are Spanish.
+@pair2
+Carla: They are Mexican.
+@pair3
+Carla: They are Japanese.
+@pair4
+Carla: They are Polish.
+@pair5
+Carla: They are Thai.
+@teach1
+!0.5
+Armin: Stop the story! Look at this.
+@teach1a
+Armin: One man: he. One woman: she.
+Armin: Two people or ten people: they. They are Spanish.
+@teach1b
+Armin: You and I: we. We are a team.
+Armin: And you? One person or ten people, it's the same: you are.
+@team
+!0.6
+Enzo: Ten players from five countries. And I'm the goalkeeper!
+@letter
+N: But there is a letter on the table. It is from the bank.
+Enzo: Five thousand euros! And we're late with the money.
+@poster
+Carla: But look at the first prize! Five thousand euros!
+@cafe:Enzo
+Enzo: We're a good team. We're ready!
+@slip
+!0.4
+N: Enzo runs to the door. But the floor is wet!
+!1.1
+Enzo: Ow! My foot!
+@cafe2
+!0.5
+Carla: Oh, Enzo! You aren't our goalkeeper today.
+Enzo: Then we're ten players. And ten players aren't a team.
+@cafe2
+N: Everyone is quiet. Then everyone looks at Armin.
+@cafe2:Armin
+!0.5
+Armin: What? No. No, no, no! Omar and I aren't football players!
+@cafe2:Omar
+Omar: We aren't football players. But you're tall, Armin!
+@gloves
+N: Two big gloves. And now they are Armin's gloves.
+!0.8
+#3
+@field
+N: Six o'clock. The blue team is here.
+N: They are young. They are big. And they are very, very good.
+@field:Omar
+Omar: Who are they? Are they British?
+@blue
+Carla: Five are British. Four are American. And two are Canadian.
+@teach2
+!0.5
+Armin: Stop again! How do we make a question?
+!0.4
+Armin: They are British.
+!1.2
+Armin: Are they British?
+@teach2b
+Armin: Yes, they are. No, they aren't.
+@leo
+!0.6
+N: Number ten is their captain. His name is Leo.
+@leo2
+N: Leo looks at the green bag. He looks at Carla. He is very quiet.
+@face:Armin
+Armin: Hello, captain! I'm Armin. I'm Turkish. Are you British, too?
+@face:Leo
+!0.5
+Leo: No. I'm... It isn't important. Are you the goalkeeper?
+@face:Armin
+Armin: Yes. No. Today, yes!
+@run
+N: The ball is with Leo. He's very fast!
+@goal1
+!0.5
+N: Goal! One for the blue team!
+@grass
+N: And where is Armin? His face is in the grass.
+@goal2
+!0.4
+N: Goal again! Two for the blue team!
+@ref
+N: The referee is Argentinian. She looks at her watch. Half-time!
+@ref:Armin
+Armin: You're Argentinian? My boss is Argentinian, too!
+@ref
+!0.7
+N: The referee isn't happy.
+!0.8
+#4
+@room
+N: The green team is tired. Armin opens the green bag.
+@room:Armin
+Armin: What's this?
+@shirt
+N: It's a football shirt. But it's very, very small. And there is a name.
+@room:Armin
+Armin: Leo? The captain of the blue team?
+@room:Carla
+!0.9
+Carla: Yes. Leo is our son. This is his old bag.
+@photo
+!0.4
+Carla: I'm Brazilian. Enzo is Italian. So our Leo is Italian and Brazilian.
+Carla: One boy, two flags.
+@room:Armin
+Armin: But why isn't he in your team?
+@room:Enzo
+!0.8
+Enzo: I'm the problem.
+@memory
+Enzo: For me, he's a cook in our café. But he isn't a cook. He's a football player.
+Enzo: He's angry with me. Two years, and no phone call.
+@room:Armin
+!0.6
+Armin: Enzo, he's here today. And you're here, too.
+@room:Enzo
+!1.0
+Enzo: Carla. Where are our flags?
+!0.9
+#5
+@side
+N: The match again! Enzo is on a chair. And look! The two flags are in his hands.
+@leo2
+N: Leo looks at the flags. They are his flags!
+@goalA
+!0.4
+N: Goal! One for the green team! The Mexican players are happy!
+@goalB
+!0.4
+N: And goal again! The Thai players! Two and two!
+@side:Omar
+Omar: We're good! We're very good!
+@duel
+N: It is the last minute. The ball is with Leo. And here is Armin!
+@face:Armin
+Armin: Leo! One question! Are you Italian, or are you Brazilian?
+@face:Leo
+!1.3
+N: Leo looks at the two flags.
+Leo: I'm Italian. And I'm Brazilian!
+@shot
+!0.3
+N: The ball is very, very fast!
+!1.4
+N: It isn't in the goal. It's in Armin's face!
+@half
+!0.5
+N: Half the prize is for the blue team, and half is for the green team.
+@meet
+!0.6
+N: Leo walks to Enzo. Everyone is quiet.
+@meet:Leo
+!0.8
+Leo: Papa. Your foot! Are you OK?
+@meet:Enzo
+!0.8
+Enzo: Now I'm OK. You're a very good football player, Leo. I'm sorry.
+@meet:Leo
+!0.9
+Leo: I'm sorry, too, Papa. And we're hungry! Eleven hungry players!
+!0.8
+#6
+@full
+N: It is nine o'clock. Café Mondo is full!
+N: The players are Spanish, British, Polish, American, Thai and Canadian.
+@full:Leo
+Leo: More pizza, please! We're still hungry!
+@money
+Carla: Half the prize, and the money from tonight. Enzo! It's five thousand!
+@full:Omar
+Omar: So, Leo, are you blue or green?
+@full:Leo
+Leo: Today we aren't blue, and we aren't green. We're one team!
+@full:Enzo
+!0.4
+Enzo: And you, Armin? You're our new goalkeeper!
+@full:Armin
+Armin: No! I'm a teacher!
+@message
+!0.8
+N: It is late. There is a message on Armin's phone.
+N: "I am at your door. Where are you?"
+N: But there is no name. There is only a number. Who is it?
+!0.8
+#7
+@sum1
+N: Today you learned twelve nationalities.
+N: Italian.
+N: Brazilian.
+N: Spanish.
+N: Mexican.
+N: Japanese.
+N: Polish.
+N: Thai.
+N: British.
+N: American.
+N: Canadian.
+N: Turkish.
+N: Argentinian.
+@sum2
+!0.8
+Armin: We are a team. We also say: We're a team.
+!0.4
+Armin: You are Italian. We also say: You're Italian.
+!0.4
+Armin: They are Thai. We also say: They're Thai.
+#8
+@say0
+!0.8
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: Who are they?
+!2.4
+Armin: Who are they?
+@say2
+!2.4
+Armin: They're Spanish.
+!2.6
+Armin: They're Spanish.
+@say3
+!2.6
+Armin: Are you Italian?
+!2.6
+Armin: Are you Italian?
+@say4
+!2.6
+Armin: No, we aren't.
+!2.4
+Armin: No, we aren't.
+@say5
+!2.4
+Armin: We're a good team!
+!2.6
+Armin: We're a good team!
+@talk0
+!2.6
+Armin: Very good! Now answer me.
+@talk1
+!0.5
+Armin: Hello! I'm Armin. I'm Turkish. And you?
+@talk2
+!5
+Armin: Nice! Look at these two people. Are they Japanese?
+@talk3
+!5
+Armin: Good! They're Mexican. And these two people?
+@talk4
+!4.6
+Armin: Yes! They're Canadian. Good work!
+#9
+@quiz1
+N: Test time! Question one. They're from Poland. They're...
+!4.2
+N: They're Polish!
+@quiz2
+N: Question two. Which word is right?
+!4.2
+N: We are a team.
+@quiz3
+N: Question three. Are they Brazilian?
+!4.2
+N: No, they aren't. They're Italian.
+@quiz4
+N: Question four. Enzo and Carla. Which word is right?
+!4.2
+N: They are in the café.
+@quiz5
+N: Question five. Two flags. Why?
+!4.2
+N: Leo is Italian and Brazilian.
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Are you ready for more? Do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: And you? Are you Turkish? Brazilian? Japanese? Write your nationality in the comments!
+N: Next lesson: names and phone numbers. And a message for the wrong man!

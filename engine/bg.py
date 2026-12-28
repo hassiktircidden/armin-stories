@@ -289,3 +289,118 @@ def hospital(c):
     room(c,'#dcebee','#b7c9c6',740);window(c,120,150,420,360,'#a8cfe8')
     rr(c,1500,180,250,330,10,'#ffffff');rr(c,1600,215,50,130,8,'#d6293a');rr(c,1560,255,130,50,8,'#d6293a');T(c,'HOSPITAL',1625,440,40,'#1d2b45')
     vignette(c,.2)
+
+# ---------- lesson 3: Café Mondo and the football field ----------
+FLG12=['it','br','es','mx','jp','pl','th','gb','us','ca','ar','de']
+def shadowbox(c,x,y,w,h,r=10): rr(c,x+5,y+10,w,h,r,'#1c2340',.16)
+def cafe(c,night=False,crowd_=False):
+    import base
+    wl='#f3dfc0' if not night else '#e2bd8e';fl='#b9794f' if not night else '#94593c'
+    room(c,wl,fl,735)
+    for i in range(0,1920,96): rr(c,i+4,520,88,206,6,shade('#8fb0a0' if not night else '#6f8f86',1 if (i//96)%2 else .96))
+    rr(c,0,508,1920,16,4,'#7a4a33')
+    # window with the street
+    rr(c,54,150,420,330,12,'#7a4a33');c.save();c.rectangle(70,166,388,298);c.clip();grad(c,70,166,388,298,'#bfe3f2' if not night else '#27305a','#eef7ee' if not night else '#7a5a86')
+    r=random.Random(4);q=70
+    while q<460:
+        w=r.randint(50,90);h=r.randint(80,190);rr(c,q,464-h,w,h,0,'#a9c4cc' if not night else '#3a4170')
+        for a in range(w//24):
+            for b in range(h//34): rr(c,q+8+a*24,474-h+b*34,12,18,1,'#ffffff' if not night else '#ffd98a',.8 if not night or r.random()<.6 else .12)
+        q+=w+5
+    c.restore();line(c,[(264,166),(264,464)],'#7a4a33',10)
+    for i in range(9): poly(c,[(44+i*49,120),(93+i*49,120),(93+i*49,176),(44+i*49,176)],['#c8453c','#fff6e6'][i%2]);ell(c,68.5+i*49,176,24.5,13,['#c8453c','#fff6e6'][i%2])
+    # name and flags
+    shadowbox(c,640,64,640,104,20);rr(c,640,60,640,104,20,'#7a2f2a');T(c,'CAFÉ MONDO',960,136,66,'#ffe6b0')
+    c.new_path();c.move_to(500,196);c.curve_to(800,250,1120,250,1420,196);col(c,'#7a4a33');c.set_line_width(5);c.stroke()
+    for i in range(10):
+        u=(i+.5)/10;x=500+920*u;y=196+3*40*u*(1-u)+8;c.save();c.translate(x,y);c.rotate((.5-u)*-.12);base.dflag(c,FLG12[i],-38,0,76);c.restore()
+    # shelf, coffee machine, counter at the back
+    shadowbox(c,560,440,800,16,4);rr(c,560,436,800,16,4,'#7a4a33')
+    for i in range(16):
+        x=580+i*48
+        if i%5==4: ell(c,x+14,420,17,17,'#6fae72');rr(c,x+2,416,24,20,4,'#d9805a')
+        elif i%2: rr(c,x,384,24,52,8,['#4b9a78','#c8553d','#3f7fb8','#e0a23c'][i%4]);rr(c,x+7,366,10,22,3,'#7a4a33')
+        else: rr(c,x,404,30,32,6,'#fffaf0');c.new_path();c.arc(x+32,419,8,-PI/2,PI/2);col(c,'#fffaf0');c.set_line_width(5);c.stroke()
+    shadowbox(c,540,600,850,150,10);rr(c,540,600,850,146,8,'#9a5f3e');rr(c,520,578,890,34,10,'#e3b27c')
+    for i in range(7): rr(c,562+i*118,626,100,104,6,shade('#9a5f3e',.88))
+    rr(c,1180,474,170,106,12,'#c9ced8');rr(c,1196,488,138,34,6,'#3a4152');[ell(c,1214+k*26,505,7,7,['#d6293a','#ffd84d','#5fd394','#ffffff'][k]) for k in range(4)];rr(c,1218,540,30,28,4,'#fffaf0');rr(c,1282,540,30,28,4,'#fffaf0')
+    ell(c,650,572,74,12,'#fffaf0');[ell(c,612+k*38,558,20,13,'#d9a05a') for k in range(3)]
+    # door
+    rr(c,1560,150,270,590,10,'#7a4a33');rr(c,1578,168,234,572,6,'#2f7d6c');rr(c,1606,200,178,300,8,'#cfeaf2' if not night else '#37406e');rr(c,1640,300,110,60,8,'#fffdf7');T(c,'OPEN',1695,342,34,'#2f9e63');ell(c,1600,560,11,11,'#f4d06a')
+    for x in(300,560,1360):
+        line(c,[(x,0),(x,34)],'#5a4a44',5);poly(c,[(x-40,72),(x+40,72),(x+18,30),(x-18,30)],'#c8453c');ell(c,x,74,24,10,'#fff0b8')
+        if night: g=cairo.RadialGradient(x,90,10,x,120,300);g.add_color_stop_rgba(0,1,.9,.6,.32);g.add_color_stop_rgba(1,1,.9,.6,0);c.set_source(g);c.rectangle(x-300,60,600,420);c.fill()
+    plant(c,505,752,1.0);plant(c,1475,752,1.0)
+    if not night: glow(c,[(100,745),(460,745),(800,1080),(340,1080)],.28)
+    vignette(c,.14 if not night else .26)
+def cafenight(c):
+    cafe(c,True)
+    P_=[('Es1',130,1),('Bl1',300,-1),('Pl2',635,1),('Th1',965,-1),('Bl3',1280,-1),('Bl5',1650,1),('Mx1',1820,-1)]
+    for i,(n,x,f) in enumerate(P_): person(c,n,x,865,.74,face=f,pose=['eat','rest','open','rest'][i%4],mood=['happy','laugh'][i%2],t=i*.7+.5,legs=False)
+    for x in(215,800,1280,1735):
+        ell(c,x,858,185,14,'#1c2340',.2);rr(c,x-180,706,360,22,11,'#fff3df');rr(c,x-168,722,336,30,4,'#c8453c')
+        for k in range(8): rr(c,x-168+k*42,722,21,30,0,'#fff3df')
+        line(c,[(x,752),(x,856)],'#5a4a44',16);line(c,[(x-60,862),(x+60,862)],'#5a4a44',12)
+        ell(c,x,704,84,13,'#d8d2c8');ell(c,x,700,74,10,'#c98540');ell(c,x,698,66,8,'#f4c04c');[ell(c,x-40+k*20,698,6,3,'#c8402f') for k in range(5)]
+        for q in(-130,130): rr(c,x+q-11,672,22,36,5,'#9fd3de',.95)
+def nightsky(c,h=620):
+    grad(c,0,0,1920,h,'#26356b','#c77f77');[ell(c,(i*337)%1920,(i*61)%200,2.3,2.3,'#ffffff',.75) for i in range(45)]
+def stand(c,y0=250,y1=600,seed=3):
+    """seats full of people, simple and small"""
+    rr(c,0,y0-34,1920,40,0,'#d8dde6');r=random.Random(seed)
+    for k in range(5):
+        y=y0+k*(y1-y0)/5;grad(c,0,y,1920,(y1-y0)/5+2,['#4b5a8f','#43528a'][k%2],'#36437a')
+        for i in range(34):
+            x=i*58+(k%2)*29-10+r.randint(-5,5);yy=y+44
+            if r.random()<.12: continue
+            s=r.choice(['#f6cfb4','#e2ad84','#c48a5e','#7a4a30','#f5d2b2']);h=r.choice(['#2b1d18','#8a4b2c','#d9b25a','#1f1a22','#a9a9ad']);t_=r.choice(['#1f8a5b','#2f6fc4','#d9604a','#e0a23c','#f3efe6','#8a6fb8','#1f8a5b','#2f6fc4'])
+            rr(c,x-20,yy,40,46,14,t_);ell(c,x,yy-12,15,17,s);c.new_path();c.arc(x,yy-15,16,PI,2*PI);c.close_path();col(c,h);c.fill()
+    col(c,'#26356b',.28);c.rectangle(0,y0,1920,y1-y0);c.fill()
+def lamp(c,x,y):
+    line(c,[(x,y),(x,560)],'#8d98b5',12);rr(c,x-74,y-46,148,76,8,'#5d678a')
+    for a in range(4):
+        for b in range(2): ell(c,x-52+a*35,y-26+b*34,13,13,'#fffbe0')
+    g=cairo.RadialGradient(x,y,20,x,y,330);g.add_color_stop_rgba(0,1,1,.86,.5);g.add_color_stop_rgba(1,1,1,.86,0);c.set_source(g);c.rectangle(x-330,max(0,y-330),660,660);c.fill()
+def grass(c,y,h):
+    grad(c,0,y,1920,h,'#5bb064','#3f9150')
+    for i in range(-8,10):
+        if i%2: poly(c,[(960+i*150,y),(960+(i+1)*150,y),(960+(i+1)*420,y+h),(960+i*420,y+h)],'#6cc074',.45)
+def boards(c,y,words):
+    x=0;i=0
+    while x<1920:
+        rr(c,x,y,384,62,0,['#1d2b45','#fffdf7','#d9541e','#fffdf7','#1f7f8c'][i%5]);T(c,words[i%len(words)],x+192,y+44,38,['#ffd84d','#1d2b45','#ffffff','#1f7f8c','#ffffff'][i%5]);x+=384;i+=1
+def field(c):
+    """the goal, seen from the field"""
+    nightsky(c,420);lamp(c,130,120);lamp(c,1790,120);stand(c,236,520);boards(c,512,['CITY CUP','CAFÉ MONDO','CITY CUP','CITY BANK','GOAL!'])
+    grass(c,574,506)
+    line(c,[(0,640),(1920,640)],'#ffffff',8,.9);poly(c,[(300,640),(1620,640),(1860,960),(60,960)],'#ffffff',.06);line(c,[(300,640),(60,960),(1860,960),(1620,640)],'#ffffff',8,.85)
+    c.save();c.rectangle(430,214,1060,428);c.clip();col(c,'#ffffff',.16);c.paint()
+    for i in range(40): line(c,[(430+i*28,214),(430+i*28,642)],'#ffffff',2.2,.6)
+    for i in range(17): line(c,[(430,214+i*28),(1490,214+i*28)],'#ffffff',2.2,.6)
+    c.restore();line(c,[(430,642),(430,210),(1490,210),(1490,642)],'#c9d0dc',22);line(c,[(428,642),(428,208),(1488,208),(1488,642)],'#ffffff',16)
+    vignette(c,.22)
+def fieldrun(c): fieldside(c,False)
+def fieldside(c,v=True):
+    nightsky(c,420);lamp(c,330,130);lamp(c,1590,130);stand(c,250,560,9);boards(c,552,['CAFÉ MONDO','CITY CUP','CITY BANK','CITY CUP','GOAL!'])
+    grass(c,614,466);line(c,[(0,690),(1920,690)],'#ffffff',8,.85);c.save();c.translate(960,1010);c.scale(1,.3);c.new_path();c.arc(0,0,620,0,2*PI);c.restore();col(c,'#ffffff',.6);c.set_line_width(8);c.stroke();vignette(c,.2) if v else None
+def locker(c):
+    room(c,'#dbe4ea','#9fabb5',735);rr(c,0,430,1920,290,0,'#c2cfd8')
+    for i in range(9):
+        x=60+i*205
+        if i in(4,): continue
+        shadowbox(c,x,150,180,560);rr(c,x,150,180,560,8,['#2f7d6c','#2a7262'][i%2]);[line(c,[(x+50,190+q*18),(x+130,190+q*18)],'#1c4b40',5) for q in range(4)];rr(c,x+146,420,12,40,4,'#dfe4ea');T(c,str(i+1 if i<4 else i),x+90,330,56,'#ffffff',a=.8)
+    shadowbox(c,866,170,210,300);rr(c,866,170,210,300,8,'#fffdf7');rr(c,884,190,174,250,4,'#5bb064');line(c,[(884,315),(1058,315)],'#ffffff',4)
+    for x,y,k in((920,240,'#ffd84d'),(1010,250,'#ffd84d'),(965,290,'#ffd84d'),(930,370,'#2f6fc4'),(1020,390,'#2f6fc4')): ell(c,x,y,10,10,k)
+    rr(c,120,700,1680,34,8,'#d9a56c');[rr(c,x,734,26,120,4,'#6b7383') for x in(200,700,1220,1700)];vignette(c,.18)
+def cab(c):
+    """inside the taxi, seen from the front window"""
+    grad(c,0,0,1920,1080,'#4a4f5d','#2f333e');rr(c,150,70,1620,560,90,'#22252e');c.save();rr(c,180,96,1560,500,74);c.clip();grad(c,180,96,1560,500,'#9fd8ee','#eef5e6')
+    r=random.Random(21);x=180
+    while x<1740: w=r.randint(110,190);h=r.randint(160,330);rr(c,x,520-h,w,h,3,r.choice(['#c9dbe2','#dbd0c4','#bfd0d8','#e2c9b8']));[rr(c,x+16+a*40,540-h+b*52,22,30,2,'#ffffff',.8) for a in range((w-20)//40) for b in range(int(h//60))];x+=w+6
+    rr(c,180,510,1560,100,0,'#6a707c');c.restore()
+    for x in(560,1360): rr(c,x-220,300,440,640,60,'#5b4638');rr(c,x-196,324,392,600,50,'#6e5545');rr(c,x-110,170,220,160,44,'#5b4638')
+    vignette(c,.25)
+def cabfg(c,t):
+    c.save();c.translate(0,math.sin(t*16)*1.5);c.new_path();c.move_to(0,1080);c.line_to(0,900);c.curve_to(400,820,1500,820,1920,900);c.line_to(1920,1080);c.close_path();col(c,'#1d2029');c.fill()
+    c.new_path();c.arc(560,960,190,0,2*PI);col(c,'#101218');c.set_line_width(34);c.stroke();ell(c,560,960,52,52,'#101218');line(c,[(390,960),(730,960)],'#101218',26);T(c,'TAXI',560,972,34,'#ffd84d')
+    c.restore()

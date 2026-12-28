@@ -1,7 +1,7 @@
 import re,json,numpy as np,soundfile as sf,os,sys
 from kokoro_onnx import Kokoro
 V=dict(N='af_heart',Armin='am_michael',Jack='bm_george',Emma='bf_alice',Marco='am_puck',Hanna='af_bella',Piotr='am_fenrir',Elsa='af_sarah',Sofia='bf_isabella',Yuki='af_kore',Wei='am_echo',Omar='bm_fable',Ada='af_aoede',Eleni='bf_isabella',Carmen='af_nova',Ivan='am_onyx',Liam='bm_lewis',Ana='af_bella',Emily='af_sarah',Diego='am_fenrir',Lucas='am_puck',Valentina='bf_emma',Adam='am_onyx',Rosa='bf_emma')
-V['Emma']='bf_alice';V['Omar']='bm_fable'
+V.update(Enzo='bm_george',Carla='af_nova',Leo='am_fenrir');V['Emma']='bf_alice';V['Omar']='bm_fable'
 C=[('Turkey','Turkish'),('the UK','British'),('Ireland','Irish'),('Italy','Italian'),('Germany','German'),('Poland','Polish'),('Sweden','Swedish'),('Portugal','Portuguese'),('Greece','Greek'),('Spain','Spanish'),('Russia','Russian'),('Japan','Japanese'),('China','Chinese'),('India','Indian'),('Vietnam','Vietnamese'),('Egypt','Egyptian'),('Nigeria','Nigerian'),('Australia','Australian'),('the US','American'),('Mexico','Mexican'),('Brazil','Brazilian'),('Argentina','Argentinian'),('Colombia','Colombian')]
 def chunks(t):
     out=[]
@@ -25,7 +25,7 @@ k=Kokoro('model.onnx','voices.bin')
 os.makedirs('a',exist_ok=True);t=0.6;SR=24000;prev=None;parts=[]
 for i,s in enumerate(segs):
     v=V[s['spk']];gb=v[0]=='b'
-    say=s['text'].replace('Leila','Layla').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!')
+    say=s['text'].strip('"').replace('Leila','Layla').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!').replace('Café','Cafay').replace('café','cafay')
     a,_=k.create(say,voice=v,speed=0.76 if s['spk']=='N' else 0.8,lang='en-gb' if gb else 'en-us')
     e=np.where(np.abs(a)>0.008)[0];a=a[max(0,e[0]-600):e[-1]+1800]
     a=a/np.sqrt(np.mean(a[np.abs(a)>0.02]**2))*0.105

@@ -1,4 +1,4 @@
-import cairocffi as cairo, math, random
+import cairocffi as cairo, math, random, re
 PI=math.pi
 def rgb(h): return tuple(int(h[i:i+2],16)/255 for i in (1,3,5))
 def col(c,h,a=1): c.set_source_rgba(*rgb(h),a)
@@ -66,7 +66,7 @@ def notebook(c,x,y,s=1,rot=0,open_=False,color='#2f6fc4'):
         rr(c,-34,-44,68,88,7,color);rr(c,-34,-44,14,88,5,shade(color,.75));rr(c,-10,-24,34,18,3,'#ffffff',.85)
     c.restore()
 
-def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False,look=0,walk=0,item=None,dance=0,legs=True,nose=False,seed=None,blush=0,tired=0):
+def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False,look=0,walk=0,item=None,dance=0,legs=True,nose=False,seed=None,blush=0,tired=0,gloves=0,bandage=0):
     sk,hc,hs,tc,ts,lc,ht,ex=K[name];ph=(hash_(name)%100)/100*6.28
     sd=shade(sk,.86);td=shade(tc,.82)
     c.save();c.translate(x,y);c.scale(s*ht,s*ht)
@@ -80,12 +80,15 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if legs:
         if sit:
             for sg in(-1,1):
-                line(c,[(sg*40,-128),(sg*42,-14)],lc,40);rr(c,sg*42-24+sg*4,-18,48,22,10,'#2c2a33')
+                line(c,[(sg*40,-128),(sg*42,-14)],lc,40);rr(c,sg*42-24+sg*4,-18,48,22,10,'#2c2a33') if not(bandage and sg>0) else [rr(c,sg*42-24,-34,54,38,16,'#ffffff'),line(c,[(sg*42-18,-20),(sg*42+22,-12)],'#c9d3dc',4),line(c,[(sg*42-18,-8),(sg*42+22,-26)],'#c9d3dc',4),rr(c,sg*42-20,-60,40,34,6,'#ffffff')]
         else:
             for sg in(-1,1):
                 sw=math.sin(t*7+(PI if sg>0 else 0))*34 if walk else 0
                 k=(sg*30+sw*.4+dx*.5,-112);f=(sg*32+sw,-14-(max(0,sw*.4*sg*-1) if walk else 0))
-                line(c,[(sg*27+dx,-215),k,f],lc,42);rr(c,f[0]-23+sg*4,f[1]-6,48,22,10,'#2c2a33')
+                if 'shorts' in ex:
+                    line(c,[k,f],sk,27);line(c,[(k[0]+(f[0]-k[0])*.45,k[1]+(f[1]-k[1])*.45),f],tc,30);line(c,[(sg*27+dx,-215),(k[0],k[1]-14)],lc,48)
+                else: line(c,[(sg*27+dx,-215),k,f],lc,42)
+                rr(c,f[0]-23+sg*4,f[1]-6,48,22,10,'#2c2a33')
     c.translate(dx,drop+br)
     if sit and legs:
         for sg in(-1,1): ell(c,sg*40,-222,32,27,shade(lc,1.12))
@@ -145,6 +148,14 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         rr(c,-26,-304,52,42,8,'#335485')
     if 'uFoot' in ex:
         line(c,[(-26,-416),(0,-386),(26,-416)],'#ffffff',8);T_(c,'9',0,-270,84,'#ffffff')
+    if 'n=' in ex:
+        line(c,[(-26,-416),(0,-386),(26,-416)],'#ffffff',8);T_(c,re.search(r'n=(\d+)',ex).group(1),0,-270,84,'#ffffff')
+    if 'uRef' in ex:
+        poly(c,[(-26,-418),(0,-388),(26,-418)],'#ffd84d');line(c,[(-22,-412),(0,-330),(22,-412)],'#ffd84d',4);rr(c,-14,-336,30,18,8,'#d6293a');rr(c,26,-350,34,40,4,'#ffd84d')
+    if 'uApron' in ex:
+        rr(c,-46,-352,92,170,12,'#c8453c')
+        for sg in(-1,1): line(c,[(sg*38,-346),(sg*30,-420)],'#c8453c',11)
+        rr(c,-28,-276,56,44,8,'#a93830')
     c.restore()
     # arms
     (rx,ry),(lx,ly)=POSES[pose]
@@ -162,6 +173,11 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         if ts not in('tee','dress'): line(c,[sh,e,h],'#dde5ec' if 'uCoat' in ex else td,38)
         else:
             line(c,[sh,e,h],sk,27);m=(sh[0]+(e[0]-sh[0])*.6,sh[1]+(e[1]-sh[1])*.6);line(c,[sh,m],td,40)
+        if 'uCap' in ex and sg>0: m=(sh[0]+(e[0]-sh[0])*.62,sh[1]+(e[1]-sh[1])*.62);n_=(sh[0]+(e[0]-sh[0])*.78,sh[1]+(e[1]-sh[1])*.78);c.new_path();c.move_to(*m);c.line_to(*n_);col(c,'#ffd84d');c.set_line_width(44);c.set_line_cap(0);c.stroke()
+        if gloves:
+            a_=math.atan2(h[1]-e[1],h[0]-e[0]);c.save();c.translate(*h);c.rotate(a_)
+            for q in range(4): line(c,[(8,-20+q*13),(40,-25+q*16.5)],'#e8432f',17)
+            line(c,[(-2,-20*sg),(20,-40*sg)],'#e8432f',17);ell(c,4,0,29,30,'#e8432f');ell(c,8,0,17,19,'#ffffff',.92);rr(c,-36,-22,24,44,8,'#1d2b45');c.restore();return h
         ell(c,h[0],h[1],19,19,sk);return h
     if pose=='hold' or item=='book':
         notebook(c,0,-318,1.15,0,True) if pose=='hold' else None
@@ -243,6 +259,9 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if 'hPilot' in ex:
         c.new_path();c.move_to(-84,hy-58);c.curve_to(-112,hy-122,-40,hy-128,0,hy-134);c.curve_to(40,hy-128,112,hy-122,84,hy-58);c.close_path();col(c,'#22304f');c.fill();rr(c,-80,hy-74,160,28,8,'#151d31');line(c,[(-76,hy-62),(76,hy-62)],'#f2c230',5)
         c.new_path();c.move_to(-72,hy-48);c.curve_to(-40,hy-26,40,hy-26,72,hy-48);c.close_path();col(c,'#0f1422');c.fill();ell(c,0,hy-92,13,13,'#f2c230');line(c,[(-30,hy-92),(30,hy-92)],'#f2c230',5)
+    if 'hChef' in ex:
+        for q in(-46,0,46): ell(c,q,hy-128,42,40,'#ffffff')
+        rr(c,-66,hy-116,132,62,10,'#ffffff');line(c,[(-60,hy-60),(60,hy-60)],'#d5dde4',6)
     if 'hFarm' in ex:
         ell(c,0,hy-52,128,21,'#d9a94a');c.new_path();c.move_to(-68,hy-56);c.curve_to(-62,hy-138,62,hy-138,68,hy-56);c.close_path();col(c,'#ebc063');c.fill();line(c,[(-67,hy-64),(67,hy-64)],'#a8452a',13)
         for q in(-40,-14,12,38): line(c,[(q,hy-108),(q-3,hy-76)],'#d9a94a',3)
@@ -293,3 +312,17 @@ K['FarmerF']=('#e2ad84','#4a2c20','braid','#c8553d','shirt','#3f659c',.98,'uFarm
 K['NurseF']=('#7a4a30','#1d1614','bob','#2fa39b','tee','#2fa39b',.98,'uScrub')
 K['LeilaH']=K['Leila'][:3]+('#b9d7e6','tee','#b9d7e6',.96,'')
 K['LeilaQ']=K['Leila']
+
+# lesson 3: Cafe Mondo and the football teams
+G_='#1f8a5b';B_='#2f6fc4'
+K['Enzo']=('#e6b48e','#9a9a9e','side','#f3efe6','shirt','#3a3a48',1.0,'mous uApron old')
+K['Carla']=('#c08a60','#33211b','curly','#e08a2c','dress','#7a3d50',.96,'')
+K['Leo']=('#d6a077','#2a1c18','curlys',B_,'tee','#ffffff',1.08,'n=10 shorts uCap')
+K['LeoC']=K['Leo'][:3]+('#f3efe6','shirt','#3a3a48',1.08,'uApron hChef')
+K['LeoB']=K['Leo'][:3]+(G_,'tee','#ffffff',.72,'n=10 shorts')
+K['Ref']=('#e2ad84','#6a3f24','pony','#2a2d38','tee','#2a2d38',1.0,'uRef shorts')
+for i_,(n_,sk_,hc_,hs_,ht_,e_) in enumerate((('Es1','#e9bb95','#2b1d18','side',1.03,'beard'),('Es2','#e6b48e','#3a241b','pony',.97,''),('Mx1','#c98f62','#1f1715','short',1.0,'mous'),('Mx2','#b97c52','#1e1615','braid',.95,''),('Jp1','#f0cba6','#1f1a22','side',1.0,'glasses'),('Jp2','#f5d2b2','#1f1a22','bob',.95,''),('Pl1','#f6cfb4','#d9b25a','short',1.08,''),('Pl2','#f8d6c0','#c98a3c','bun',1.0,''),('Th1','#dba57c','#17131a','tousle',.98,''),('Th2','#e2ad84','#17131a','long',.94,''))):
+    K[n_]=(sk_,hc_,hs_,G_,'tee','#ffffff',ht_,'n=%d shorts %s'%(i_+2 if i_<8 else i_+3,e_))
+for i_,(n_,sk_,hc_,hs_,ht_,e_) in enumerate((('Bl1','#f6cfb4','#a8452a','short',1.08,''),('Bl2','#7a4a30','#1b1312','curlys',1.1,''),('Bl3','#f3c9ac','#d9b25a','bob',1.02,''),('Bl4','#c48a5e','#1f1715','side',1.06,'beard'),('Bl5','#8a5636','#1b1312','bun',1.03,''),('Bl6','#eebc96','#5a3a28','tousle',1.1,''))):
+    K[n_]=(sk_,hc_,hs_,B_,'tee','#ffffff',ht_,'n=%d shorts %s'%(i_+2,e_))
+K['BlK']=('#f4ccb0','#3a241b','short','#8a4f9e','tee','#2a2d38',1.08,'n=1 shorts')

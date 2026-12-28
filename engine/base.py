@@ -6,7 +6,7 @@ W,H,FPS=1920,1080,30
 D=json.load(open('tl.json'));S=D['segs'];TOT=D['total']
 x,sr=sf.read('voice.wav');n=int(TOT*FPS)+2;hop=sr//FPS
 env=np.array([np.sqrt(np.mean(x[i*hop:(i+1)*hop]**2)) if (i+1)*hop<=len(x) else 0 for i in range(n)]);env=np.clip(env/.13,0,1);env=np.convolve(env,[.25,.5,.25],'same')
-C=dict(Turkey='tr:Turkish',UK='gb:British',Ireland='ie:Irish',Italy='it:Italian',Germany='de:German',Poland='pl:Polish',Sweden='se:Swedish',Portugal='pt:Portuguese',Greece='gr:Greek',Spain='es:Spanish',Russia='ru:Russian',Japan='jp:Japanese',China='cn:Chinese',India='in:Indian',Vietnam='vn:Vietnamese',Egypt='eg:Egyptian',Nigeria='ng:Nigerian',Australia='au:Australian',US='us:American',Mexico='mx:Mexican',Brazil='br:Brazilian',Argentina='ar:Argentinian',Colombia='co:Colombian',Scotland='gb-sct:British',Canada='ca:x',Thailand='th:y')
+C=dict(Turkey='tr:Turkish',UK='gb:British',Ireland='ie:Irish',Italy='it:Italian',Germany='de:German',Poland='pl:Polish',Sweden='se:Swedish',Portugal='pt:Portuguese',Greece='gr:Greek',Spain='es:Spanish',Russia='ru:Russian',Japan='jp:Japanese',China='cn:Chinese',India='in:Indian',Vietnam='vn:Vietnamese',Egypt='eg:Egyptian',Nigeria='ng:Nigerian',Australia='au:Australian',US='us:American',Mexico='mx:Mexican',Brazil='br:Brazilian',Argentina='ar:Argentinian',Colombia='co:Colombian',Scotland='gb-sct:British',Canada='ca:Canadian',Thailand='th:Thai')
 CN={k:v.split(':') for k,v in C.items()};N2C={v[1]:k for k,v in CN.items() if k!='Scotland'}
 NAMES={'UK':'the UK','US':'the US'}
 CW=set(CN)|{'Europe','Asia','Africa','America','North','South'};NW=set(N2C)
