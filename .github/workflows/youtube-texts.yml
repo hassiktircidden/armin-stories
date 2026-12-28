@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '37 4 * * *'
     - cron: '37 9 * * *'
+    - cron: '7 12 * * *'  # starts early on purpose: GitHub is often 30 to 60 minutes late; the wait step below holds it until the lesson is public
     - cron: '7 13 * * *'
     - cron: '37 13 * * *'
     - cron: '37 17 * * *'
@@ -13,9 +14,11 @@ concurrency: youtube-texts
 jobs:
   texts:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - if: github.event_name == 'schedule'
+        run: python3 engine/wait_public.py
       - run: python3 engine/youtube_texts.py
         env:
           YT_CLIENT_ID: 987225232000-doch0mkmc13q7e6qjjtbj97191jq8vl9.apps.googleusercontent.com
