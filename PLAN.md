@@ -6,7 +6,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 |---|---|---|---|
 | 01 | Learn Countries and I am / You are with a Story \| A1 English #1 | The wrong suitcase: whose clown things are these? | planned 2026-12-27 |
 | 02 | Learn Jobs and He is / She is with a Story \| A1 English #2 | Who is the real teacher at the new school? | planned 2026-12-28 |
-| 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | to do |
+| 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | planned 2026-12-29 |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | to do |
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | to do |
 | 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | to do |
@@ -46,6 +46,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
 
 Lesson 2: its online test is online since 27 December 2026.
+Lesson 3: its online test is online since 28 December 2026.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
