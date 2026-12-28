@@ -57,6 +57,7 @@ def main():
             D['U'][c]=L;new+=[i for i in L if i not in D['V']]
         vids(new)
     except SystemExit2: print('own limit reached')
+    except y.ApiError as e: D['err'].append('stopped: '+str(e));print('STOPPED',e)
     b=base64.b64encode(gzip.compress(json.dumps(D,ensure_ascii=False).encode(),9)).decode()
     print('USED',used,'V',len(D['V']),'C',len(D['C']),'K',sum(map(len,D['K'].values())),'U',len(D['U']))
     for k in range(0,len(b),4000): print('B64 '+b[k:k+4000])
