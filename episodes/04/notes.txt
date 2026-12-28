@@ -1,0 +1,21 @@
+Lesson 4 against lesson 3 (different in at least 5 of 6)
+place: Armin's flat at night, a phone call in two halves, Park Street in the rain, a farm in the morning / café and football field. different
+problem: a wedding dress with a wet label and a wrong phone number / a family that does not talk, no goalkeeper. different
+structure: a puzzle on the phone, solved letter by letter, while Grace's battery goes from 4 to 1 percent; straight on, no jump in time / starts in the middle of the match. different
+ending: wedding at the farm, the mother sees the dress on Armin's phone; an old photo / father and son in the café. different
+music: electric piano and clarinet, slow A minor; quick bass for the bike; music box waltz for the mother and the wedding / bossa guitar, drums. different
+jokes: a white dress for Armin, a very big dog, "Sorry, can you repeat that?" in the rain, Armin is the last to know / Armin as goalkeeper. different
+First lesson with the new opening: who and where (0:00), the problem (0:05), the spoken lesson card (0:16), then on from the same moment.
+
+World: Armin's family name is Demir, his number 0555 0147. Hanna (nurse, student) is Hanna Bell, 14 Park Street, 0555 0174, and is now married to Liam (farmer, Liam Fox). Grace is a driver of City Post, has an orange cap, and is a new friend. Hanna's mother is old and lives far away. Mr Black (first bell) and a very big dog (second bell) live at 14 Park Street.
+Open question for lesson 5: in the mother's dress is an old photo of a young man. On it: "For M., from A." He isn't Hanna's father. Who is he?
+
+New tools: tts.py says letters (A-R-M-I-N), numbers (0555 0147) and email addresses in the right way and keeps finished lines, so a changed line is quick; tiles(), callx(), phone(), rain() in ep.py; flat, parkstreet, kitchen, farm in bg.py.
+
+Last look with the owner's eyes
+1. Key word "wrong number": cover, title, story sentence, description, five translated titles. yes
+2. Lesson 4, names, emails, phone numbers on title, card, description, comment, test page; the cover box says "Name & Phone, What's your ...?". yes
+3. Cover beside lessons 1 to 3 at 320x180: same badge, box and place, own colour. yes
+4. Armin says the 20 question test, card BIG TEST; link in description and comment opens; all 20 questions answered with a browser at 400 px; chapters from the voice times; next lesson = PLAN.md (family words). yes
+5. Fixed: "example.com" ran out of its card, "dot" over the "=", box and shoes hidden by the captions, Hanna without the lower part of her dress in the video call, letters of names spoken wrongly (A as "eye"). yes now
+6. 3 seconds: "WRONG NUMBER!", a phone at the ear, "Lesson 4, Name & Phone". yes

@@ -1,0 +1,580 @@
+1
+00:00:00,600 --> 00:00:05,153
+Armin is at home. It is late, and it is raining.
+
+2
+00:00:05,753 --> 00:00:08,301
+There is a message on his phone.
+
+3
+00:00:08,502 --> 00:00:11,585
+"I am at your door. Where are you?"
+
+4
+00:00:11,785 --> 00:00:16,069
+Armin opens the door. But there is no one there!
+
+5
+00:00:16,568 --> 00:00:23,222
+Lesson four. Names, emails and phone numbers. Let's learn with a story!
+
+6
+00:00:24,022 --> 00:00:28,283
+Who is it? There is no name. There is only a number.
+
+7
+00:00:28,483 --> 00:00:30,138
+Who are you?
+
+8
+00:00:30,737 --> 00:00:34,097
+I'm Grace. I'm at your door with the white dress.
+
+9
+00:00:34,698 --> 00:00:37,069
+A white dress? For me?
+
+10
+00:00:38,469 --> 00:00:40,822
+And now his phone rings.
+
+11
+00:00:41,021 --> 00:00:42,810
+Hello! Are you Anna?
+
+12
+00:00:43,009 --> 00:00:45,323
+Anna? No! I'm Armin.
+
+13
+00:00:45,523 --> 00:00:48,051
+Sorry, can you repeat that, please?
+
+14
+00:00:48,252 --> 00:00:49,648
+Armin.
+
+15
+00:00:49,847 --> 00:00:51,667
+How do you spell that?
+
+16
+00:00:51,866 --> 00:00:55,296
+A-R-M-I-N. Armin!
+
+17
+00:00:55,896 --> 00:00:58,655
+Armin? But this dress is for Anna!
+
+18
+00:00:58,854 --> 00:01:01,776
+I'm a driver. This is a wedding dress.
+
+19
+00:01:01,826 --> 00:01:05,084
+And the wedding is tomorrow, at nine o'clock!
+
+20
+00:01:05,284 --> 00:01:09,114
+There is a name on the box. But it's wet from the rain.
+
+21
+00:01:09,164 --> 00:01:13,618
+The first name is Anna. And the family name? It starts with B.
+
+22
+00:01:13,668 --> 00:01:15,084
+That's all.
+
+23
+00:01:15,784 --> 00:01:19,433
+Stop the story! We have two names. Look.
+
+24
+00:01:19,632 --> 00:01:24,564
+My first name is Armin. My family name is Demir.
+
+25
+00:01:24,765 --> 00:01:31,942
+What's your first name? Armin. How do you spell that? A-R-M-I-N.
+
+26
+00:01:31,992 --> 00:01:39,043
+What's your family name? Demir. How do you spell that? D-E-M-I-R.
+
+27
+00:01:39,444 --> 00:01:42,384
+Is there a phone number on the box?
+
+28
+00:01:42,584 --> 00:01:48,493
+Yes. The phone number is 0555 0147.
+
+29
+00:01:49,293 --> 00:01:56,301
+0555 0147? But that's my phone number!
+
+30
+00:01:56,501 --> 00:01:59,500
+Your number? Oh no! So it's the wrong number!
+
+31
+00:01:59,700 --> 00:02:02,191
+And my phone is at four percent!
+
+32
+00:02:02,391 --> 00:02:07,662
+Grace is at 14 Park Street. It is a big, old house.
+
+33
+00:02:07,712 --> 00:02:10,225
+There are three names at the door.
+
+34
+00:02:10,425 --> 00:02:14,145
+What are the names? Can you spell them, please?
+
+35
+00:02:14,344 --> 00:02:17,054
+Black. B-L-A-C-K.
+
+36
+00:02:17,104 --> 00:02:20,143
+Brown. B-R-O-W-N.
+
+37
+00:02:20,193 --> 00:02:22,723
+And Bell. B-E-L-L.
+
+38
+00:02:22,924 --> 00:02:26,355
+Oh no! Three family names with B!
+
+39
+00:02:26,556 --> 00:02:29,204
+Grace rings the first bell.
+
+40
+00:02:30,304 --> 00:02:33,557
+It's ten o'clock at night! Who are you?
+
+41
+00:02:33,758 --> 00:02:36,758
+I'm sorry! I'm Grace. Is Anna there?
+
+42
+00:02:36,957 --> 00:02:40,243
+Anna? There is no Anna here! Good night!
+
+43
+00:02:40,443 --> 00:02:45,729
+She rings the second bell. There is no Anna. But there is a dog!
+
+44
+00:02:46,479 --> 00:02:48,987
+It is a very big dog.
+
+45
+00:02:49,587 --> 00:02:54,296
+She rings the third bell. Bell. No one is at home.
+
+46
+00:02:54,697 --> 00:02:57,402
+Armin? Are you there? Three percent!
+
+47
+00:02:57,603 --> 00:03:00,830
+Yes! Is there an email address, too?
+
+48
+00:03:01,030 --> 00:03:04,073
+Yes! It's anna@example.com.
+
+49
+00:03:04,772 --> 00:03:08,495
+Stop again! How do we say an email address?
+
+50
+00:03:08,694 --> 00:03:11,569
+This is "at". And this is "dot".
+
+51
+00:03:11,620 --> 00:03:16,530
+My email address is armin@example.com.
+
+52
+00:03:17,129 --> 00:03:22,223
+Armin writes an email to Anna. But the email comes back!
+
+53
+00:03:22,423 --> 00:03:24,591
+It's the wrong address!
+
+54
+00:03:24,790 --> 00:03:29,145
+The wrong number, and the wrong address? Is the name wrong, too?
+
+55
+00:03:29,846 --> 00:03:34,969
+Armin is quiet. The name is wrong? He writes it on paper.
+
+56
+00:03:35,169 --> 00:03:37,842
+Anna. A-N-N-A.
+
+57
+00:03:37,893 --> 00:03:42,966
+Grace! Look at the box again. Is there a letter before the A?
+
+58
+00:03:43,765 --> 00:03:47,231
+Yes! There is one more letter! But it's very wet.
+
+59
+00:03:47,431 --> 00:03:50,680
+One more letter. Banna? Danna? No.
+
+60
+00:03:51,930 --> 00:03:55,884
+H! Hanna! H-A-N-N-A!
+
+61
+00:03:56,085 --> 00:04:00,328
+I know Hanna! She's a nurse. She's in my class!
+
+62
+00:04:00,527 --> 00:04:06,504
+Here is Armin's class list. First name: Hanna. Family name: Bell.
+
+63
+00:04:06,705 --> 00:04:12,931
+And her phone number is 0555 0174!
+
+64
+00:04:13,132 --> 00:04:19,885
+My number is 0147. Her number is 0174.
+
+65
+00:04:19,935 --> 00:04:23,959
+The four and the seven are in the wrong place!
+
+66
+00:04:24,358 --> 00:04:31,877
+Grace! It's for Hanna Bell! Her phone number is 0555 01...
+
+67
+00:04:33,076 --> 00:04:36,165
+Oh no. Grace's phone is off.
+
+68
+00:04:36,216 --> 00:04:40,713
+She is in the rain. And she has no name, and no number.
+
+69
+00:04:40,913 --> 00:04:43,485
+Quick! Armin calls Hanna.
+
+70
+00:04:43,685 --> 00:04:44,889
+Hello?
+
+71
+00:04:45,089 --> 00:04:48,319
+Hanna! It's Armin. Are you OK?
+
+72
+00:04:49,119 --> 00:04:54,389
+No, I'm not. My wedding is tomorrow. And my dress isn't here.
+
+73
+00:04:55,088 --> 00:05:00,192
+It's my mother's dress. She is old, and she is very far away.
+
+74
+00:05:00,242 --> 00:05:03,781
+She isn't at my wedding. Only her dress is.
+
+75
+00:05:04,682 --> 00:05:09,505
+Hanna, your dress is here! It's at 14 Park Street!
+
+76
+00:05:09,706 --> 00:05:14,862
+That's my house! But I'm not at home. I'm at the farm, with Liam.
+
+77
+00:05:15,062 --> 00:05:17,968
+Liam? The farmer? Our Liam?
+
+78
+00:05:18,569 --> 00:05:20,543
+Hello, teacher!
+
+79
+00:05:20,742 --> 00:05:25,473
+You and Hanna? You're in my class! And I'm the last to know!
+
+80
+00:05:25,872 --> 00:05:30,788
+It is eleven o'clock. There is no bus. But there is a bike!
+
+81
+00:05:30,838 --> 00:05:35,394
+Armin is very fast. And he is very, very wet.
+
+82
+00:05:35,593 --> 00:05:40,221
+Grace is in her car. She is tired, and she is sad.
+
+83
+00:05:40,422 --> 00:05:44,487
+No name. No number. No Anna. I'm sorry, little dress.
+
+84
+00:05:45,086 --> 00:05:48,004
+Stop! Grace! Stop the car!
+
+85
+00:05:48,204 --> 00:05:49,721
+Who are you?
+
+86
+00:05:49,922 --> 00:05:51,904
+It's me! Armin!
+
+87
+00:05:52,105 --> 00:05:54,634
+Sorry, can you repeat that, please?
+
+88
+00:05:55,233 --> 00:05:57,925
+A-R-M-I-N!
+
+89
+00:05:58,625 --> 00:06:01,261
+Armin! It's you! The wrong number!
+
+90
+00:06:01,461 --> 00:06:05,830
+Yes! I'm the wrong number. But this is the right house!
+
+91
+00:06:05,880 --> 00:06:11,252
+The dress isn't for Anna. It's for Hanna. And I know where she is!
+
+92
+00:06:11,651 --> 00:06:16,076
+It is nine o'clock in the morning. The rain is over.
+
+93
+00:06:16,127 --> 00:06:18,512
+Everyone is at the farm.
+
+94
+00:06:19,312 --> 00:06:22,677
+And here is Hanna, in her mother's dress.
+
+95
+00:06:23,276 --> 00:06:28,004
+Hanna, one moment. There is someone on my phone for you.
+
+96
+00:06:29,004 --> 00:06:30,795
+It is her mother!
+
+97
+00:06:30,995 --> 00:06:33,000
+Mama! You're here!
+
+98
+00:06:33,800 --> 00:06:37,480
+Her mother looks at the dress. She looks at Hanna.
+
+99
+00:06:37,531 --> 00:06:40,156
+She is very, very happy.
+
+100
+00:06:40,357 --> 00:06:42,740
+Armin, is that the right number?
+
+101
+00:06:42,940 --> 00:06:46,161
+Yes. This time, it's the right number.
+
+102
+00:06:47,161 --> 00:06:51,562
+But what is this? There is an old photo in the dress.
+
+103
+00:06:51,612 --> 00:06:56,401
+There is a young man in the photo. But he isn't Hanna's father.
+
+104
+00:06:56,451 --> 00:06:58,281
+So who is he?
+
+105
+00:06:59,482 --> 00:07:01,295
+Today you learned.
+
+106
+00:07:01,346 --> 00:07:02,889
+First name.
+
+107
+00:07:02,939 --> 00:07:04,570
+Family name.
+
+108
+00:07:04,620 --> 00:07:06,117
+Phone number.
+
+109
+00:07:06,168 --> 00:07:08,007
+Email address.
+
+110
+00:07:09,007 --> 00:07:12,959
+You ask: What's your name? What's your phone number?
+
+111
+00:07:13,310 --> 00:07:17,238
+And for the letters, you ask: How do you spell that?
+
+112
+00:07:17,588 --> 00:07:22,944
+You don't understand? You say: Sorry, can you repeat that, please?
+
+113
+00:07:24,144 --> 00:07:27,480
+Now you speak! Listen and repeat.
+
+114
+00:07:28,081 --> 00:07:30,211
+What's your first name?
+
+115
+00:07:32,862 --> 00:07:34,992
+What's your first name?
+
+116
+00:07:37,892 --> 00:07:39,850
+How do you spell that?
+
+117
+00:07:42,399 --> 00:07:44,355
+How do you spell that?
+
+118
+00:07:47,156 --> 00:07:49,288
+What's your phone number?
+
+119
+00:07:52,038 --> 00:07:54,170
+What's your phone number?
+
+120
+00:07:57,170 --> 00:07:59,716
+What's your email address?
+
+121
+00:08:02,466 --> 00:08:05,012
+What's your email address?
+
+122
+00:08:08,012 --> 00:08:10,942
+Sorry, can you repeat that, please?
+
+123
+00:08:14,093 --> 00:08:17,021
+Sorry, can you repeat that, please?
+
+124
+00:08:20,221 --> 00:08:22,872
+Very good! Now answer me.
+
+125
+00:08:23,572 --> 00:08:27,173
+Hello! I'm Armin. What's your first name?
+
+126
+00:08:31,973 --> 00:08:34,892
+Nice name! How do you spell that?
+
+127
+00:08:41,091 --> 00:08:44,159
+Thank you! And what's your family name?
+
+128
+00:08:48,960 --> 00:08:51,369
+Great! Nice to meet you!
+
+129
+00:08:51,769 --> 00:08:57,534
+Test time! Question one. Armin Demir. What's his family name?
+
+130
+00:09:01,684 --> 00:09:04,287
+His family name is Demir.
+
+131
+00:09:04,486 --> 00:09:09,557
+Question two. Look at the email address. How do we say this?
+
+132
+00:09:13,706 --> 00:09:15,400
+We say "at".
+
+133
+00:09:15,600 --> 00:09:18,902
+Question three. Which word is right?
+
+134
+00:09:23,052 --> 00:09:24,957
+How do you spell that?
+
+135
+00:09:25,158 --> 00:09:29,919
+Question four. You don't understand the name. What do you say?
+
+136
+00:09:34,070 --> 00:09:36,986
+Sorry, can you repeat that, please?
+
+137
+00:09:37,187 --> 00:09:41,104
+Question five. Who is the white dress for?
+
+138
+00:09:45,254 --> 00:09:46,938
+It's for Hanna.
+
+139
+00:09:47,139 --> 00:09:50,888
+How many points? Write your score in the comments!
+
+140
+00:09:51,788 --> 00:09:56,711
+Do you want to know more? Do the big test! Twenty questions.
+
+141
+00:09:56,961 --> 00:10:00,337
+It's free. The link is under the video.
+
+142
+00:10:01,337 --> 00:10:04,643
+What's your first name, and how do you spell it?
+
+143
+00:10:04,692 --> 00:10:06,810
+Write it in the comments!
+
+144
+00:10:06,860 --> 00:10:11,384
+But please, no phone numbers and no email addresses!
+
+145
+00:10:11,433 --> 00:10:16,865
+Next lesson: family words. Who is the man in the old photo?
+

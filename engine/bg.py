@@ -404,3 +404,65 @@ def cabfg(c,t):
     c.save();c.translate(0,math.sin(t*16)*1.5);c.new_path();c.move_to(0,1080);c.line_to(0,900);c.curve_to(400,820,1500,820,1920,900);c.line_to(1920,1080);c.close_path();col(c,'#1d2029');c.fill()
     c.new_path();c.arc(560,960,190,0,2*PI);col(c,'#101218');c.set_line_width(34);c.stroke();ell(c,560,960,52,52,'#101218');line(c,[(390,960),(730,960)],'#101218',26);T(c,'TAXI',560,972,34,'#ffd84d')
     c.restore()
+
+# ---------- lesson 4: Armin's flat, Park Street, the farm ----------
+def nightwin(c,x,y,w,h,seed=3):
+    rr(c,x-14,y-14,w+28,h+28,10,'#f1e8d8');c.save();c.rectangle(x,y,w,h);c.clip();grad(c,x,y,w,h,'#1d2747','#4a5580');r=random.Random(seed);q=x
+    while q<x+w:
+        ww=r.randint(50,95);hh=r.randint(int(h*.3),int(h*.7));rr(c,q,y+h-hh,ww,hh+4,0,'#2b3560')
+        for a in range(ww//24):
+            for b in range(hh//32): rr(c,q+8+a*24,y+h-hh+12+b*32,11,16,1,'#ffd98a',.85 if r.random()<.4 else .1)
+        q+=ww+4
+    c.restore();line(c,[(x+w/2,y),(x+w/2,y+h)],'#f1e8d8',10);rr(c,x-26,y+h+10,w+52,18,5,'#d9ccb4')
+def lampglow(c,x,y,r_,a=.45):
+    g=cairo.RadialGradient(x,y,10,x,y,r_);g.add_color_stop_rgba(0,1,.88,.6,a);g.add_color_stop_rgba(1,1,.88,.6,0);c.set_source(g);c.rectangle(x-r_,y-r_,2*r_,2*r_);c.fill()
+def flat(c):
+    room(c,'#c9b8a2','#9a6a4a',735);rr(c,0,560,1920,160,0,'#a8947e',.5)
+    nightwin(c,150,140,470,350);poly(c,[(92,106),(176,106),(150,520),(92,520)],'#b5533f');poly(c,[(594,106),(678,106),(678,520),(620,520)],'#b5533f');rr(c,76,92,618,20,8,'#7a4a33')
+    shelf(c,820,300,430,seed=5);shelf(c,820,430,430,seed=11)
+    shadowbox(c,1330,190,190,240);rr(c,1330,190,190,240,6,'#7a4a33');rr(c,1346,206,158,208,2,'#cfe6ee');poly(c,[(1346,414),(1400,300),(1440,350),(1470,310),(1504,414)],'#6a9a78');ell(c,1466,250,20,20,'#ffe07a')
+    rr(c,1620,150,230,590,8,'#6b4a34');rr(c,1636,166,198,572,4,'#8f6247');rr(c,1656,196,158,220,4,'#7d5439');rr(c,1656,440,158,260,4,'#7d5439');ell(c,1654,470,11,11,'#f4d06a')
+    ell(c,430,905,520,34,'#1c2340',.16);rr(c,60,600,700,190,50,'#3f6f86');rr(c,90,720,640,120,30,'#4b8199');rr(c,40,680,90,190,36,'#38657a');rr(c,690,680,90,190,36,'#38657a');rr(c,180,640,120,96,24,'#e0a23c')
+    line(c,[(860,880),(860,560)],'#4a3a34',10);ell(c,860,884,60,10,'#4a3a34');poly(c,[(790,570),(930,570),(896,470),(824,470)],'#ffe6ae');lampglow(c,860,540,520,.42)
+    plant(c,1560,752,1.0);vignette(c,.3)
+def housefront(c,x,y,w,h,wall,lit,seed):
+    rr(c,x,y,w,h,2,wall);rr(c,x-10,y-14,w+20,26,4,shade(wall,.75));r=random.Random(seed)
+    for a in range(int(w//150)):
+        for b in range(int(h//175)):
+            X=x+40+a*150;Y=y+50+b*170
+            if Y>y+h-150: continue
+            on=r.random()<lit;rr(c,X-7,Y-7,94,124,4,shade(wall,1.35));rr(c,X,Y,80,110,2,'#ffd98a' if on else '#2a3357');line(c,[(X+40,Y),(X+40,Y+110)],shade(wall,1.35),5)
+def parkstreet(c):
+    grad(c,0,0,1920,730,'#1a2342','#4b4f78')
+    housefront(c,-60,130,470,560,'#5a4a66',.35,2);housefront(c,1500,170,480,520,'#4a5674',.3,6);housefront(c,420,40,1070,650,'#8a4f48',.22,9)
+    # the door of number 14
+    rr(c,810,330,300,366,8,'#d8c9b2');rr(c,832,352,256,344,4,'#23443f');rr(c,850,372,102,180,4,'#2f5a53');rr(c,968,372,102,180,4,'#2f5a53');rr(c,850,570,102,110,4,'#2f5a53');rr(c,968,570,102,110,4,'#2f5a53');ell(c,960,560,9,9,'#f4d06a')
+    rr(c,904,288,112,60,10,'#1d2b45');T(c,'14',960,332,46,'#ffd84d');rr(c,1136,440,66,140,8,'#c9ced8');[ell(c,1169,468+q*42,13,13,'#f4d06a') for q in range(3)]
+    ell(c,1170,372,20,26,'#fff0b8');lampglow(c,1170,376,280,.5);rr(c,760,690,400,26,4,'#b8ab98');rr(c,730,712,460,24,4,'#a89b88')
+    rr(c,0,724,1920,70,0,'#5d6180');rr(c,0,790,1920,290,0,'#30364f');rr(c,0,786,1920,10,0,'#8d8fa8')
+    for x,w in((960,330),(330,170),(1650,190)): c.save();c.translate(x,890);c.scale(1,.28);lampglow(c,0,0,w,.3);c.restore()
+    for x in(300,1640): line(c,[(x,760),(x,300)],'#22273c',14);rr(c,x-34,250,68,64,12,'#ffe9a8');lampglow(c,x,290,300,.5)
+    for x,y,w in((420,900,150),(1280,960,190),(860,1020,130)): ell(c,x,y,w,14,'#6f7aa3',.5)
+    rr(c,1230,92,250,62,8,'#1f5f8c');T(c,'PARK STREET',1355,134,33,'#ffffff');vignette(c,.3)
+def kitchen(c):
+    room(c,'#e6cfa6','#a8744c',735)
+    for i in range(0,1920,120): line(c,[(i,0),(i,720)],'#cdb287',4)
+    nightwin(c,760,130,400,300,8);c.save();c.rectangle(760,130,400,300);c.clip();grad(c,760,130,400,300,'#1d2747','#4a5580');[ell(c,790+(k*97)%350,150+(k*41)%110,2.5,2.5,'#ffffff',.8) for k in range(16)];ell(c,860,440,240,90,'#26402f');ell(c,1100,450,220,120,'#2d4a36');c.restore();line(c,[(960,130),(960,430)],'#f1e8d8',10);rr(c,120,470,640,270,10,'#7d9a6a');rr(c,100,448,680,30,8,'#efe0c2');[rr(c,144+q*204,500,184,220,6,'#8fae7a') for q in range(3)];shelf(c,150,280,520,seed=7)
+    rr(c,1300,220,420,510,10,'#c9ced8');rr(c,1330,250,360,200,8,'#dfe4ea');rr(c,1330,470,360,230,8,'#dfe4ea');lampglow(c,960,80,700,.35);vignette(c,.25)
+def farm(c):
+    grad(c,0,0,1920,640,'#8fd0f0','#fdf3d6');ell(c,1560,170,78,78,'#ffe07a');lampglow(c,1560,170,420,.6);cloud(c,300,130,1.3);cloud(c,960,90,1.0)
+    c.new_path();c.move_to(0,560);c.curve_to(400,420,800,560,1100,500);c.curve_to(1400,440,1700,520,1920,470);c.line_to(1920,760);c.line_to(0,760);c.close_path();col(c,'#8cc97c');c.fill()
+    for i in range(9): line(c,[(1180+i*90,500-(i%3)*6),(1060+i*110,640)],'#d9b84a',12,.8)
+    # barn
+    poly(c,[(170,330),(390,190),(610,330)],'#7a2f2a');rr(c,190,328,400,310,0,'#c8453c');rr(c,310,430,160,208,4,'#7a2f2a');line(c,[(314,434),(466,634)],'#f3e3d3',9);line(c,[(466,434),(314,634)],'#f3e3d3',9);rr(c,310,430,160,208,4);col(c,'#f3e3d3');c.set_line_width(9);c.stroke();rr(c,356,262,70,60,6,'#f3e3d3')
+    grad(c,0,630,1920,450,'#86c678','#5fa65c')
+    for x in range(660,1920,130): rr(c,x,560,18,110,4,'#efe3cf');
+    rr(c,650,580,1290,16,4,'#efe3cf');rr(c,650,622,1290,16,4,'#efe3cf')
+    # flags over the party
+    for x0,x1,y in((640,1280,250),(1280,1920,260)):
+        c.new_path();c.move_to(x0,y);c.curve_to(x0+200,y+80,x1-200,y+80,x1,y);col(c,'#8a6246');c.set_line_width(5);c.stroke()
+        for q in range(11): u=(q+.5)/11;X=x0+(x1-x0)*u;Y=y+240*u*(1-u);poly(c,[(X-22,Y),(X+22,Y),(X,Y+46)],['#ffffff','#f6b7c4','#ffd84d','#9fd3de'][q%4])
+    for x in(640,1280,1912): line(c,[(x,240),(x,660)],'#8a6246',14)
+    r=random.Random(4)
+    for i in range(70): x,y=r.randint(0,1920),r.randint(690,1070);ell(c,x,y,7,7,r.choice(['#ffffff','#ffd84d','#f6b7c4']));ell(c,x,y,3,3,'#f2a33a')
+    vignette(c,.08)

@@ -1,0 +1,580 @@
+1
+00:00:00,600 --> 00:00:05,153
+Armin evde. Saat geç ve yağmur yağıyor.
+
+2
+00:00:05,753 --> 00:00:08,301
+Telefonunda bir mesaj var.
+
+3
+00:00:08,502 --> 00:00:11,585
+"Kapındayım. Neredesin?"
+
+4
+00:00:11,785 --> 00:00:16,069
+Armin kapıyı açıyor. Ama orada kimse yok!
+
+5
+00:00:16,568 --> 00:00:23,222
+Dördüncü ders. İsimler, e-postalar ve telefon numaraları. Hadi bir hikayeyle öğrenelim!
+
+6
+00:00:24,022 --> 00:00:28,283
+Kim bu? İsim yok. Sadece bir numara var.
+
+7
+00:00:28,483 --> 00:00:30,138
+Sen kimsin?
+
+8
+00:00:30,737 --> 00:00:34,097
+Ben Grace. Beyaz elbiseyle kapındayım.
+
+9
+00:00:34,698 --> 00:00:37,069
+Beyaz bir elbise mi? Bana mı?
+
+10
+00:00:38,469 --> 00:00:40,822
+Ve şimdi telefonu çalıyor.
+
+11
+00:00:41,021 --> 00:00:42,810
+Merhaba! Sen Anna mısın?
+
+12
+00:00:43,009 --> 00:00:45,323
+Anna mı? Hayır! Ben Armin.
+
+13
+00:00:45,523 --> 00:00:48,051
+Pardon, onu tekrar edebilir misin, lütfen?
+
+14
+00:00:48,252 --> 00:00:49,648
+Armin.
+
+15
+00:00:49,847 --> 00:00:51,667
+Bu nasıl yazılıyor?
+
+16
+00:00:51,866 --> 00:00:55,296
+A-R-M-I-N. Armin!
+
+17
+00:00:55,896 --> 00:00:58,655
+Armin mi? Ama bu elbise Anna için!
+
+18
+00:00:58,854 --> 00:01:01,776
+Ben şoförüm. Bu bir gelinlik.
+
+19
+00:01:01,826 --> 00:01:05,084
+Ve düğün yarın, saat dokuzda!
+
+20
+00:01:05,284 --> 00:01:09,114
+Kutunun üzerinde bir isim var. Ama yağmurdan ıslanmış.
+
+21
+00:01:09,164 --> 00:01:13,618
+Ad: Anna. Peki soyadı? B ile başlıyor.
+
+22
+00:01:13,668 --> 00:01:15,084
+Hepsi bu.
+
+23
+00:01:15,784 --> 00:01:19,433
+Hikayeyi durdur! İki ismimiz var. Bak.
+
+24
+00:01:19,632 --> 00:01:24,564
+Adım Armin. Soyadım Demir.
+
+25
+00:01:24,765 --> 00:01:31,942
+Adın ne? Armin. Bu nasıl yazılıyor? A-R-M-I-N.
+
+26
+00:01:31,992 --> 00:01:39,043
+Soyadın ne? Demir. Bu nasıl yazılıyor? D-E-M-I-R.
+
+27
+00:01:39,444 --> 00:01:42,384
+Kutunun üzerinde bir telefon numarası var mı?
+
+28
+00:01:42,584 --> 00:01:48,493
+Evet. Telefon numarası 0555 0147.
+
+29
+00:01:49,293 --> 00:01:56,301
+0555 0147 mi? Ama bu benim telefon numaram!
+
+30
+00:01:56,501 --> 00:01:59,500
+Senin numaran mı? Olamaz! Demek ki bu yanlış numara!
+
+31
+00:01:59,700 --> 00:02:02,191
+Ve telefonum yüzde dörtte!
+
+32
+00:02:02,391 --> 00:02:07,662
+Grace, Park Sokağı 14 numarada. Bu büyük, eski bir ev.
+
+33
+00:02:07,712 --> 00:02:10,225
+Kapıda üç isim var.
+
+34
+00:02:10,425 --> 00:02:14,145
+İsimler ne? Onları harf harf söyleyebilir misin, lütfen?
+
+35
+00:02:14,344 --> 00:02:17,054
+Black. B-L-A-C-K.
+
+36
+00:02:17,104 --> 00:02:20,143
+Brown. B-R-O-W-N.
+
+37
+00:02:20,193 --> 00:02:22,723
+Ve Bell. B-E-L-L.
+
+38
+00:02:22,924 --> 00:02:26,355
+Olamaz! B ile üç soyadı!
+
+39
+00:02:26,556 --> 00:02:29,204
+Grace birinci zili çalıyor.
+
+40
+00:02:30,304 --> 00:02:33,557
+Saat gecenin onu! Sen kimsin?
+
+41
+00:02:33,758 --> 00:02:36,758
+Özür dilerim! Ben Grace. Anna orada mı?
+
+42
+00:02:36,957 --> 00:02:40,243
+Anna mı? Burada Anna yok! İyi geceler!
+
+43
+00:02:40,443 --> 00:02:45,729
+İkinci zili çalıyor. Anna yok. Ama bir köpek var!
+
+44
+00:02:46,479 --> 00:02:48,987
+Çok büyük bir köpek.
+
+45
+00:02:49,587 --> 00:02:54,296
+Üçüncü zili çalıyor. Bell. Evde kimse yok.
+
+46
+00:02:54,697 --> 00:02:57,402
+Armin? Orada mısın? Yüzde üç!
+
+47
+00:02:57,603 --> 00:03:00,830
+Evet! Bir e-posta adresi de var mı?
+
+48
+00:03:01,030 --> 00:03:04,073
+Evet! anna@example.com.
+
+49
+00:03:04,772 --> 00:03:08,495
+Yine dur! Bir e-posta adresini nasıl söyleriz?
+
+50
+00:03:08,694 --> 00:03:11,569
+Bu "at". Ve bu "dot".
+
+51
+00:03:11,620 --> 00:03:16,530
+E-posta adresim armin@example.com.
+
+52
+00:03:17,129 --> 00:03:22,223
+Armin, Anna'ya bir e-posta yazıyor. Ama e-posta geri geliyor!
+
+53
+00:03:22,423 --> 00:03:24,591
+Bu yanlış adres!
+
+54
+00:03:24,790 --> 00:03:29,145
+Yanlış numara ve yanlış adres mi? İsim de mi yanlış?
+
+55
+00:03:29,846 --> 00:03:34,969
+Armin sessiz. İsim mi yanlış? İsmi kağıda yazıyor.
+
+56
+00:03:35,169 --> 00:03:37,842
+Anna. A-N-N-A.
+
+57
+00:03:37,893 --> 00:03:42,966
+Grace! Kutuya tekrar bak. A'dan önce bir harf var mı?
+
+58
+00:03:43,765 --> 00:03:47,231
+Evet! Bir harf daha var! Ama çok ıslak.
+
+59
+00:03:47,431 --> 00:03:50,680
+Bir harf daha. Banna? Danna? Hayır.
+
+60
+00:03:51,930 --> 00:03:55,884
+H! Hanna! H-A-N-N-A!
+
+61
+00:03:56,085 --> 00:04:00,328
+Hanna'yı tanıyorum! O bir hemşire. Benim sınıfımda!
+
+62
+00:04:00,527 --> 00:04:06,504
+İşte Armin'in sınıf listesi. Ad: Hanna. Soyadı: Bell.
+
+63
+00:04:06,705 --> 00:04:12,931
+Ve onun telefon numarası 0555 0174!
+
+64
+00:04:13,132 --> 00:04:19,885
+Benim numaram 0147. Onun numarası 0174.
+
+65
+00:04:19,935 --> 00:04:23,959
+Dört ile yedi yanlış yerde!
+
+66
+00:04:24,358 --> 00:04:31,877
+Grace! Elbise Hanna Bell için! Onun telefon numarası 0555 01...
+
+67
+00:04:33,076 --> 00:04:36,165
+Olamaz. Grace'in telefonu kapalı.
+
+68
+00:04:36,216 --> 00:04:40,713
+O yağmurun altında. Ve ne bir isim var elinde ne de bir numara.
+
+69
+00:04:40,913 --> 00:04:43,485
+Çabuk! Armin, Hanna'yı arıyor.
+
+70
+00:04:43,685 --> 00:04:44,889
+Alo?
+
+71
+00:04:45,089 --> 00:04:48,319
+Hanna! Ben Armin. İyi misin?
+
+72
+00:04:49,119 --> 00:04:54,389
+Hayır, değilim. Düğünüm yarın. Ve gelinliğim burada değil.
+
+73
+00:04:55,088 --> 00:05:00,192
+O, annemin gelinliği. Annem yaşlı ve çok uzakta.
+
+74
+00:05:00,242 --> 00:05:03,781
+Annem düğünümde yok. Sadece gelinliği var.
+
+75
+00:05:04,682 --> 00:05:09,505
+Hanna, gelinliğin burada! Park Sokağı 14 numarada!
+
+76
+00:05:09,706 --> 00:05:14,862
+Orası benim evim! Ama evde değilim. Çiftlikteyim, Liam'la birlikte.
+
+77
+00:05:15,062 --> 00:05:17,968
+Liam mı? Çiftçi olan mı? Bizim Liam mı?
+
+78
+00:05:18,569 --> 00:05:20,543
+Merhaba, öğretmenim!
+
+79
+00:05:20,742 --> 00:05:25,473
+Sen ve Hanna mı? Siz benim sınıfımdasınız! Ve en son ben öğreniyorum!
+
+80
+00:05:25,872 --> 00:05:30,788
+Saat on bir. Otobüs yok. Ama bir bisiklet var!
+
+81
+00:05:30,838 --> 00:05:35,394
+Armin çok hızlı. Ve çok, çok ıslak.
+
+82
+00:05:35,593 --> 00:05:40,221
+Grace arabasında. Yorgun ve üzgün.
+
+83
+00:05:40,422 --> 00:05:44,487
+İsim yok. Numara yok. Anna yok. Üzgünüm, küçük elbise.
+
+84
+00:05:45,086 --> 00:05:48,004
+Dur! Grace! Arabayı durdur!
+
+85
+00:05:48,204 --> 00:05:49,721
+Sen kimsin?
+
+86
+00:05:49,922 --> 00:05:51,904
+Benim! Armin!
+
+87
+00:05:52,105 --> 00:05:54,634
+Pardon, onu tekrar edebilir misin, lütfen?
+
+88
+00:05:55,233 --> 00:05:57,925
+A-R-M-I-N!
+
+89
+00:05:58,625 --> 00:06:01,261
+Armin! Bu sensin! Yanlış numara!
+
+90
+00:06:01,461 --> 00:06:05,830
+Evet! Ben yanlış numarayım. Ama bu doğru ev!
+
+91
+00:06:05,880 --> 00:06:11,252
+Elbise Anna için değil. Hanna için. Ve onun nerede olduğunu biliyorum!
+
+92
+00:06:11,651 --> 00:06:16,076
+Saat sabah dokuz. Yağmur bitti.
+
+93
+00:06:16,127 --> 00:06:18,512
+Herkes çiftlikte.
+
+94
+00:06:19,312 --> 00:06:22,677
+Ve işte Hanna, annesinin gelinliğiyle.
+
+95
+00:06:23,276 --> 00:06:28,004
+Hanna, bir dakika. Telefonumda senin için biri var.
+
+96
+00:06:29,004 --> 00:06:30,795
+Bu, onun annesi!
+
+97
+00:06:30,995 --> 00:06:33,000
+Anne! Buradasın!
+
+98
+00:06:33,800 --> 00:06:37,480
+Annesi gelinliğe bakıyor. Hanna'ya bakıyor.
+
+99
+00:06:37,531 --> 00:06:40,156
+Çok, çok mutlu.
+
+100
+00:06:40,357 --> 00:06:42,740
+Armin, o doğru numara mı?
+
+101
+00:06:42,940 --> 00:06:46,161
+Evet. Bu sefer doğru numara.
+
+102
+00:06:47,161 --> 00:06:51,562
+Ama bu ne? Gelinliğin içinde eski bir fotoğraf var.
+
+103
+00:06:51,612 --> 00:06:56,401
+Fotoğrafta genç bir adam var. Ama o, Hanna'nın babası değil.
+
+104
+00:06:56,451 --> 00:06:58,281
+Peki o kim?
+
+105
+00:06:59,482 --> 00:07:01,295
+Bugün öğrendin.
+
+106
+00:07:01,346 --> 00:07:02,889
+Ad.
+
+107
+00:07:02,939 --> 00:07:04,570
+Soyadı.
+
+108
+00:07:04,620 --> 00:07:06,117
+Telefon numarası.
+
+109
+00:07:06,168 --> 00:07:08,007
+E-posta adresi.
+
+110
+00:07:09,007 --> 00:07:12,959
+Şöyle sorarsın: Adın ne? Telefon numaran ne?
+
+111
+00:07:13,310 --> 00:07:17,238
+Harfler için de şöyle sorarsın: Bu nasıl yazılıyor?
+
+112
+00:07:17,588 --> 00:07:22,944
+Anlamadın mı? Şöyle dersin: Pardon, onu tekrar edebilir misin, lütfen?
+
+113
+00:07:24,144 --> 00:07:27,480
+Şimdi sen konuş! Dinle ve tekrar et.
+
+114
+00:07:28,081 --> 00:07:30,211
+Adın ne?
+
+115
+00:07:32,862 --> 00:07:34,992
+Adın ne?
+
+116
+00:07:37,892 --> 00:07:39,850
+Bu nasıl yazılıyor?
+
+117
+00:07:42,399 --> 00:07:44,355
+Bu nasıl yazılıyor?
+
+118
+00:07:47,156 --> 00:07:49,288
+Telefon numaran ne?
+
+119
+00:07:52,038 --> 00:07:54,170
+Telefon numaran ne?
+
+120
+00:07:57,170 --> 00:07:59,716
+E-posta adresin ne?
+
+121
+00:08:02,466 --> 00:08:05,012
+E-posta adresin ne?
+
+122
+00:08:08,012 --> 00:08:10,942
+Pardon, onu tekrar edebilir misin, lütfen?
+
+123
+00:08:14,093 --> 00:08:17,021
+Pardon, onu tekrar edebilir misin, lütfen?
+
+124
+00:08:20,221 --> 00:08:22,872
+Çok iyi! Şimdi bana cevap ver.
+
+125
+00:08:23,572 --> 00:08:27,173
+Merhaba! Ben Armin. Adın ne?
+
+126
+00:08:31,973 --> 00:08:34,892
+Güzel isim! Bu nasıl yazılıyor?
+
+127
+00:08:41,091 --> 00:08:44,159
+Teşekkürler! Peki soyadın ne?
+
+128
+00:08:48,960 --> 00:08:51,369
+Harika! Tanıştığımıza memnun oldum!
+
+129
+00:08:51,769 --> 00:08:57,534
+Test zamanı! Birinci soru. Armin Demir. Onun soyadı ne?
+
+130
+00:09:01,684 --> 00:09:04,287
+Onun soyadı Demir.
+
+131
+00:09:04,486 --> 00:09:09,557
+İkinci soru. E-posta adresine bak. Bunu nasıl söyleriz?
+
+132
+00:09:13,706 --> 00:09:15,400
+"At" deriz.
+
+133
+00:09:15,600 --> 00:09:18,902
+Üçüncü soru. Hangi kelime doğru?
+
+134
+00:09:23,052 --> 00:09:24,957
+Bu nasıl yazılıyor?
+
+135
+00:09:25,158 --> 00:09:29,919
+Dördüncü soru. İsmi anlamadın. Ne dersin?
+
+136
+00:09:34,070 --> 00:09:36,986
+Pardon, onu tekrar edebilir misin, lütfen?
+
+137
+00:09:37,187 --> 00:09:41,104
+Beşinci soru. Beyaz elbise kimin için?
+
+138
+00:09:45,254 --> 00:09:46,938
+Hanna için.
+
+139
+00:09:47,139 --> 00:09:50,888
+Kaç puan? Puanını yorumlara yaz!
+
+140
+00:09:51,788 --> 00:09:56,711
+Daha fazlasını bilmek ister misin? Büyük testi çöz! Yirmi soru.
+
+141
+00:09:56,961 --> 00:10:00,337
+Ücretsiz. Bağlantı videonun altında.
+
+142
+00:10:01,337 --> 00:10:04,643
+Adın ne ve nasıl yazılıyor?
+
+143
+00:10:04,692 --> 00:10:06,810
+Yorumlara yaz!
+
+144
+00:10:06,860 --> 00:10:11,384
+Ama lütfen, telefon numarası ve e-posta adresi yazma!
+
+145
+00:10:11,433 --> 00:10:16,865
+Sonraki ders: aile kelimeleri. Eski fotoğraftaki adam kim?
+

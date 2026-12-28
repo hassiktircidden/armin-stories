@@ -109,6 +109,10 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     c.restore()
     # skirt for dress
     if ts=='dress' and legs and not sit: poly(c,[(-58,-250),(58,-250),(88,-105),(-88,-105)],tc)
+    if 'uGown' in ex and legs:
+        c.new_path();c.move_to(-60,-262);c.curve_to(-70,-170,-150,-60,-158,-2);c.curve_to(-60,14,60,14,158,-2);c.curve_to(150,-60,70,-170,60,-262);c.close_path();col(c,tc);c.fill()
+        for q in(-78,-28,28,78): line(c,[(q*.45,-240),(q*1.35,-14)],'#dcd6cb',4,.8)
+        for q in range(7): ell(c,-120+q*40,-20-(q%2)*12,6,6,'#e9dcc6')
     # torso
     rr(c,-19,-442,38,50,14,sd)
     c.new_path();c.move_to(-30,-418);c.curve_to(-70,-412,-82,-396,-80,-360);c.line_to(-66,-206);c.curve_to(-40,-196,40,-196,66,-206);c.line_to(80,-360);c.curve_to(82,-396,70,-412,30,-418);c.curve_to(14,-404,-14,-404,-30,-418);c.close_path();col(c,tc);c.fill()
@@ -187,6 +191,8 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         c.save();c.translate(0,-278);rr(c,-70,-18,140,38,8,'#3a2520')
         for q in range(4): ell(c,-48+q*32,-14,13,11,'#ffffff');ell(c,-48+q*32,-18,9,6,['#f27d52','#e24b4b'][q%2])
         c.restore()
+    if 'uScarf' in ex: rr(c,-46,-440,92,36,17,'#2f6fc4');rr(c,12,-420,32,96,8,'#2f6fc4');[line(c,[(14,q),(42,q)],'#ffffff',5,.85) for q in(-392,-366,-340)]
+    if 'uBow' in ex: poly(c,[(0,-398),(-36,-420),(-36,-376)],'#d6293a');poly(c,[(0,-398),(36,-420),(36,-376)],'#d6293a');ell(c,0,-398,9,10,'#a81f2d')
     # head
     c.save();hd()
     f=face*13+look*4
@@ -265,6 +271,10 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if 'hFarm' in ex:
         ell(c,0,hy-52,128,21,'#d9a94a');c.new_path();c.move_to(-68,hy-56);c.curve_to(-62,hy-138,62,hy-138,68,hy-56);c.close_path();col(c,'#ebc063');c.fill();line(c,[(-67,hy-64),(67,hy-64)],'#a8452a',13)
         for q in(-40,-14,12,38): line(c,[(q,hy-108),(q-3,hy-76)],'#d9a94a',3)
+    if 'hCap' in ex:
+        c.new_path();c.move_to(-76,hy-46);c.curve_to(-86,hy-128,86,hy-128,76,hy-46);c.close_path();col(c,'#e8752a');c.fill();c.new_path();c.move_to(-34+f*4,hy-52);c.curve_to(0+f*4,hy-66,70+f*3,hy-60,84+f*2,hy-40);c.curve_to(50+f*2,hy-34,0+f*2,hy-36,-38+f*4,hy-40);c.close_path();col(c,'#b9571a');c.fill();rr(c,-22+f,hy-102,44,28,6,'#ffffff')
+    if 'hFlower' in ex:
+        for q in range(7): an=PI*(1.14+q*.12);x_,y_=math.cos(an)*74,hy-30+math.sin(an)*66;[ell(c,x_+math.cos(b_*1.257)*9,y_+math.sin(b_*1.257)*9,8,8,['#ffffff','#f6b7c4'][q%2]) for b_ in range(5)];ell(c,x_,y_,6,6,'#f2c230')
     if 'hTaxi' in ex:
         c.new_path();c.move_to(-74,hy-52);c.curve_to(-84,hy-122,64,hy-124,74,hy-52);c.close_path();col(c,'#3a4152');c.fill();c.new_path();c.move_to(-10+f*3,hy-54);c.curve_to(20+f*3,hy-60,86+f,hy-54,92+f,hy-42);c.curve_to(60,hy-38,20,hy-40,-14+f*3,hy-44);c.close_path();col(c,'#2a3040');c.fill()
     c.restore()
@@ -326,3 +336,17 @@ for i_,(n_,sk_,hc_,hs_,ht_,e_) in enumerate((('Es1','#e9bb95','#2b1d18','side',1
 for i_,(n_,sk_,hc_,hs_,ht_,e_) in enumerate((('Bl1','#f6cfb4','#a8452a','short',1.08,''),('Bl2','#7a4a30','#1b1312','curlys',1.1,''),('Bl3','#f3c9ac','#d9b25a','bob',1.02,''),('Bl4','#c48a5e','#1f1715','side',1.06,'beard'),('Bl5','#8a5636','#1b1312','bun',1.03,''),('Bl6','#eebc96','#5a3a28','tousle',1.1,''))):
     K[n_]=(sk_,hc_,hs_,B_,'tee','#ffffff',ht_,'n=%d shorts %s'%(i_+2,e_))
 K['BlK']=('#f4ccb0','#3a241b','short','#8a4f9e','tee','#2a2d38',1.08,'n=1 shorts')
+
+# lesson 4: the wrong number
+K['Grace']=('#8a5636','#1b1312','curly','#1f7f8c','hoodie','#2f3a55',.99,'hCap')
+K['Black']=('#f0c9ae','#b9b4b0','short','#6b5aa8','sweater','#3a3a48',1.02,'old glasses mous')
+K['HannaE']=K['Hanna'][:3]+('#e58aa0','sweater','#46506e',.98,'')
+K['LiamE']=K['Liam'][:3]+('#7d9a5a','sweater','#3f659c',1.05,'')
+K['Bride']=K['Hanna'][:3]+('#fbf8f2','dress','#fbf8f2',.98,'uGown hFlower')
+K['Groom']=K['Liam'][:3]+('#34507a','blazer','#2a3046',1.05,'uBow')
+K['Mama']=('#f3ccb2','#e9e5e2','bun','#a8506a','sweater','#4a3560',.94,'old')
+K['ArminS']=K['Armin'][:7]+('uScarf',)
+K['ArminB']=K['Armin'][:7]+('uBow',)
+K['GraceP']=K['Grace'][:3]+('#d9604a','dress','#a8452a',.99,'')
+K['YukiP']=K['Yuki'][:3]+('#8a6fb8','dress','#5a4688',.93,'')
+K['Young']=('#e6b892','#3a241b','side','#6a7f94','shirt','#3a3a48',1.03,'')

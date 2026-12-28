@@ -1,0 +1,284 @@
+#0
+@home
+N: Armin is at home. It is late, and it is raining.
+@msg1
+!0.4
+N: There is a message on his phone.
+Armin: "I am at your door. Where are you?"
+@doorway
+N: Armin opens the door. But there is no one there!
+@lcard
+!0.3
+Armin: Lesson four. Names, emails and phone numbers. Let's learn with a story!
+#1
+@home
+!0.4
+N: Who is it? There is no name. There is only a number.
+@chat1
+Armin: Who are you?
+!0.4
+Grace: I'm Grace. I'm at your door with the white dress.
+@home:Armin
+!0.4
+Armin: A white dress? For me?
+@home
+!1.2
+N: And now his phone rings.
+@call
+Grace: Hello! Are you Anna?
+Armin: Anna? No! I'm Armin.
+Grace: Sorry, can you repeat that, please?
+Armin: Armin.
+Grace: How do you spell that?
+Armin: A-R-M-I-N. Armin!
+!0.4
+Grace: Armin? But this dress is for Anna!
+@dress
+Grace: I'm a driver. This is a wedding dress.
+Grace: And the wedding is tomorrow, at nine o'clock!
+@label1
+Grace: There is a name on the box. But it's wet from the rain.
+Grace: The first name is Anna. And the family name? It starts with B. That's all.
+@teach1
+!0.5
+Armin: Stop the story! We have two names. Look.
+@teach1a
+Armin: My first name is Armin. My family name is Demir.
+@teach1b
+Armin: What's your first name? Armin. How do you spell that? A-R-M-I-N.
+Armin: What's your family name? Demir. How do you spell that? D-E-M-I-R.
+#2
+@call
+Armin: Is there a phone number on the box?
+Grace: Yes. The phone number is 0555 0147.
+!0.6
+Armin: 0555 0147? But that's my phone number!
+Grace: Your number? Oh no! So it's the wrong number!
+@battery
+Grace: And my phone is at four percent!
+@house
+N: Grace is at 14 Park Street. It is a big, old house.
+N: There are three names at the door.
+@bells
+Armin: What are the names? Can you spell them, please?
+Grace: Black. B-L-A-C-K.
+Grace: Brown. B-R-O-W-N.
+Grace: And Bell. B-E-L-L.
+Armin: Oh no! Three family names with B!
+@window
+N: Grace rings the first bell.
+!0.9
+Black: It's ten o'clock at night! Who are you?
+Grace: I'm sorry! I'm Grace. Is Anna there?
+Black: Anna? There is no Anna here! Good night!
+@dog
+N: She rings the second bell. There is no Anna. But there is a dog!
+!0.8
+N: It is a very big dog.
+@house
+!0.4
+N: She rings the third bell. Bell. No one is at home.
+#3
+@call
+Grace: Armin? Are you there? Three percent!
+Armin: Yes! Is there an email address, too?
+Grace: Yes! It's anna@example.com.
+@teach2
+!0.5
+Armin: Stop again! How do we say an email address?
+@teach2a
+Armin: This is "at". And this is "dot".
+Armin: My email address is armin@example.com.
+@mail
+!0.4
+N: Armin writes an email to Anna. But the email comes back!
+@home:Armin
+Armin: It's the wrong address!
+@call
+Grace: The wrong number, and the wrong address? Is the name wrong, too?
+@think
+!0.5
+N: Armin is quiet. The name is wrong? He writes it on paper.
+Armin: Anna. A-N-N-A.
+Armin: Grace! Look at the box again. Is there a letter before the A?
+@label2
+!0.6
+Grace: Yes! There is one more letter! But it's very wet.
+@letters
+Armin: One more letter. Banna? Danna? No.
+!1.3
+Armin: H! Hanna! H-A-N-N-A!
+@home:Armin
+Armin: I know Hanna! She's a nurse. She's in my class!
+@list
+N: Here is Armin's class list. First name: Hanna. Family name: Bell.
+Armin: And her phone number is 0555 0174!
+@compare
+Armin: My number is 0147. Her number is 0174.
+Armin: The four and the seven are in the wrong place!
+#4
+@call
+Armin: Grace! It's for Hanna Bell! Her phone number is 0555 01...
+@off
+!1.0
+N: Oh no. Grace's phone is off.
+N: She is in the rain. And she has no name, and no number.
+@callh
+N: Quick! Armin calls Hanna.
+Hanna: Hello?
+Armin: Hanna! It's Armin. Are you OK?
+!0.6
+Hanna: No, I'm not. My wedding is tomorrow. And my dress isn't here.
+@mother
+!0.5
+Hanna: It's my mother's dress. She is old, and she is very far away.
+Hanna: She isn't at my wedding. Only her dress is.
+@callh
+!0.7
+Armin: Hanna, your dress is here! It's at 14 Park Street!
+Hanna: That's my house! But I'm not at home. I'm at the farm, with Liam.
+Armin: Liam? The farmer? Our Liam?
+@liam
+!0.4
+Liam: Hello, teacher!
+Armin: You and Hanna? You're in my class! And I'm the last to know!
+#5
+@bike
+N: It is eleven o'clock. There is no bus. But there is a bike!
+N: Armin is very fast. And he is very, very wet.
+@van
+N: Grace is in her car. She is tired, and she is sad.
+Grace: No name. No number. No Anna. I'm sorry, little dress.
+@road
+!0.4
+Armin: Stop! Grace! Stop the car!
+@face:Grace
+Grace: Who are you?
+@face:Armin
+Armin: It's me! Armin!
+@face:Grace
+Grace: Sorry, can you repeat that, please?
+@face:Armin
+!0.4
+Armin: A-R-M-I-N!
+@face:Grace
+!0.5
+Grace: Armin! It's you! The wrong number!
+@face:Armin
+Armin: Yes! I'm the wrong number. But this is the right house!
+Armin: The dress isn't for Anna. It's for Hanna. And I know where she is!
+#6
+@farm
+N: It is nine o'clock in the morning. The rain is over. Everyone is at the farm.
+@bride
+!0.6
+N: And here is Hanna, in her mother's dress.
+@farm:Armin
+!0.4
+Armin: Hanna, one moment. There is someone on my phone for you.
+@video
+!0.8
+N: It is her mother!
+Hanna: Mama! You're here!
+!0.6
+N: Her mother looks at the dress. She looks at Hanna. She is very, very happy.
+@farm:Grace
+Grace: Armin, is that the right number?
+@farm:Armin
+Armin: Yes. This time, it's the right number.
+@photo
+!0.8
+N: But what is this? There is an old photo in the dress.
+N: There is a young man in the photo. But he isn't Hanna's father. So who is he?
+!0.8
+#7
+@sum1
+N: Today you learned.
+N: First name.
+N: Family name.
+N: Phone number.
+N: Email address.
+@sum2
+!0.8
+Armin: You ask: What's your name? What's your phone number?
+!0.4
+Armin: And for the letters, you ask: How do you spell that?
+!0.4
+Armin: You don't understand? You say: Sorry, can you repeat that, please?
+#8
+@say0
+!0.8
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: What's your first name?
+!2.7
+Armin: What's your first name?
+@say2
+!2.7
+Armin: How do you spell that?
+!2.6
+Armin: How do you spell that?
+@say3
+!2.6
+Armin: What's your phone number?
+!2.8
+Armin: What's your phone number?
+@say4
+!2.8
+Armin: What's your email address?
+!2.8
+Armin: What's your email address?
+@say5
+!2.8
+Armin: Sorry, can you repeat that, please?
+!3.2
+Armin: Sorry, can you repeat that, please?
+@talk0
+!3
+Armin: Very good! Now answer me.
+@talk1
+!0.5
+Armin: Hello! I'm Armin. What's your first name?
+@talk2
+!4.6
+Armin: Nice name! How do you spell that?
+@talk3
+!6
+Armin: Thank you! And what's your family name?
+@talk4
+!4.6
+Armin: Great! Nice to meet you!
+#9
+@quiz1
+N: Test time! Question one. Armin Demir. What's his family name?
+!4.2
+N: His family name is Demir.
+@quiz2
+N: Question two. Look at the email address. How do we say this?
+!4.2
+N: We say "at".
+@quiz3
+N: Question three. Which word is right?
+!4.2
+N: How do you spell that?
+@quiz4
+N: Question four. You don't understand the name. What do you say?
+!4.2
+N: Sorry, can you repeat that, please?
+@quiz5
+N: Question five. Who is the white dress for?
+!4.2
+N: It's for Hanna.
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Do you want to know more? Do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: What's your first name, and how do you spell it? Write it in the comments!
+N: But please, no phone numbers and no email addresses!
+N: Next lesson: family words. Who is the man in the old photo?

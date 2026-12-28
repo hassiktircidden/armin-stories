@@ -1,0 +1,580 @@
+1
+00:00:00,600 --> 00:00:05,153
+Armin ada di rumah. Hari sudah larut, dan hujan turun.
+
+2
+00:00:05,753 --> 00:00:08,301
+Ada pesan di teleponnya.
+
+3
+00:00:08,502 --> 00:00:11,585
+"Saya di depan pintumu. Kamu di mana?"
+
+4
+00:00:11,785 --> 00:00:16,069
+Armin membuka pintu. Tapi tidak ada siapa-siapa di sana!
+
+5
+00:00:16,568 --> 00:00:23,222
+Pelajaran empat. Nama, email, dan nomor telepon. Ayo belajar dengan sebuah cerita!
+
+6
+00:00:24,022 --> 00:00:28,283
+Siapa itu? Tidak ada nama. Hanya ada nomor.
+
+7
+00:00:28,483 --> 00:00:30,138
+Kamu siapa?
+
+8
+00:00:30,737 --> 00:00:34,097
+Saya Grace. Saya di depan pintumu dengan gaun putih.
+
+9
+00:00:34,698 --> 00:00:37,069
+Gaun putih? Untuk saya?
+
+10
+00:00:38,469 --> 00:00:40,822
+Dan sekarang teleponnya berdering.
+
+11
+00:00:41,021 --> 00:00:42,810
+Halo! Apakah kamu Anna?
+
+12
+00:00:43,009 --> 00:00:45,323
+Anna? Bukan! Saya Armin.
+
+13
+00:00:45,523 --> 00:00:48,051
+Maaf, bisa kamu ulangi, tolong?
+
+14
+00:00:48,252 --> 00:00:49,648
+Armin.
+
+15
+00:00:49,847 --> 00:00:51,667
+Bagaimana mengejanya?
+
+16
+00:00:51,866 --> 00:00:55,296
+A-R-M-I-N. Armin!
+
+17
+00:00:55,896 --> 00:00:58,655
+Armin? Tapi gaun ini untuk Anna!
+
+18
+00:00:58,854 --> 00:01:01,776
+Saya sopir. Ini gaun pengantin.
+
+19
+00:01:01,826 --> 00:01:05,084
+Dan pernikahannya besok, jam sembilan!
+
+20
+00:01:05,284 --> 00:01:09,114
+Ada nama di kotak ini. Tapi namanya basah karena hujan.
+
+21
+00:01:09,164 --> 00:01:13,618
+Nama depannya Anna. Dan nama keluarganya? Dimulai dengan B.
+
+22
+00:01:13,668 --> 00:01:15,084
+Itu saja.
+
+23
+00:01:15,784 --> 00:01:19,433
+Hentikan ceritanya! Kita punya dua nama. Lihat.
+
+24
+00:01:19,632 --> 00:01:24,564
+Nama depan saya Armin. Nama keluarga saya Demir.
+
+25
+00:01:24,765 --> 00:01:31,942
+Siapa nama depanmu? Armin. Bagaimana mengejanya? A-R-M-I-N.
+
+26
+00:01:31,992 --> 00:01:39,043
+Siapa nama keluargamu? Demir. Bagaimana mengejanya? D-E-M-I-R.
+
+27
+00:01:39,444 --> 00:01:42,384
+Apakah ada nomor telepon di kotak itu?
+
+28
+00:01:42,584 --> 00:01:48,493
+Ya. Nomor teleponnya 0555 0147.
+
+29
+00:01:49,293 --> 00:01:56,301
+0555 0147? Tapi itu nomor telepon saya!
+
+30
+00:01:56,501 --> 00:01:59,500
+Nomormu? Oh, tidak! Jadi ini nomor yang salah!
+
+31
+00:01:59,700 --> 00:02:02,191
+Dan telepon saya tinggal empat persen!
+
+32
+00:02:02,391 --> 00:02:07,662
+Grace ada di Park Street 14. Itu rumah yang besar dan tua.
+
+33
+00:02:07,712 --> 00:02:10,225
+Ada tiga nama di pintu.
+
+34
+00:02:10,425 --> 00:02:14,145
+Apa saja namanya? Bisa kamu eja, tolong?
+
+35
+00:02:14,344 --> 00:02:17,054
+Black. B-L-A-C-K.
+
+36
+00:02:17,104 --> 00:02:20,143
+Brown. B-R-O-W-N.
+
+37
+00:02:20,193 --> 00:02:22,723
+Dan Bell. B-E-L-L.
+
+38
+00:02:22,924 --> 00:02:26,355
+Oh, tidak! Tiga nama keluarga dengan B!
+
+39
+00:02:26,556 --> 00:02:29,204
+Grace membunyikan bel pertama.
+
+40
+00:02:30,304 --> 00:02:33,557
+Ini jam sepuluh malam! Kamu siapa?
+
+41
+00:02:33,758 --> 00:02:36,758
+Maaf! Saya Grace. Apakah Anna ada di sana?
+
+42
+00:02:36,957 --> 00:02:40,243
+Anna? Tidak ada Anna di sini! Selamat malam!
+
+43
+00:02:40,443 --> 00:02:45,729
+Dia membunyikan bel kedua. Tidak ada Anna. Tapi ada anjing!
+
+44
+00:02:46,479 --> 00:02:48,987
+Itu anjing yang sangat besar.
+
+45
+00:02:49,587 --> 00:02:54,296
+Dia membunyikan bel ketiga. Bell. Tidak ada orang di rumah.
+
+46
+00:02:54,697 --> 00:02:57,402
+Armin? Kamu di sana? Tiga persen!
+
+47
+00:02:57,603 --> 00:03:00,830
+Ya! Apakah ada alamat email juga?
+
+48
+00:03:01,030 --> 00:03:04,073
+Ya! anna@example.com.
+
+49
+00:03:04,772 --> 00:03:08,495
+Berhenti lagi! Bagaimana kita menyebut alamat email?
+
+50
+00:03:08,694 --> 00:03:11,569
+Ini "at". Dan ini "dot".
+
+51
+00:03:11,620 --> 00:03:16,530
+Alamat email saya armin@example.com.
+
+52
+00:03:17,129 --> 00:03:22,223
+Armin menulis email kepada Anna. Tapi emailnya kembali!
+
+53
+00:03:22,423 --> 00:03:24,591
+Ini alamat yang salah!
+
+54
+00:03:24,790 --> 00:03:29,145
+Nomor yang salah, dan alamat yang salah? Apakah namanya salah juga?
+
+55
+00:03:29,846 --> 00:03:34,969
+Armin diam. Namanya salah? Dia menulisnya di kertas.
+
+56
+00:03:35,169 --> 00:03:37,842
+Anna. A-N-N-A.
+
+57
+00:03:37,893 --> 00:03:42,966
+Grace! Lihat kotaknya lagi. Apakah ada huruf sebelum A?
+
+58
+00:03:43,765 --> 00:03:47,231
+Ya! Ada satu huruf lagi! Tapi hurufnya sangat basah.
+
+59
+00:03:47,431 --> 00:03:50,680
+Satu huruf lagi. Banna? Danna? Bukan.
+
+60
+00:03:51,930 --> 00:03:55,884
+H! Hanna! H-A-N-N-A!
+
+61
+00:03:56,085 --> 00:04:00,328
+Saya kenal Hanna! Dia perawat. Dia di kelas saya!
+
+62
+00:04:00,527 --> 00:04:06,504
+Ini daftar kelas Armin. Nama depan: Hanna. Nama keluarga: Bell.
+
+63
+00:04:06,705 --> 00:04:12,931
+Dan nomor teleponnya 0555 0174!
+
+64
+00:04:13,132 --> 00:04:19,885
+Nomor saya 0147. Nomor dia 0174.
+
+65
+00:04:19,935 --> 00:04:23,959
+Angka empat dan tujuh ada di tempat yang salah!
+
+66
+00:04:24,358 --> 00:04:31,877
+Grace! Ini untuk Hanna Bell! Nomor teleponnya 0555 01...
+
+67
+00:04:33,076 --> 00:04:36,165
+Oh, tidak. Telepon Grace mati.
+
+68
+00:04:36,216 --> 00:04:40,713
+Dia kehujanan. Dan dia tidak punya nama maupun nomor.
+
+69
+00:04:40,913 --> 00:04:43,485
+Cepat! Armin menelepon Hanna.
+
+70
+00:04:43,685 --> 00:04:44,889
+Halo?
+
+71
+00:04:45,089 --> 00:04:48,319
+Hanna! Ini Armin. Kamu baik-baik saja?
+
+72
+00:04:49,119 --> 00:04:54,389
+Tidak. Pernikahan saya besok. Dan gaun saya tidak ada di sini.
+
+73
+00:04:55,088 --> 00:05:00,192
+Itu gaun ibu saya. Dia sudah tua, dan dia sangat jauh.
+
+74
+00:05:00,242 --> 00:05:03,781
+Dia tidak ada di pernikahan saya. Hanya gaunnya yang ada.
+
+75
+00:05:04,682 --> 00:05:09,505
+Hanna, gaunmu ada di sini! Di Park Street 14!
+
+76
+00:05:09,706 --> 00:05:14,862
+Itu rumah saya! Tapi saya tidak di rumah. Saya di pertanian, dengan Liam.
+
+77
+00:05:15,062 --> 00:05:17,968
+Liam? Si petani? Liam kita?
+
+78
+00:05:18,569 --> 00:05:20,543
+Halo, Pak Guru!
+
+79
+00:05:20,742 --> 00:05:25,473
+Kamu dan Hanna? Kalian di kelas saya! Dan saya yang terakhir tahu!
+
+80
+00:05:25,872 --> 00:05:30,788
+Sekarang jam sebelas. Tidak ada bus. Tapi ada sepeda!
+
+81
+00:05:30,838 --> 00:05:35,394
+Armin sangat cepat. Dan dia sangat, sangat basah.
+
+82
+00:05:35,593 --> 00:05:40,221
+Grace ada di mobilnya. Dia lelah, dan dia sedih.
+
+83
+00:05:40,422 --> 00:05:44,487
+Tidak ada nama. Tidak ada nomor. Tidak ada Anna. Maaf, gaun kecil.
+
+84
+00:05:45,086 --> 00:05:48,004
+Berhenti! Grace! Hentikan mobilnya!
+
+85
+00:05:48,204 --> 00:05:49,721
+Kamu siapa?
+
+86
+00:05:49,922 --> 00:05:51,904
+Ini saya! Armin!
+
+87
+00:05:52,105 --> 00:05:54,634
+Maaf, bisa kamu ulangi, tolong?
+
+88
+00:05:55,233 --> 00:05:57,925
+A-R-M-I-N!
+
+89
+00:05:58,625 --> 00:06:01,261
+Armin! Ini kamu! Nomor yang salah!
+
+90
+00:06:01,461 --> 00:06:05,830
+Ya! Saya nomor yang salah. Tapi ini rumah yang benar!
+
+91
+00:06:05,880 --> 00:06:11,252
+Gaun ini bukan untuk Anna. Ini untuk Hanna. Dan saya tahu dia di mana!
+
+92
+00:06:11,651 --> 00:06:16,076
+Sekarang jam sembilan pagi. Hujan sudah berhenti.
+
+93
+00:06:16,127 --> 00:06:18,512
+Semua orang ada di pertanian.
+
+94
+00:06:19,312 --> 00:06:22,677
+Dan ini Hanna, dengan gaun ibunya.
+
+95
+00:06:23,276 --> 00:06:28,004
+Hanna, sebentar. Ada seseorang di telepon saya untukmu.
+
+96
+00:06:29,004 --> 00:06:30,795
+Itu ibunya!
+
+97
+00:06:30,995 --> 00:06:33,000
+Mama! Mama di sini!
+
+98
+00:06:33,800 --> 00:06:37,480
+Ibunya melihat gaun itu. Dia melihat Hanna.
+
+99
+00:06:37,531 --> 00:06:40,156
+Dia sangat, sangat bahagia.
+
+100
+00:06:40,357 --> 00:06:42,740
+Armin, apakah itu nomor yang benar?
+
+101
+00:06:42,940 --> 00:06:46,161
+Ya. Kali ini nomornya benar.
+
+102
+00:06:47,161 --> 00:06:51,562
+Tapi apa ini? Ada foto lama di dalam gaun itu.
+
+103
+00:06:51,612 --> 00:06:56,401
+Ada seorang pria muda di foto itu. Tapi dia bukan ayah Hanna.
+
+104
+00:06:56,451 --> 00:06:58,281
+Jadi siapa dia?
+
+105
+00:06:59,482 --> 00:07:01,295
+Hari ini kamu belajar.
+
+106
+00:07:01,346 --> 00:07:02,889
+Nama depan.
+
+107
+00:07:02,939 --> 00:07:04,570
+Nama keluarga.
+
+108
+00:07:04,620 --> 00:07:06,117
+Nomor telepon.
+
+109
+00:07:06,168 --> 00:07:08,007
+Alamat email.
+
+110
+00:07:09,007 --> 00:07:12,959
+Kamu bertanya: Siapa namamu? Berapa nomor teleponmu?
+
+111
+00:07:13,310 --> 00:07:17,238
+Dan untuk hurufnya, kamu bertanya: Bagaimana mengejanya?
+
+112
+00:07:17,588 --> 00:07:22,944
+Kamu tidak mengerti? Kamu berkata: Maaf, bisa kamu ulangi, tolong?
+
+113
+00:07:24,144 --> 00:07:27,480
+Sekarang kamu bicara! Dengarkan dan ulangi.
+
+114
+00:07:28,081 --> 00:07:30,211
+Siapa nama depanmu?
+
+115
+00:07:32,862 --> 00:07:34,992
+Siapa nama depanmu?
+
+116
+00:07:37,892 --> 00:07:39,850
+Bagaimana mengejanya?
+
+117
+00:07:42,399 --> 00:07:44,355
+Bagaimana mengejanya?
+
+118
+00:07:47,156 --> 00:07:49,288
+Berapa nomor teleponmu?
+
+119
+00:07:52,038 --> 00:07:54,170
+Berapa nomor teleponmu?
+
+120
+00:07:57,170 --> 00:07:59,716
+Apa alamat emailmu?
+
+121
+00:08:02,466 --> 00:08:05,012
+Apa alamat emailmu?
+
+122
+00:08:08,012 --> 00:08:10,942
+Maaf, bisa kamu ulangi, tolong?
+
+123
+00:08:14,093 --> 00:08:17,021
+Maaf, bisa kamu ulangi, tolong?
+
+124
+00:08:20,221 --> 00:08:22,872
+Bagus sekali! Sekarang jawab saya.
+
+125
+00:08:23,572 --> 00:08:27,173
+Halo! Saya Armin. Siapa nama depanmu?
+
+126
+00:08:31,973 --> 00:08:34,892
+Nama yang bagus! Bagaimana mengejanya?
+
+127
+00:08:41,091 --> 00:08:44,159
+Terima kasih! Dan siapa nama keluargamu?
+
+128
+00:08:48,960 --> 00:08:51,369
+Hebat! Senang bertemu denganmu!
+
+129
+00:08:51,769 --> 00:08:57,534
+Waktunya tes! Pertanyaan satu. Armin Demir. Siapa nama keluarganya?
+
+130
+00:09:01,684 --> 00:09:04,287
+Nama keluarganya Demir.
+
+131
+00:09:04,486 --> 00:09:09,557
+Pertanyaan dua. Lihat alamat emailnya. Bagaimana kita menyebut ini?
+
+132
+00:09:13,706 --> 00:09:15,400
+Kita bilang "at".
+
+133
+00:09:15,600 --> 00:09:18,902
+Pertanyaan tiga. Kata mana yang benar?
+
+134
+00:09:23,052 --> 00:09:24,957
+Bagaimana mengejanya?
+
+135
+00:09:25,158 --> 00:09:29,919
+Pertanyaan empat. Kamu tidak mengerti namanya. Apa yang kamu katakan?
+
+136
+00:09:34,070 --> 00:09:36,986
+Maaf, bisa kamu ulangi, tolong?
+
+137
+00:09:37,187 --> 00:09:41,104
+Pertanyaan lima. Untuk siapa gaun putih itu?
+
+138
+00:09:45,254 --> 00:09:46,938
+Untuk Hanna.
+
+139
+00:09:47,139 --> 00:09:50,888
+Berapa poin? Tulis skormu di kolom komentar!
+
+140
+00:09:51,788 --> 00:09:56,711
+Kamu mau tahu lebih banyak? Kerjakan tes besar! Dua puluh pertanyaan.
+
+141
+00:09:56,961 --> 00:10:00,337
+Gratis. Tautannya ada di bawah video.
+
+142
+00:10:01,337 --> 00:10:04,643
+Siapa nama depanmu, dan bagaimana mengejanya?
+
+143
+00:10:04,692 --> 00:10:06,810
+Tulis di kolom komentar!
+
+144
+00:10:06,860 --> 00:10:11,384
+Tapi tolong, jangan tulis nomor telepon dan alamat email!
+
+145
+00:10:11,433 --> 00:10:16,865
+Pelajaran berikutnya: kata-kata keluarga. Siapa pria di foto lama itu?
+

@@ -1,15 +1,22 @@
-import re,json,numpy as np,soundfile as sf,os,sys
+import re,json,hashlib,numpy as np,soundfile as sf,os,sys
 from kokoro_onnx import Kokoro
 V=dict(N='af_heart',Armin='am_michael',Jack='bm_george',Emma='bf_alice',Marco='am_puck',Hanna='af_bella',Piotr='am_fenrir',Elsa='af_sarah',Sofia='bf_isabella',Yuki='af_kore',Wei='am_echo',Omar='bm_fable',Ada='af_aoede',Eleni='bf_isabella',Carmen='af_nova',Ivan='am_onyx',Liam='bm_lewis',Ana='af_bella',Emily='af_sarah',Diego='am_fenrir',Lucas='am_puck',Valentina='bf_emma',Adam='am_onyx',Rosa='bf_emma')
 V.update(Enzo='bm_george',Carla='af_nova',Leo='am_fenrir');V['Emma']='bf_alice';V['Omar']='bm_fable'
+V.update(Grace='af_aoede',Black='am_onyx',Hanna='af_bella',Liam='bm_lewis')
 C=[('Turkey','Turkish'),('the UK','British'),('Ireland','Irish'),('Italy','Italian'),('Germany','German'),('Poland','Polish'),('Sweden','Swedish'),('Portugal','Portuguese'),('Greece','Greek'),('Spain','Spanish'),('Russia','Russian'),('Japan','Japanese'),('China','Chinese'),('India','Indian'),('Vietnam','Vietnamese'),('Egypt','Egyptian'),('Nigeria','Nigerian'),('Australia','Australian'),('the US','American'),('Mexico','Mexican'),('Brazil','Brazilian'),('Argentina','Argentinian'),('Colombia','Colombian')]
+DW='zero one two three four five six seven eight nine'.split()
+def speak(x):
+    """phone numbers digit by digit, spelled names letter by letter, email addresses with at and dot"""
+    x=re.sub(r'(\w+)@example.com',r'\1, at, example, dot, com',x)
+    x=re.sub(r'\b\d{4}\b|\b01(?=\.\.\.)',lambda m:', '.join(DW[int(d)] for d in m[0]),x)
+    return re.sub(r'\b(?:[A-Z]-)+[A-Z]\b',lambda m:', '.join(m[0].split('-')),x)
 def chunks(t):
-    out=[]
+    t=t.replace('.com','\u2024com');out=[]
     for s in re.findall(r'[^.!?:]+[.!?:]+"?\s*',t+' '):
         s=s.strip()
         if out and len(out[-1])+len(s)<72: out[-1]+=' '+s
         else: out.append(s)
-    return out
+    return [o.replace('\u2024','.') for o in out]
 segs=[];pg=0;scene=shot=None
 for l in open('script.txt'):
     l=l.strip()
@@ -25,8 +32,11 @@ k=Kokoro('model.onnx','voices.bin')
 os.makedirs('a',exist_ok=True);t=0.6;SR=24000;prev=None;parts=[]
 for i,s in enumerate(segs):
     v=V[s['spk']];gb=v[0]=='b'
-    say=s['text'].strip('"').replace('Leila','Layla').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!').replace('Café','Cafay').replace('café','cafay')
-    a,_=k.create(say,voice=v,speed=0.76 if s['spk']=='N' else 0.8,lang='en-gb' if gb else 'en-us')
+    say=s['text'].strip('"').replace('Leila','Layla').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!').replace('Café','Cafay').replace('café','cafay');say=speak(say)
+    sp=0.76 if s['spk']=='N' else 0.7 if re.search(r'\b[A-Z]-[A-Z]-',s['text']) else 0.8
+    cf='a/'+hashlib.md5(f'{v}|{sp}|{say}'.encode()).hexdigest()+'.npy'   # lines that did not change are not spoken again
+    if os.path.exists(cf): a=np.load(cf)
+    else: a,_=k.create(say,voice=v,speed=sp,lang='en-gb' if gb else 'en-us');np.save(cf,a)
     e=np.where(np.abs(a)>0.008)[0];a=a[max(0,e[0]-600):e[-1]+1800]
     a=a/np.sqrt(np.mean(a[np.abs(a)>0.02]**2))*0.105
     a=np.clip(a,-.95,.95);f=min(400,len(a));a[-f:]*=np.linspace(1,0,f)
