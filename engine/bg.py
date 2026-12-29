@@ -466,3 +466,58 @@ def farm(c):
     r=random.Random(4)
     for i in range(70): x,y=r.randint(0,1920),r.randint(690,1070);ell(c,x,y,7,7,r.choice(['#ffffff','#ffd84d','#f6b7c4']));ell(c,x,y,3,3,'#f2a33a')
     vignette(c,.08)
+
+# ---------- lesson 5: the place for the family photo, Mary's room, Park Street by day, Mr Black's flat ----------
+def photoplain(c): photoplace(c,False)
+def photoplace(c,full=True):
+    grad(c,0,0,1920,640,'#7cc6ee','#fdf0cf');cloud(c,330,120,1.3);cloud(c,1450,90,1.1);cloud(c,1000,200,.8)
+    c.new_path();c.move_to(0,520);c.curve_to(300,430,700,560,1050,470);c.curve_to(1350,400,1650,520,1920,450);c.line_to(1920,760);c.line_to(0,760);c.close_path();col(c,'#93cf83');c.fill()
+    for x,s,g in((90,1.25,'#5fa365'),(250,.95,'#6fae72'),(1700,1.0,'#6fae72'),(1850,1.3,'#5fa365')): tree(c,x,640,s,g)
+    grad(c,0,620,1920,460,'#8bcb7b','#5fa65c')
+    for x in range(330,1640,118): rr(c,x,560,16,96,4,'#f4ead8')
+    rr(c,320,578,1290,14,4,'#f4ead8');rr(c,320,616,1290,14,4,'#f4ead8')
+    # flower arch in the middle
+    if full: c.new_path();c.move_to(700,850);c.line_to(700,330);c.curve_to(700,70,1220,70,1220,330);c.line_to(1220,850);col(c,'#8a6246');c.set_line_width(20);c.stroke()
+    r=random.Random(12)
+    for i in range(120 if full else 0):
+        u=i/119
+        if u<.32: x,y=700,850-u/.32*520
+        elif u>.68: x,y=1220,330+(u-.68)/.32*520
+        else: a=PI-(u-.32)/.36*PI;x,y=960+math.cos(a)*260,330-math.sin(a)*196
+        x+=r.uniform(-20,20);y+=r.uniform(-16,16);ell(c,x,y,21,13,r.choice(['#4f9a5a','#5fae66']),1,r.random()*3)
+        if i%2: k=r.choice(['#ffffff','#f6b7c4','#ffd84d','#f09aae']);[ell(c,x+math.cos(q*1.257)*9,y+math.sin(q*1.257)*9,8,8,k) for q in range(5)];ell(c,x,y,6,6,'#f2a33a')
+    for x,s in((350,"LIAM'S FAMILY"),(1570,"HANNA'S FAMILY")) if full else ():
+        for q in(-170,170): line(c,[(x+q,300),(x+q,640)],'#a9764c',14)
+        rr(c,x-230,246,460,104,14,'#1c2340',.18);rr(c,x-230,238,460,104,14,'#fffdf7');rr(c,x-220,248,440,84,8,'#f6e6cf');T(c,s,x,306,46,'#7a3f2a')
+    # white chairs on Hanna's side
+    for x in(1390,1570,1750) if full else ():
+        ell(c,x,892,80,10,'#1c2340',.16)
+        for q in(-46,46): line(c,[(x+q,780),(x+q*1.1,890)],'#efe9dd',11)
+        rr(c,x-56,600,112,150,18);col(c,'#fbf8f2');c.set_line_width(13);c.stroke();[line(c,[(x+q,612),(x+q,745)],'#fbf8f2',9) for q in(-24,0,24)];rr(c,x-66,762,132,26,10,'#ffffff')
+    for i in range(80): x,y=r.randint(0,1920),r.randint(700,1070);ell(c,x,y,7,7,r.choice(['#ffffff','#ffd84d','#f6b7c4']));ell(c,x,y,3,3,'#f2a33a')
+    vignette(c,.08)
+def maryroom(c):
+    room(c,'#f0d3b4','#a9704a',760);rr(c,0,560,1920,190,0,'#e2bd97',.6);window(c,250,130,360,360,'#f6c58a');poly(c,[(196,96),(286,96),(262,540),(196,540)],'#8a4f6a');poly(c,[(574,96),(664,96),(664,540),(598,540)],'#8a4f6a');rr(c,180,82,500,20,8,'#6b3d50')
+    shelf(c,1230,300,440,seed=14);shelf(c,1230,440,440,seed=22);plant(c,1780,764,1.4);plant(c,90,764,1.1);lampglow(c,960,120,800,.25);rr(c,760,150,300,220,8,'#7a4a33');rr(c,776,166,268,188,3,'#cfe6ee');rr(c,776,280,268,74,0,'#8cc97c');rr(c,860,230,100,80,2,'#c8553d');poly(c,[(848,234),(910,190),(972,234)],'#7a2f2a');vignette(c,.2)
+def parkday(c):
+    grad(c,0,0,1920,730,'#8fd0f0','#fdf3da');cloud(c,1380,90,1.0);ell(c,1500,70,46,46,'#ffe07a')
+    housefront(c,-60,130,470,560,'#a98a9a',.0,2);housefront(c,1500,170,480,520,'#8f9fc0',.0,6);housefront(c,420,40,1070,650,'#c0705f',.0,9)
+    rr(c,810,330,300,366,8,'#f1e6d2');rr(c,832,352,256,344,4,'#2f5f56');[rr(c,x,y,102,h,4,'#3d756a') for x in(850,968) for y,h in((372,180),(570,110))];ell(c,960,560,9,9,'#f4d06a')
+    rr(c,904,288,112,60,10,'#1d2b45');T(c,'14',960,332,46,'#ffd84d');rr(c,1136,440,66,140,8,'#dfe4ea');[ell(c,1169,468+q*42,13,13,'#f4d06a') for q in range(3)];rr(c,760,690,400,26,4,'#e0d6c4');rr(c,730,712,460,24,4,'#cfc4b0')
+    rr(c,0,724,1920,70,0,'#d3d0c6');rr(c,0,790,1920,290,0,'#767d8a');rr(c,0,786,1920,10,0,'#f1ede2')
+    for x in(300,1640): line(c,[(x,760),(x,300)],'#4a5160',14);rr(c,x-34,250,68,64,12,'#f3efe2')
+    tree(c,600,752,.95);tree(c,1330,752,1.0);rr(c,1230,92,250,62,8,'#1f5f8c');T(c,'PARK STREET',1355,134,33,'#ffffff');vignette(c,.1)
+def hallway(c):
+    """inside 14 Park Street, Mr Black's door"""
+    room(c,'#d6dfd0','#9c7a5c',800);rr(c,0,560,1920,240,0,'#7f9a86');rr(c,0,548,1920,16,0,'#5f7a68')
+    rr(c,1060,120,480,690,10,'#5d4030');rr(c,1086,146,428,664,4,'#7a4a33');[rr(c,x,y,166,h,6,'#8c5a40') for x in(1116,1318) for y,h in((190,250),(480,290))];ell(c,1470,470,17,17,'#f4d06a')
+    rr(c,1200,214,200,70,8,'#f4d06a');T(c,'BLACK',1300,264,46,'#5d4030');ell(c,1610,430,30,30,'#dfe4ea');ell(c,1610,430,16,16,'#d6293a')
+    for i in range(7): rr(c,-40+i*70,740-i*78,520-i*70,84,0,shade('#b98a5c',1-.03*i))
+    line(c,[(20,640),(470,130)],'#6b4a34',18);[line(c,[(40+i*70,630-i*76),(40+i*70,745-i*78)],'#6b4a34',9) for i in range(6)]
+    window(c,640,170,260,300);plant(c,960,806,1.1);line(c,[(960,0),(960,60)],'#5a4a44',5);poly(c,[(910,104),(1010,104),(990,56),(930,56)],'#ffe6ae');lampglow(c,960,110,460,.35);vignette(c,.2)
+def blackroom(c):
+    room(c,'#b9c8d0','#8a6248',760)
+    for x in range(0,1920,96): rr(c,x,0,46,744,0,'#adbfc9',.55)
+    window(c,160,150,320,340);shelf(c,1360,250,430,seed=31);shelf(c,1360,390,430,seed=36)
+    shadowbox(c,700,120,440,300);rr(c,700,120,440,300,8,'#6b4a34');rr(c,722,142,396,256,3,'#a9d8ea');rr(c,722,300,396,98,0,'#3f7fa8');poly(c,[(800,300),(1040,300),(1010,340),(830,340)],'#c8553d');rr(c,880,250,90,50,3,'#ffffff');rr(c,905,214,22,40,3,'#1d2b45');cloud(c,1040,190,.6)
+    ell(c,960,968,620,40,'#1c2340',.14);rr(c,40,560,420,250,44,'#7a5a6a');rr(c,20,650,90,170,34,'#6b4d5c');rr(c,390,650,90,170,34,'#6b4d5c');plant(c,1830,770,1.2);vignette(c,.24)

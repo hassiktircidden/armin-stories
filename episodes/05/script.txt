@@ -1,0 +1,299 @@
+#0
+@wide
+N: Armin is at a wedding, on a farm. Hanna is the wife, and Liam is the husband.
+@find
+!0.3
+N: There is an old photo in Hanna's dress.
+Hanna: Who is this man?
+!0.3
+Hanna: He isn't my father!
+@lcard
+!0.3
+Armin: Lesson five. Family words: mother, father, sister, brother. Let's find the man in the photo!
+#1
+@sides
+!0.4
+N: It is eleven o'clock. At twelve o'clock, there is a big family photo.
+N: Liam's family is ready.
+Armin: Who are they, Liam?
+@parents
+Liam: This is my mother, and this is my father. They're my parents.
+@sister
+Liam: This is my sister. And this is her husband.
+Liam: So my sister is his wife.
+@children
+Liam: And here are their children: one son, and one daughter.
+!0.3
+N: The daughter is ready. But the son is not ready.
+@cake
+!0.3
+N: He is under the table, with the wedding cake!
+@empty
+!0.6
+N: Liam's side is full. Now look at Hanna's side. There is no one.
+@pair:Hanna
+Hanna: My mother is far away. And my father is dead.
+!0.3
+Hanna: I have no brothers and no sisters. My side is empty.
+@pair:Armin
+!0.8
+Armin: But there is a man in your dress!
+@teach1
+!0.5
+Armin: Stop the story! How do we say this?
+@teach1a
+Armin: The mother of Liam? No. We say: Liam's mother. The dress of Hanna? No. Hanna's dress.
+@teach1b
+Armin: Liam is a man: his mother. Hanna is a woman: her mother.
+#2
+@couple
+Liam: Hanna, who is the man in the photo? Is he your husband, too?
+!0.3
+Hanna: Liam! You're my husband! One husband is enough!
+Liam: Good! And one wife is enough, too!
+@couple:Armin
+Armin: Hanna, this is your mother's dress. So is it your mother's photo?
+@call
+!0.4
+N: Hanna calls her mother.
+Hanna: Mama, look. Who is he?
+!1.2
+N: Her mother is very quiet.
+Mary: Where is this photo from?
+Hanna: From your dress, Mama.
+@callm
+!0.6
+Mary: That's Arthur. He's my brother.
+@couple:Hanna
+!0.3
+Hanna: Your brother? You have a brother?
+@oldhouse
+Mary: Yes. Look. This is our house, in Park Street. My mother, my father, Arthur, and me.
+Mary: One son and one daughter.
+@ship
+!0.4
+Mary: Then my brother goes away, on a ship.
+Mary: He writes letters to our parents' house. But the house isn't there now.
+!0.3
+N: No house, no letters. For forty years.
+@callm
+!0.4
+Mary: On my wedding day, my brother isn't there. So his photo is in my dress.
+@pair:Hanna
+!0.6
+Hanna: So he's my mother's brother. He's my uncle!
+Hanna: And I live in Park Street, too!
+#3
+@back
+N: Armin looks at the photo again.
+Armin: "For M., from A."
+Armin: M is for Mary, your mother.
+Armin: And A is for Arthur, her brother.
+!0.3
+Armin: And what's this, on the back? It's music. It's a song!
+@rosa
+!0.4
+N: Rosa is a teacher, and on Sundays, she's a clown. There is always a trumpet in her bag.
+@callm
+!6.2
+Mary: That's our song! It's my brother's song!
+@pair:Hanna
+!0.4
+Hanna: Wait. I know this song, too.
+@wall
+!0.4
+Hanna: It's my neighbour's song! Every Sunday, at seven o'clock in the morning!
+@pair:Hanna
+!4.2
+Hanna: His name is Mr Black. And he's always angry.
+@callm
+!0.5
+Mary: Black? But that's my father's family name!
+Mary: I'm Mary Bell now. Bell is my husband's name.
+@names
+!0.4
+Armin: Mary Black is the sister. So Mr Black is...
+!0.9
+Armin: Her brother!
+@pair:Liam
+!0.4
+Liam: He's your neighbour? Quick! The photo is in thirty minutes!
+#4
+@drive
+N: Grace is a driver, and her car is fast. Armin is in the car, too. The photo is in his hand.
+@hall
+!0.6
+N: This is Mr Black's door.
+!1.2
+Black: You again? There is no Anna here!
+!0.3
+Armin: Hello, Mr Black. Is your first name Arthur?
+Black: Who are you? Are you a police officer?
+Armin: No, I'm a teacher. Is Mary your sister?
+@hallb
+!1.0
+Black: I have no sister. I have no family. Goodbye!
+@shut
+!1.0
+N: The door is closed. And there are only fifteen minutes.
+!0.3
+N: But Armin has the photo. He puts it under the door.
+@wait
+!2.6
+N: One minute. Two minutes.
+@open
+!1.3
+Black: Where is this photo from?
+!0.3
+Armin: From your sister's wedding dress.
+@room
+!0.6
+Black: She's my little sister. These are my letters to her.
+@letters
+!0.3
+N: There are forty letters in the box. And on every letter: "No Mary Black here."
+Armin: Mary Black. But she's Mary Bell now! It's her husband's name.
+@room:Black
+!0.5
+Black: Bell? But Bell is the nurse, next door!
+@room:Armin
+Armin: Yes! Hanna Bell. She's your sister's daughter!
+@room:Black
+!0.6
+Black: My sister's daughter is next door? And I'm her angry neighbour?
+@teach2
+!0.6
+Armin: Stop again! Look at this family.
+@tree
+Armin: Here are the parents: the mother and the father. Here are their children: a son and a daughter.
+Armin: Arthur is Mary's brother. Mary is his sister. And Hanna is her daughter.
+#5
+@sides2
+N: It's twelve o'clock. Liam's parents are ready. Their children are ready.
+N: On Hanna's side, there is only a phone. It's her mother.
+Liam: One more minute, please!
+@road
+!0.8
+N: And then, there is music.
+@arrive
+!6.2
+N: It's their song. And here is her uncle!
+@meet
+!0.5
+Black: Mary?
+!0.8
+Mary: Arthur!
+!0.5
+Black: Your hair is white!
+Mary: Your hair is white, too!
+@meet2
+!0.5
+N: The brother and the sister laugh. And then, they are very quiet.
+@uncle
+!1.0
+Black: Hanna, I'm your mother's brother. And I'm your terrible neighbour. I'm sorry.
+!0.3
+Hanna: No more music at seven o'clock, please!
+Black: For my family? Eight o'clock.
+@sides3
+!0.8
+N: Now look at Hanna's side. Her mother, and her mother's brother.
+Hanna: Armin! Come here! Today, you're my brother.
+@flash
+!0.6
+N: One, two, three!
+@print
+!0.9
+N: What a beautiful family photo! But look at Liam's hand.
+@hand
+!0.4
+Hanna: Liam? Where's your ring?
+!0.8
+#6
+@sum1
+N: Today you learned.
+N: Mother and father: parents.
+N: Son and daughter: children.
+N: Brother and sister.
+N: Husband and wife.
+@sum2
+!0.8
+Armin: My mother. Your mother. His mother. Her mother.
+!0.4
+Armin: And with a name: Hanna's mother.
+#7
+@say0
+!0.8
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: This is my mother.
+!2.6
+Armin: This is my mother.
+@say2
+!2.6
+Armin: They're my parents.
+!2.6
+Armin: They're my parents.
+@say3
+!2.6
+Armin: Is he your brother?
+!2.7
+Armin: Is he your brother?
+@say4
+!2.7
+Armin: Her husband is a farmer.
+!2.9
+Armin: Her husband is a farmer.
+@say5
+!2.9
+Armin: She's my brother's daughter.
+!3.1
+Armin: She's my brother's daughter.
+@talk0
+!3
+Armin: Very good! Now you are at the wedding. Answer me.
+@talk1
+!0.5
+Armin: Who is this?
+@talk2
+!4.4
+Armin: Yes! And is Liam Hanna's brother?
+@talk3
+!5
+Armin: Right! And you? Are you a son or a daughter?
+@talk4
+!4.8
+Armin: Great! You're one of the family now!
+#8
+@quiz1
+N: Test time! Question one. Your mother and your father are your...
+!4.2
+N: They are your parents.
+@quiz2
+N: Question two. Look at Liam. What's the right word?
+!4.2
+N: This is his mother.
+@quiz3
+N: Question three. The dress of Hanna. How do we say it?
+!4.2
+N: Hanna's dress.
+@quiz4
+N: Question four. Mary is Arthur's...
+!4.2
+N: Mary is Arthur's sister.
+@quiz5
+N: Question five. Who is the man in the old photo?
+!4.2
+N: He's Mary's brother.
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Twenty more questions? Yes! The big test is for you.
+!0.3
+Armin: It's free, and the link is under the video.
+@end
+!0.8
+N: Do you have brothers or sisters? Tell us in the comments!
+N: Next lesson: this, that, these and those. Where is Liam's ring? It's in a box of lost things!

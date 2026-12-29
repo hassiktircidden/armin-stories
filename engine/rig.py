@@ -350,3 +350,26 @@ K['ArminB']=K['Armin'][:7]+('uBow',)
 K['GraceP']=K['Grace'][:3]+('#d9604a','dress','#a8452a',.99,'')
 K['YukiP']=K['Yuki'][:3]+('#8a6fb8','dress','#5a4688',.93,'')
 K['Young']=('#e6b892','#3a241b','side','#6a7f94','shirt','#3a3a48',1.03,'')
+K['Mary']=K['Mama']
+
+# lesson 5: the man in the photo
+K['LiMom']=('#f3c8a6','#b9a08a','bob','#4b78a8','dress','#35506f',.95,'old')
+K['LiDad']=('#e9b892','#c9c4bd','tousle','#7d5a3c','blazer','#4a4038',1.06,'old mous')
+K['LiSis']=('#f0c09a','#c98a3c','long','#2f9a7a','dress','#1f6a54',.98,'')
+K['LiHus']=('#8a5636','#1b1312','curlys','#6b5aa8','shirt','#2f3240',1.07,'glasses')
+K['LiSon']=('#c08a60','#5a3420','curlys','#f0a32f','tee','#2f5f8a',.60,'')
+K['LiDau']=('#c9946c','#6a3f24','braid','#e8708a','dress','#e8708a',.70,'')
+K['BlackJ']=K['Black'][:3]+('#22304f','blazer','#22304f',1.02,'old glasses mous uBow')
+K['BlackP']=K['Black'][:3]+('#8fb0d0','shirt','#8fb0d0',1.02,'old glasses mous')
+K['ArtY']=K['Young'][:3]+('#2f4f7a','sweater','#22304f',1.03,'')
+K['MaryG']=('#f3ccb2','#a8713c','braid','#d9604a','dress','#8a3a30',.74,'')
+K['ParM']=('#f0c6aa','#5a3a28','bun','#5a8a6a','dress','#3f6a50',.96,'')
+K['ParF']=('#e6b892','#3a2a20','short','#6a5a4a','blazer','#3a3a48',1.04,'mous')
+POSES['horn']=((58,-436),(-20,-420))
+POSES['give']=((150,-330),(-86,-198))
+def trumpet(c,x,y,s=1,f=1,rot=0):
+    """mouthpiece at x,y; the bell looks to the right for f=1"""
+    c.save();c.translate(x,y);c.rotate(rot*f);c.scale(s*f,s);g='#e8b030';d='#b57e1c'
+    line(c,[(0,0),(150,0)],d,13);line(c,[(0,-1),(150,-2)],g,9);rr(c,-6,-8,12,16,4,d);rr(c,44,2,74,32,15);col(c,d);c.set_line_width(10);c.stroke();rr(c,44,1,74,32,15);col(c,g);c.set_line_width(6);c.stroke()
+    for q in(62,80,98): rr(c,q-6,-22,12,46,4,'#f6d272');rr(c,q-4,-32,8,12,3,'#fff3c4')
+    c.new_path();c.move_to(140,-6);c.curve_to(168,-8,182,-20,192,-38);c.line_to(192,36);c.curve_to(182,18,168,6,140,5);c.close_path();col(c,g);c.fill();ell(c,192,-1,8,37,d);ell(c,193,-1,5,29,'#8a5a12');c.restore()

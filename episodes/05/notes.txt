@@ -1,0 +1,20 @@
+Lesson 5 against lesson 4 (different in at least 5 of 6)
+place: a wedding by day, a photo place with two signs, a street 40 years ago, Mr Black's flat / Armin's flat at night, Park Street in the rain. different (the farm comes back, with new corners)
+problem: one side of a family photo is empty, and nobody knows the man in an old photo / a dress with a wrong phone number. different
+structure: a picture that is filled person by person, a song on the back of the photo leads next door, a door that closes and opens / a puzzle letter by letter with a battery that goes down. different
+ending: brother and sister see each other after 40 years, a full family photo, no ring on Liam's hand / wedding, the mother sees the dress on the phone. partly alike (a video call again), the rest is different
+music: picked guitar in G, slow accordion waltz, a trumpet song that belongs to the story (MEL, the same numbers in ep.py and mix.py) / electric piano, clarinet, music box. different
+jokes: a second husband, the son under the table with the cake, a trumpet at seven on Sundays, "Eight o'clock" / a dress for Armin, a very big dog. different
+
+World: Hanna's mother is Mary Bell, born Mary Black. Her brother is Arthur Black, the angry neighbour at 14 Park Street (glasses, white moustache, trumpet, was on a ship for many years); he is Hanna's uncle and is kind now. Their parents' house was 12 Park Street and is gone. Hanna's father is dead. Liam has a mother, a father, a sister, her husband and their children (a daughter and a small son). Rosa has a trumpet in her bag. Grace drives the white City Post car.
+Open question for lesson 6: in the family photo (Wednesday, twelve o'clock) there is no ring on Liam's hand. The lesson says at the end: it's in a box of lost things.
+
+New tools: engine/kit.py holds everything that ep.py files share (frame loop, test, speaking part, phone, tiles, clock card, music notes, `python3 ep.py sheet OUT.jpg SECONDS...` for a contact sheet). New in rig.py: pose horn, trumpet(), Liam's family. bg.py: photoplace, photoplain, maryroom, parkday, hallway, blackroom. tts.py: PT makes a voice deeper for old people. engine/test/run.js answers all 20 questions of a test at 400 px.
+
+Last look with the owner's eyes
+1. Key word "Who is this man": cover, title, story sentence (0:11), description, five translated titles. yes
+2. Lesson 5, family, my / his / her on cover, title, card, description, comment, test page. yes
+3. Cover beside lessons 2 to 4 at 320x180: same badge, box and place, own colour. yes
+4. Armin says the big test, card BIG TEST; link in description and comment opens; 20 questions answered with a browser at 400 px; chapters from the voice times; next lesson = PLAN.md. yes
+5. Fixed: a missing picture in the test, labels over faces in the old family picture and in the family tree, music notes over a face, signs cut off, the ring on the wrong hand, one unclear "her" in the speaking part. yes now
+6. 3 seconds: "WHO IS THIS MAN?", an old photo, "Lesson 5, Family". yes

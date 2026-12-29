@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson 5 test</title>
+<meta name="claude:search" content="A 20 question English test for beginners (A1) about family words, possessive s and my, your, his, her. The learner picks answers, builds sentences from words and finds mistakes, sees a short explanation each time and gets a score at the end. Teal and yellow page with a cartoon teacher. Also called a quiz or grammar exercise.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8e6,#10272c);--ink:light-dark(#14303a,#f4efdf);--card:light-dark(#ffffff,#1a3a41);--line:light-dark(#d9cfb4,#39606a);--teal:#176b77;--sun:#ffd84d;--hot:light-dark(#bf4312,#ff9a6b);--ok:light-dark(#1d7a49,#5fd394);--okbg:light-dark(#e0f4e6,#17473a);--nobg:light-dark(#fde7dc,#54301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Poppins,"Trebuchet MS",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;min-height:52px;border-radius:16px;border:2px solid var(--line);background:var(--card);padding:10px 18px}
+button:focus-visible{outline:4px solid var(--hot);outline-offset:2px}
+.go{background:var(--sun);border-color:var(--sun);color:#14303a;font-weight:700;padding-inline:28px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--teal);color:#fff;padding:0 max(5vw,16px);overflow:hidden}
+header div{max-width:860px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);align-items:end;gap:12px}
+header section{padding:26px 0 24px}header p{margin:6px 0 0;color:#e3f3f1}h1{margin:0;font-size:clamp(23px,5.4vw,44px);line-height:1.05}
+header img{width:100%;display:block;margin-bottom:-2px}header .lv{display:inline-block;margin:0 0 10px;background:var(--sun);color:#14303a;font-weight:700;border-radius:99px;padding:3px 14px;font-size:15px}
+.small header div{grid-template-columns:1fr}.small header section{padding:14px 0}.small header img,.small header p:last-child{display:none}.small h1{font-size:22px}.small header .lv{display:none}
+</style>
+<header><div><section><p class="lv">Lesson 5 of 40, A1</p><h1>Test: family words</h1><p>20 questions. No time limit.</p></section><img alt="Armin, the teacher, waves" src="@HI@"></div></header>
+<style>
+main{max-width:860px;margin:auto;padding:22px max(5vw,16px) 60px}
+.top{display:flex;gap:14px;align-items:center;font-weight:700}.track{flex:1;height:14px;border-radius:99px;background:var(--line);overflow:hidden}.track i{display:block;height:100%;width:0;background:var(--hot);transition:width .3s}
+h2{font-size:clamp(24px,4.6vw,34px);line-height:1.25;margin:22px 0 4px}#hint{margin:20px 0 0;color:var(--hot);font-weight:700}
+#pic img{width:min(240px,62vw);border-radius:14px;border:1px solid var(--line);display:block;margin-top:14px}
+#opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:18px}
+#opts button{font-size:20px;font-weight:700;min-height:68px}#opts img{width:120px;display:block;margin:4px auto;border-radius:8px}
+#opts.words{display:flex;flex-wrap:wrap}#opts.words button{min-width:76px}
+#line{min-height:76px;border-bottom:4px solid var(--teal);display:flex;flex-wrap:wrap;gap:10px;padding:8px 0;margin-top:16px}#line button{font-size:20px;font-weight:700;background:var(--teal);color:#fff;border-color:var(--teal)}
+#opts .ok,#line .ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}#opts .no{background:var(--nobg);border-color:var(--hot)}button:disabled{cursor:default}
+#say{margin-top:18px;border-radius:18px;padding:16px 18px}#say.ok{background:var(--okbg)}#say.no{background:var(--nobg)}#say b{display:block;font-size:20px}#say p{margin:4px 0 14px}
+</style>
+<main id="quiz"><div class="top"><span id="num">1 / 20</span><div class="track"><i id="bar"></i></div><span id="pts">0 points</span></div>
+<p id="hint">Choose the answer.</p><h2 id="q" tabindex="-1">Loading the first question</h2><div id="pic"></div><div id="line" hidden></div><div id="opts"></div>
+<div id="say" role="status" hidden><b id="st"></b><p id="why"></p><button class="go" id="next">Next question</button></div></main>
+<style>
+#end{text-align:center}#end img{width:min(300px,70vw)}#score{font-size:clamp(64px,16vw,120px);font-weight:700;line-height:1;color:var(--hot);margin:0}#end h2{margin-top:10px}
+.act{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0}#list{list-style:none;padding:0;text-align:left;display:grid;gap:10px}#list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}#list b{color:var(--ok)}
+#copy{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:12px;user-select:all;overflow-wrap:anywhere}
+</style>
+<main id="end" hidden><img alt="Armin smiles" src="@OK@"><p id="score">0 / 20</p><h2 id="msg" tabindex="-1"></h2><p>Write your score under the video:</p><p id="copy"></p><div class="act"><button class="go" id="cp">Copy my score</button><button id="again">Try again</button></div><h2 id="lt">Look at these again</h2><ul id="list"></ul></main>
+<script>{
+const F=@FLAGS@;
+const N={lp:'the mother and the father',ls:'the sister',hw:'the husband and the wife',mk:'the children',am:'the brother and the sister',mo:'the mother',dt:'the daughter',sn:'the son',op:'the old photo',gr:'Grace on the phone'};
+// t: c = choose, f = choose a picture, o = put the words in order, m = tap the wrong word. The first answer is the right one.
+const Q=[
+{t:'f',q:'Find the mother and the father.',a:['lp','mk','hw'],w:'Mother and father = the parents.'},
+{t:'f',q:'Find the husband and the wife.',a:['hw','lp','mk'],w:'Liam is the husband. Hanna is the wife.'},
+{t:'f',q:'Find the son.',a:['sn','dt','mo'],w:'A boy is a son. A girl is a daughter.'},
+{t:'c',q:'Your mother and your father are your ___.',a:['parents','children','sisters'],w:'Parents = mother and father.'},
+{t:'c',p:'mk',q:'A son and a daughter are ___.',a:['children','parents','brothers'],w:'One son and one daughter = two children.'},
+{t:'c',q:'A brother is a man. A ___ is a woman.',a:['sister','father','son'],w:'Brother and sister have the same parents.'},
+{t:'c',p:'hw',q:"Liam is Hanna's ___.",a:['husband','brother','son'],w:"Hanna is Liam's wife. Liam is Hanna's husband."},
+{t:'c',q:'The mother of Liam. How do we say it?',a:["Liam's mother",'Liam mother',"mother's Liam"],w:"Name + 's: Liam's mother."},
+{t:'c',q:'Liam is a man. This is ___ mother.',a:['his','her','my'],w:'One man: his.'},
+{t:'c',q:'Hanna is a woman. This is ___ dress.',a:['her','his','he'],w:'One woman: her.'},
+{t:'c',q:'"Is this ___ brother?" "Yes, he is my brother."',a:['your','you','his'],w:'You ask: your brother? I say: my brother.'},
+{t:'c',p:'ls',q:"She is my father's daughter. She is my ___.",a:['sister','mother','wife'],w:"My father's daughter is my sister."},
+{t:'m',q:'This is Hanna. His mother is far away.',a:['His'],w:'Right: This is Hanna. Her mother is far away.'},
+{t:'m',q:'Hanna is you sister.',a:['you'],w:'Right: Hanna is your sister.'},
+{t:'o',q:'Make a sentence.',a:['This','is',"Liam's",'father.'],w:"This is Liam's father."},
+{t:'o',q:'Make a question.',a:['Is','he','your','brother?'],w:'Is he your brother?'},
+{t:'c',q:"Lesson 2: Liam's job is on a farm. He's a ___.",a:['farmer','pilot','nurse'],w:'A farmer works on a farm.'},
+{t:'c',q:'Lesson 3: Liam and Hanna are from the UK. ___ British.',a:["They're","He's","I'm"],w:'Two people: they are.'},
+{t:'c',p:'gr',q:'Lesson 4: ___ do you spell your name?',a:['How','Who','Where'],w:'We ask: How do you spell your name?'},
+{t:'c',p:'op',q:'The story: who is the man in the old photo?',a:["Mary's brother","Hanna's father","Liam's brother"],w:"He is Arthur Black. He is Mary's brother and Hanna's uncle."}];
+const $=i=>document.getElementById(i),hot=window.claude?.hot;let s={i:0,ok:0,bad:[],done:0},built=[];
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const full=x=>x.t=='o'?x.a.join(' '):x.t=='m'?x.w.replace('Right: ',''):x.t=='f'?N[x.a[0]]:x.a[0];
+const fl=(k,alt)=>{const m=new Image;m.src=F[k];m.alt=alt;return m};
+const btn=(txt,fn)=>{const b=document.createElement('button');b.type='button';if(typeof txt=='string')b.textContent=txt;else b.append(txt);b.onclick=()=>fn(b);return b};
+function mark(ok){const x=Q[s.i];s.done=1;if(ok)s.ok++;else s.bad.push(s.i);if(x.t=="o")$("opts").replaceChildren();document.querySelectorAll('#opts button,#line button').forEach(b=>b.disabled=true);
+ $('say').hidden=false;$('say').className=ok?'ok':'no';$('st').textContent=ok?'Correct!':'Not this time.';$('why').textContent=x.w;$('pts').textContent=s.ok+(s.ok==1?' point':' points');$('next').textContent=s.i==Q.length-1?'See my score':'Next question';$('next').focus()}
+function draw(){const x=Q[s.i];s.done=0;built=[];document.body.classList.toggle('small',s.i>0);$('quiz').hidden=false;$('end').hidden=true;
+ $('num').textContent=`${s.i+1} / ${Q.length}`;$('bar').style.width=(s.i+1)/Q.length*100+'%';$('pts').textContent=s.ok+(s.ok==1?' point':' points');
+ $('say').hidden=true;$('pic').replaceChildren(...(x.p?[fl(x.p,'A picture')]:[]));$('line').hidden=x.t!='o';$('line').replaceChildren();$('opts').className=x.t=='o'||x.t=='m'?'words':'';
+ $('hint').textContent={c:'Choose the answer.',f:'Choose the picture.',o:'Tap the words in the right order.',m:'One word is wrong. Tap it.'}[x.t];$('q').textContent=x.t=='m'?'Find the mistake.':x.q;
+ let B;
+ if(x.t=='m')B=x.q.split(' ').map(w=>btn(w,b=>{const ok=w==x.a[0];b.classList.add(ok?'ok':'no');if(!ok)[...$('opts').children].find(c=>c.textContent==x.a[0]).classList.add('ok');mark(ok)}));
+ else if(x.t=='o'){let m;do m=mix(x.a);while(m.join()==x.a.join());B=m.map(w=>btn(w,b=>{b.style.visibility='hidden';const c=btn(w,k=>{k.remove();built.splice(built.indexOf(k),1);b.style.visibility=''});built.push(c);$('line').append(c);
+   if(built.length==x.a.length){const ok=built.map(k=>k.textContent).join(' ')==x.a.join(' ');if(ok)built.forEach(k=>k.classList.add('ok'));mark(ok)}}))}
+ else{const T=new Map;B=mix(x.a).map(v=>{const b=btn(x.t=='f'?fl(v,'A picture'):v,b=>{const ok=v==x.a[0];b.classList.add(ok?'ok':'no');T.get(x.a[0]).classList.add('ok');mark(ok)});T.set(v,b);return b})}
+ $('opts').replaceChildren(...B)}
+function end(){document.body.classList.add('small');$('quiz').hidden=true;$('end').hidden=false;const n=Q.length,k=s.ok;$('score').textContent=`${k} / ${n}`;
+ $('msg').textContent=k==n?'Perfect! You are ready for Lesson 6.':k>=16?'Very good! You are ready for Lesson 6.':k>=11?'Good work! Look at your mistakes and try again.':'A good start. Watch Lesson 5 again, then try again.';
+ $('copy').textContent=`Lesson 5 done ✅ My score: ${k}/${n}`;$('lt').hidden=!s.bad.length;$('list').replaceChildren(...s.bad.map(i=>{const x=Q[i],l=document.createElement('li'),b=document.createElement('b');l.append((x.t=='m'?'Find the mistake: ':'')+x.q+' ');b.textContent=full(x);l.append(b);return l}));$('msg').focus();scrollTo(0,0)}
+$('next').onclick=()=>{s.i++;s.i<Q.length?(draw(),$('q').focus({preventScroll:true}),scrollTo(0,0)):end()};
+$('again').onclick=()=>{s={i:0,ok:0,bad:[],done:0};draw();scrollTo(0,0)};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('copy').textContent);$('cp').textContent='Copied'}catch{$('cp').textContent='Hold the text to copy it'}setTimeout(()=>$('cp').textContent='Copy my score',2500)};
+hot?.snapshot?.(()=>s);const start=d=>{if(d&&Number.isInteger(d.i)){s={i:d.i+(d.done?1:0),ok:d.ok,bad:d.bad||[],done:0}}s.i<Q.length?draw():end()};hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
