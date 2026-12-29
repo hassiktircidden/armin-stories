@@ -3,13 +3,13 @@
 YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool brand id 9296421, time zone Europe/Istanbul.
 One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
 
-## Reserve: at least 3 finished lessons always waiting (owner's decision, 28 December 2026)
-If something breaks, the channel must still have videos for 3 days. This is newer than any older text that says to stop at 3 waiting lessons or to make only one a night.
+## Reserve: 7 finished lessons always waiting (owner's decision, 29 December 2026; before that it was 3)
+If something breaks, the channel must still have videos for 7 days (the owner may be on holiday). This is newer than any older text that says to stop at 3 or 4 waiting lessons or to make only one a night.
 - Waiting = uploaded as private, all checks passed, a future date confirmed in the workflow log. Drafts and unchecked videos do not count.
-- One lesson goes public every day at 16:00, so 4 must be waiting at the end of each night run; then 3 are left after 16:00.
-- At the start of the run count the waiting lessons. 4 or more: make none. 3: make one. 2 or fewer: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started. Never more than two a night.
+- One lesson goes public every day at 16:00, so 8 must be waiting at the end of each night run; then 7 are left after 16:00. Until then the reserve grows by about one lesson a night.
+- At the start of the run count the waiting lessons. 8 or more: make none. 7: make one. 6 or fewer: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started. Never more than two a night.
 - Still ONE lesson public per day: each new lesson gets its own next free day, never two on one day. The reserve is no reason for lower quality. If time or usage does not carry a proper second lesson, finish the first, leave the second as a draft and say so.
-- Every report says how many lessons are waiting and until which date they last. Fewer than 3 after 16:00: say it at the top, with the reason.
+- Every report says how many lessons are waiting and until which date they last. Fewer than 7 after 16:00: say how many days are missing. Fewer than 3: say it at the top, with the reason.
 
 ## What every episode must be
 - PRIORITY (owner's decision, 27 December 2026): teaching comes first. The aim is that a beginner really learns something in every lesson. The drawing style stays 2D: no 3D, do not suggest it again. Small picture improvements are welcome, but never at the cost of the lesson, the story or a clean result. When time or usage is short, spend it on script, clear teaching and checks.
