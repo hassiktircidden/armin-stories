@@ -131,6 +131,11 @@ Fields: YTEV01 subscribers, YTEV02 views, YTEV05/06 gained and lost, YTVV05/06/0
 - The owner wants the truth, not praise. Never invent a number: if a value is missing or late, say so. Click-through rate and the retention curve are not available here, only in YouTube Studio.
 
 ## Lessons learned
+Study of 30 December 2026 (engine/research4.py, 1,326 videos of the last year from 673 channels, at most 3 per channel counted, median views; search results, so hints and not proof):
+- Stories 48,924, conversations 55,212, listening practice 181,146 (mostly big channels), word lists 151, topic or grammar lessons 43. Channels under 1,000 subscribers: stories 5,667, lessons 29, word lists 38, conversations 42. Without videos marked as made for kids, under 10,000 subscribers and 1 to 6 months old: stories 19,039, lessons 36.
+- Small channels, stories, not for kids: title that begins with the story 16,802 (40 videos), title that begins with a label like "Slow English" or "Learn English" 358 (17 videos). Grammar words in a story title 2,391, without 72,698. Family subjects 135,953, others 46,811.
+- A third of the story videos are marked as made for kids, so being suggested beside children's videos is partly normal in this genre.
+- People search for "english listening practice", "english story level 1", "english conversation practice" more than for one grammar topic; topic videos exist but are hardly watched.
 Market research, 27 December 2026 (184 similar videos, 1,166 comments; the sample favours successful videos, so these are hints, not proof):
 - Titles that show a problem in a story do far better than titles that start with "Learn ...". Everyday family and home situations are the strongest subjects (a thief in the house, a stomach ache, the first day at school).
 - Viewers praise slow, clear speech and stories that touch them. Give every episode one honest emotional moment, not only jokes.
