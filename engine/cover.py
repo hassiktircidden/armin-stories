@@ -31,3 +31,15 @@ def bubble(c,lines,x,y,tx,ty,z=62):
     c.move_to(x-45,y+h/2-8);c.line_to(tx,ty);c.line_to(x+45,y+h/2-8);c.close_path();c.set_source_rgb(1,1,1);c.fill()
     rr(c,x-w/2,y-h/2,w,h,40,'#ffffff')
     for i,t in enumerate(lines): T(c,t,x,y-h/2+25+z*(1.0+1.2*i),z,'#101a2e')
+
+def story(c,n,topic,grammar,hook,top,bottom,people):
+    """Cover since 30 December 2026: the story problem is the biggest thing, the lesson is a small box. hook: two lines, 2 to 5 words together. people(c): right side, one or two big faces with a clear feeling."""
+    import bg
+    bg.grad(c,0,0,1920,1080,top,bottom);people(c);badge(c)
+    c.select_font_face('Poppins',0,1)
+    def width(t,z): c.set_font_size(z);return c.text_extents(t)[4]
+    y=[430,690]
+    for t,yy,h in zip(hook,y,('#ffffff','#ffd84d')):
+        z=min(270,250*980/width(t,250));c.set_font_size(z);c.move_to(55,yy);c.text_path(t);c.set_line_join(1);c.set_source_rgb(.05,.08,.15);c.set_line_width(34);c.stroke_preserve();r=[int(h[i:i+2],16)/255 for i in(1,3,5)];c.set_source_rgb(*r);c.fill()
+    a='LESSON %d'%n;b=topic+(':  '+grammar if grammar else '');wa=width(a,54)+70;wb=width(b,54)+80
+    rr(c,60,880,wa+wb,120,30,'#101a2e');rr(c,60,880,wa,120,30,'#ffd84d');T(c,a,60+wa/2,960,54,'#101a2e');T(c,b,60+wa+wb/2,960,54,'#ffffff')

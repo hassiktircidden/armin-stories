@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Yavaş İngilizce Hikaye: Yanlış Numara! (İsimler ve Telefon Numaraları) | A1 İngilizce Kursu #4
+TITLE: Yanlış Numara! Bu Gelinlik Kimin? | Yavaş İngilizce Hikaye | A1 İngilizce Kursu #4
 DESCRIPTION:
 📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: isimler ve telefon numaraları.
 
@@ -12,7 +12,7 @@ Adın ne ve nasıl yazılıyor? Yorumlarda bize İngilizce yaz! (Lütfen telefon
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: Historia en inglés lento: ¡Número equivocado! (nombres y teléfonos) | Curso de inglés A1 #4
+TITLE: ¡Número equivocado! ¿De quién es este vestido? | Historia en inglés lento | Curso de inglés A1 #4
 DESCRIPTION:
 📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: nombres y teléfonos.
 
@@ -25,7 +25,7 @@ Aprende el nombre y el apellido, "How do you spell that?", los números de telé
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: História em inglês lento: Número errado! (nomes e telefones) | Curso de inglês A1 #4
+TITLE: Número errado! De quem é este vestido? | História em inglês lento | Curso de inglês A1 #4
 DESCRIPTION:
 📘 Aula de inglês do zero para jovens e adultos (A1). Tema: nomes e telefones.
 
@@ -38,7 +38,7 @@ Qual é o seu primeiro nome e como se escreve? Escreva em inglês nos comentári
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: قصة إنجليزية بطيئة: الرقم الخطأ! (الأسماء وأرقام الهواتف) | دورة الإنجليزية A1 #4
+TITLE: الرقم الخطأ! لمن فستان الزفاف هذا؟ | قصة إنجليزية بطيئة | دورة الإنجليزية A1 #4
 DESCRIPTION:
 📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: الأسماء وأرقام الهواتف.
 
@@ -51,7 +51,7 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Cerita Bahasa Inggris Pelan: Salah Nomor! (Nama dan Nomor Telepon) | Kursus Bahasa Inggris A1 #4
+TITLE: Salah Nomor! Gaun Pengantin Siapa Ini? | Cerita Inggris Pelan | Kursus Bahasa Inggris A1 #4
 DESCRIPTION:
 📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: nama dan nomor telepon.
 

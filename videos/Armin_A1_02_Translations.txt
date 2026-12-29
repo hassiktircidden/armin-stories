@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Yavaş İngilizce Hikaye: Gerçek Öğretmen Kim? (Meslekler) | A1 İngilizce Kursu #2
+TITLE: İki Öğretmen, Tek Sınıf! Gerçek Öğretmen Kim? | Yavaş İngilizce Hikaye | A1 İngilizce Kursu #2
 DESCRIPTION:
 📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: meslekler.
 
@@ -12,7 +12,7 @@ Senin mesleğin ne? Yorumlarda bize İngilizce yaz!
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: Historia en inglés lento: ¿Quién es el profesor de verdad? (profesiones) | Curso de inglés A1 #2
+TITLE: ¡Dos profesores, un aula! ¿Quién es el de verdad? | Historia en inglés lento | Curso de inglés A1 #2
 DESCRIPTION:
 📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: las profesiones.
 
@@ -25,7 +25,7 @@ Aprende 8 profesiones y practica "He is", "She is", "Is he?" y "What's your job?
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: História em inglês lento: Quem é o professor de verdade? (profissões) | Curso de inglês A1 #2
+TITLE: Dois professores, uma sala! Quem é o verdadeiro? | História em inglês lento | Curso de inglês A1 #2
 DESCRIPTION:
 📘 Aula de inglês do zero para jovens e adultos (A1). Tema: as profissões.
 
@@ -38,7 +38,7 @@ Qual é a sua profissão? Escreva em inglês nos comentários!
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: قصة إنجليزية بطيئة: من هو المعلم الحقيقي؟ (المهن) | دورة الإنجليزية A1 #2
+TITLE: معلمان في صف واحد! من هو المعلم الحقيقي؟ | قصة إنجليزية بطيئة | دورة الإنجليزية A1 #2
 DESCRIPTION:
 📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: المهن.
 
@@ -51,7 +51,7 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Cerita Bahasa Inggris Pelan: Siapa Guru yang Sebenarnya? (Pekerjaan) | Kursus Bahasa Inggris A1 #2
+TITLE: Dua Guru, Satu Kelas! Siapa Guru Aslinya? | Cerita Inggris Pelan | Kursus Bahasa Inggris A1 #2
 DESCRIPTION:
 📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: pekerjaan.
 

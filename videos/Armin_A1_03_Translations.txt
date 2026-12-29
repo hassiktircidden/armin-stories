@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Yavaş İngilizce Hikaye: Bir Takım, İki Bayrak! (Milliyetler) | A1 İngilizce Kursu #3
+TITLE: Bir Takım, İki Bayrak! Eski Çantada Ne Var? | Yavaş İngilizce Hikaye | A1 İngilizce Kursu #3
 DESCRIPTION:
 📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: milliyetler.
 
@@ -12,7 +12,7 @@ Sen hangi millettensin? Yorumlarda bize İngilizce yaz!
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: Historia en inglés lento: ¡Un equipo, dos banderas! (nacionalidades) | Curso de inglés A1 #3
+TITLE: ¡Un equipo, dos banderas! ¿Qué hay en la bolsa? | Historia en inglés lento | Curso de inglés A1 #3
 DESCRIPTION:
 📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: las nacionalidades.
 
@@ -25,7 +25,7 @@ Aprende 12 nacionalidades y practica "We are", "You are", "They are" y "Are they
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: História em inglês lento: Um time, duas bandeiras! (nacionalidades) | Curso de inglês A1 #3
+TITLE: Um time, duas bandeiras! O que há na bolsa? | História em inglês lento | Curso de inglês A1 #3
 DESCRIPTION:
 📘 Aula de inglês do zero para jovens e adultos (A1). Tema: as nacionalidades.
 
@@ -38,7 +38,7 @@ Qual é a sua nacionalidade? Escreva em inglês nos comentários!
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: قصة إنجليزية بطيئة: فريق واحد وعَلَمان! (الجنسيات) | دورة الإنجليزية A1 #3
+TITLE: فريق واحد وعَلَمان! ماذا يوجد في الحقيبة القديمة؟ | قصة إنجليزية بطيئة | دورة الإنجليزية A1 #3
 DESCRIPTION:
 📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: الجنسيات.
 
@@ -51,7 +51,7 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Cerita Bahasa Inggris Pelan: Satu Tim, Dua Bendera! (Kebangsaan) | Kursus Bahasa Inggris A1 #3
+TITLE: Satu Tim, Dua Bendera! Apa Isi Tas Itu? | Cerita Inggris Pelan | Kursus Bahasa Inggris A1 #3
 DESCRIPTION:
 📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: kebangsaan.
 

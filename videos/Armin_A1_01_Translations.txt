@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Yavaş İngilizce Hikaye: Bu Benim Çantam Değil! (Ülkeler) | A1 İngilizce Kursu #1
+TITLE: Bu Benim Çantam Değil! Bu Çanta Kimin? | Yavaş İngilizce Hikaye | A1 İngilizce Kursu #1
 DESCRIPTION:
 📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: ülkeler.
 
@@ -12,7 +12,7 @@ Sen nerelisin? Yorumlarda bize İngilizce yaz!
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: Historia en inglés lento: ¡Esta no es mi maleta! (países) | Curso de inglés A1 #1
+TITLE: ¡Esta no es mi maleta! ¿De quién es? | Historia en inglés lento | Curso de inglés A1 #1
 DESCRIPTION:
 📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: los países.
 
@@ -25,7 +25,7 @@ Aprende 12 países y practica "I am", "You are" y "Where are you from?" con una 
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: História em inglês lento: Esta mala não é minha! (países) | Curso de inglês A1 #1
+TITLE: Esta mala não é minha! De quem é? | História em inglês lento | Curso de inglês A1 #1
 DESCRIPTION:
 📘 Aula de inglês do zero para jovens e adultos (A1). Tema: os países.
 
@@ -38,7 +38,7 @@ De onde você é? Escreva em inglês nos comentários!
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: قصة إنجليزية بطيئة: هذه ليست حقيبتي! (الدول) | دورة الإنجليزية A1 #1
+TITLE: هذه ليست حقيبتي! لمن هذه الحقيبة؟ | قصة إنجليزية بطيئة | دورة الإنجليزية A1 #1
 DESCRIPTION:
 📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: الدول.
 
@@ -51,7 +51,7 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Cerita Bahasa Inggris Pelan: Ini Bukan Tasku! (Negara) | Kursus Bahasa Inggris A1 #1
+TITLE: Ini Bukan Tasku! Tas Siapa Ini? | Cerita Inggris Pelan | Kursus Bahasa Inggris A1 #1
 DESCRIPTION:
 📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: negara.
 

@@ -1,5 +1,5 @@
 LANGUAGE: Turkish
-TITLE: Yavaş İngilizce Hikaye: Fotoğraftaki Bu Adam Kim? (Aile) | A1 İngilizce Kursu #5
+TITLE: Gelinliğinde Bir Fotoğraf! Bu Adam Kim? | Yavaş İngilizce Hikaye | A1 İngilizce Kursu #5
 DESCRIPTION:
 📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: aile.
 
@@ -12,7 +12,7 @@ Erkek veya kız kardeşin var mı? Yorumlarda bize İngilizce yaz!
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: Historia en inglés lento: ¿Quién es este hombre de la foto? (familia) | Curso de inglés A1 #5
+TITLE: ¡Una foto en su vestido! ¿Quién es este hombre? | Historia en inglés lento | Curso de inglés A1 #5
 DESCRIPTION:
 📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: la familia.
 
@@ -25,7 +25,7 @@ Aprende las palabras de la familia (mother, father, brother, sister, husband, wi
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: História em inglês lento: Quem é este homem da foto? (família) | Curso de inglês A1 #5
+TITLE: Uma foto no vestido dela! Quem é este homem? | História em inglês lento | Curso de inglês A1 #5
 DESCRIPTION:
 📘 Aula de inglês do zero para jovens e adultos (A1). Tema: a família.
 
@@ -38,7 +38,7 @@ Você tem irmãos ou irmãs? Escreva em inglês nos comentários!
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: قصة إنجليزية بطيئة: من هذا الرجل في الصورة؟ (العائلة) | دورة الإنجليزية A1 #5
+TITLE: صورة في فستانها! من هذا الرجل؟ | قصة إنجليزية بطيئة | دورة الإنجليزية A1 #5
 DESCRIPTION:
 📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: العائلة.
 
@@ -51,7 +51,7 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Cerita Bahasa Inggris Pelan: Siapa Laki-laki di Foto Ini? (Keluarga) | Kursus Bahasa Inggris A1 #5
+TITLE: Ada Foto di Gaunnya! Siapa Pria Ini? | Cerita Inggris Pelan | Kursus Bahasa Inggris A1 #5
 DESCRIPTION:
 📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: keluarga.
 
