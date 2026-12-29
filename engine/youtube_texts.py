@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt; on a public video it only adds the 'how it is made' line (NOTE) when nothing else in the description differs. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt; on a public video it only adds the 'how it is made' line (NOTE) when nothing else in the description differs. A public video listed in videos/refresh.json (only after the owner said yes) also gets a new title and description. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -70,6 +70,7 @@ def main():
     if not ids: print('No videos on the channel yet.');return 0
     eps=[];bad=0;done=0;f=os.path.join(ROOT,'schedule.json');plan=json.load(open(f)) if os.path.exists(f) else {};f=os.path.join(ROOT,'titles.json');names=json.load(open(f,encoding='utf-8')) if os.path.exists(f) else {}
     f=os.path.join(ROOT,'hold.json');hold=set(json.load(open(f))) if os.path.exists(f) else set()
+    f=os.path.join(ROOT,'refresh.json');again=set(json.load(open(f))) if os.path.exists(f) else set()
     f=os.path.join(ROOT,'remove.json');gone=set(json.load(open(f))) if os.path.exists(f) else set()
     for v in call('GET','videos',part='snippet,localizations,status',id=','.join(ids)).get('items',[]):
         if v['id'] in gone:
@@ -119,7 +120,8 @@ def main():
         try:
             f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];f=os.path.join(ROOT,pre+'_Description.txt');text=open(f,encoding='utf-8').read().strip() if os.path.exists(f) else s.get('description','')
             ren=st.get('privacyStatus')=='private' and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want))
-            if st.get('privacyStatus')=='public' and NOTE in text and NOTE not in s.get('description','') and plain(text)==plain(s.get('description','')) and len(text)<=4900: ren=True;want=s['title']
+            if st.get('privacyStatus')=='public' and pre in again and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want)): ren=True
+            elif st.get('privacyStatus')=='public' and NOTE in text and NOTE not in s.get('description','') and plain(text)==plain(s.get('description','')) and len(text)<=4900: ren=True;want=s['title']
             if ren: loc={};s['title']=want;s['description']=text
             f=os.path.join(ROOT,pre+'_Translations.txt')
             if ren: new={l:dict(title=t,description=d+tail(text)) for l,(t,d) in translations(f).items()} if os.path.exists(f) else {}

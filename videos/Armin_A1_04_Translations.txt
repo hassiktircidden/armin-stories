@@ -1,6 +1,8 @@
 LANGUAGE: Turkish
-TITLE: Yanlış Numara! 📱 Yavaş İngilizce Hikaye: İsimler ve Telefon Numaraları | A1 İngilizce Kursu #4
+TITLE: Yavaş İngilizce Hikaye: Yanlış Numara! (İsimler ve Telefon Numaraları) | A1 İngilizce Kursu #4
 DESCRIPTION:
+📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: isimler ve telefon numaraları.
+
 Saat geç ve yağmur yağıyor. Armin'in telefonunda bir mesaj var: "Kapındayım. Neredesin?" Ama kapısında kimse yok! Bir şoförün elinde "Anna" için beyaz bir gelinlik var ve düğün yarın. Bu yanlış numara. Armin doğru ismi bulabilecek mi?
 Yavaş ve kolay bir hikayeyle ad ve soyadını, "How do you spell that?" sorusunu, telefon numaralarını ve e-posta adreslerini öğren (A1).
 Adın ne ve nasıl yazılıyor? Yorumlarda bize İngilizce yaz! (Lütfen telefon numarası ve e-posta adresi yazma.)
@@ -10,8 +12,10 @@ Adın ne ve nasıl yazılıyor? Yorumlarda bize İngilizce yaz! (Lütfen telefon
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: ¡Número equivocado! 📱 Historia en inglés lento: nombres y teléfonos | Curso de inglés A1 #4
+TITLE: Historia en inglés lento: ¡Número equivocado! (nombres y teléfonos) | Curso de inglés A1 #4
 DESCRIPTION:
+📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: nombres y teléfonos.
+
 Es tarde y está lloviendo. Hay un mensaje en el teléfono de Armin: "Estoy en tu puerta. ¿Dónde estás?" ¡Pero no hay nadie en su puerta! Una conductora tiene un vestido de novia blanco para "Anna", y la boda es mañana. Es el número equivocado. ¿Puede Armin encontrar el nombre correcto?
 Aprende el nombre y el apellido, "How do you spell that?", los números de teléfono y las direcciones de correo con una historia lenta y fácil para principiantes (A1).
 ¿Cuál es tu nombre y cómo se escribe? ¡Escríbelo en inglés en los comentarios! (Por favor, sin números de teléfono ni correos.)
@@ -21,8 +25,10 @@ Aprende el nombre y el apellido, "How do you spell that?", los números de telé
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: Número errado! 📱 História em inglês lento: nomes e telefones | Curso de inglês A1 #4
+TITLE: História em inglês lento: Número errado! (nomes e telefones) | Curso de inglês A1 #4
 DESCRIPTION:
+📘 Aula de inglês do zero para jovens e adultos (A1). Tema: nomes e telefones.
+
 É tarde e está chovendo. Há uma mensagem no telefone do Armin: "Estou na sua porta. Onde você está?" Mas não há ninguém na porta dele! Uma motorista tem um vestido de noiva branco para a "Anna", e o casamento é amanhã. É o número errado. Será que Armin encontra o nome certo?
 Aprenda nome e sobrenome, "How do you spell that?", números de telefone e endereços de e-mail com uma história lenta e fácil para iniciantes (A1).
 Qual é o seu primeiro nome e como se escreve? Escreva em inglês nos comentários! (Por favor, sem números de telefone e sem e-mails.)
@@ -32,8 +38,10 @@ Qual é o seu primeiro nome e como se escreve? Escreva em inglês nos comentári
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: الرقم الخطأ! 📱 قصة إنجليزية بطيئة: الأسماء وأرقام الهواتف | دورة الإنجليزية A1 #4
+TITLE: قصة إنجليزية بطيئة: الرقم الخطأ! (الأسماء وأرقام الهواتف) | دورة الإنجليزية A1 #4
 DESCRIPTION:
+📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: الأسماء وأرقام الهواتف.
+
 الوقت متأخر والمطر ينزل. هناك رسالة على هاتف أرمين: "أنا عند بابك. أين أنت؟" لكن لا يوجد أحد عند بابه! مع سائقة فستان زفاف أبيض لـ"آنا"، والزفاف غدًا. إنه الرقم الخطأ. هل يجد أرمين الاسم الصحيح؟
 تعلّم الاسم الأول واسم العائلة و "How do you spell that?" وأرقام الهواتف وعناوين البريد الإلكتروني مع قصة بطيئة وسهلة للمبتدئين (A1).
 ما اسمك الأول، وكيف تتهجّاه؟ اكتب لنا بالإنجليزية في التعليقات! (من فضلك، بدون أرقام هواتف وبدون بريد إلكتروني.)
@@ -43,8 +51,10 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Salah Nomor! 📱 Cerita Bahasa Inggris Pelan: Nama dan Nomor Telepon | Kursus Bahasa Inggris A1 #4
+TITLE: Cerita Bahasa Inggris Pelan: Salah Nomor! (Nama dan Nomor Telepon) | Kursus Bahasa Inggris A1 #4
 DESCRIPTION:
+📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: nama dan nomor telepon.
+
 Hari sudah larut, dan hujan turun. Ada pesan di telepon Armin: "Saya di depan pintumu. Kamu di mana?" Tapi tidak ada siapa-siapa di depan pintunya! Seorang sopir membawa gaun pengantin putih untuk "Anna", dan pernikahannya besok. Ini nomor yang salah. Bisakah Armin menemukan nama yang benar?
 Pelajari nama depan dan nama keluarga, "How do you spell that?", nomor telepon, dan alamat email dengan cerita yang pelan dan mudah untuk pemula (A1).
 Siapa nama depanmu, dan bagaimana mengejanya? Tulis dalam bahasa Inggris di kolom komentar! (Tolong jangan tulis nomor telepon dan email.)

@@ -1,6 +1,8 @@
 LANGUAGE: Turkish
-TITLE: Bu Benim Çantam Değil! 🧳 Yavaş İngilizce Hikaye: Ülkeler | A1 İngilizce Kursu #1
+TITLE: Yavaş İngilizce Hikaye: Bu Benim Çantam Değil! (Ülkeler) | A1 İngilizce Kursu #1
 DESCRIPTION:
+📘 Gençler ve yetişkinler için sıfırdan İngilizce dersi (A1). Konu: ülkeler.
+
 Armin havaalanında bir bavul açıyor. Kırmızı ayakkabılar mı? Kırmızı bir burun mu? Bir tavuk mu? Bu onun çantası değil! Otobüsü 20 dakika sonra. Bavulun sahibini bulabilecek mi?
 Yavaş ve kolay bir hikayeyle 12 ülkeyi, "I am", "You are" ve "Where are you from?" kalıplarını öğren (A1).
 Sen nerelisin? Yorumlarda bize İngilizce yaz!
@@ -10,8 +12,10 @@ Sen nerelisin? Yorumlarda bize İngilizce yaz!
 🎨 Hikayelerimiz özgündür. Sesler ve çizimler bilgisayarla yapılmıştır.
 
 LANGUAGE: Spanish
-TITLE: ¡Esta no es mi maleta! 🧳 Historia en inglés lento: países | Curso de inglés A1 #1
+TITLE: Historia en inglés lento: ¡Esta no es mi maleta! (países) | Curso de inglés A1 #1
 DESCRIPTION:
+📘 Clase de inglés desde cero para jóvenes y adultos (A1). Tema: los países.
+
 Armin abre una maleta en el aeropuerto. ¿Zapatos rojos? ¿Una nariz roja? ¿Un pollo? ¡No es su maleta! Su autobús sale en 20 minutos. ¿Encontrará al dueño?
 Aprende 12 países y practica "I am", "You are" y "Where are you from?" con una historia lenta y fácil para principiantes (A1).
 ¿De dónde eres? ¡Escríbelo en inglés en los comentarios!
@@ -21,8 +25,10 @@ Aprende 12 países y practica "I am", "You are" y "Where are you from?" con una 
 🎨 Nuestras historias son originales. Las voces y los dibujos están hechos con ordenador.
 
 LANGUAGE: Portuguese
-TITLE: Esta mala não é minha! 🧳 História em inglês lento: países | Curso de inglês A1 #1
+TITLE: História em inglês lento: Esta mala não é minha! (países) | Curso de inglês A1 #1
 DESCRIPTION:
+📘 Aula de inglês do zero para jovens e adultos (A1). Tema: os países.
+
 Armin abre uma mala no aeroporto. Sapatos vermelhos? Um nariz vermelho? Uma galinha? Esta não é a mala dele! O ônibus sai em 20 minutos. Será que ele encontra o dono?
 Aprenda 12 países e pratique "I am", "You are" e "Where are you from?" com uma história lenta e fácil para iniciantes (A1).
 De onde você é? Escreva em inglês nos comentários!
@@ -32,8 +38,10 @@ De onde você é? Escreva em inglês nos comentários!
 🎨 Nossas histórias são originais. As vozes e os desenhos são feitos com computador.
 
 LANGUAGE: Arabic
-TITLE: هذه ليست حقيبتي! 🧳 قصة إنجليزية بطيئة: الدول | دورة الإنجليزية A1 #1
+TITLE: قصة إنجليزية بطيئة: هذه ليست حقيبتي! (الدول) | دورة الإنجليزية A1 #1
 DESCRIPTION:
+📘 درس إنجليزي من الصفر للشباب والكبار (A1). الموضوع: الدول.
+
 يفتح أرمين حقيبة في المطار. حذاء أحمر؟ أنف أحمر؟ دجاجة؟ هذه ليست حقيبته! حافلته بعد 20 دقيقة. هل يجد صاحب الحقيبة؟
 تعلّم أسماء 12 دولة وتدرّب على "I am" و "You are" و "Where are you from?" مع قصة بطيئة وسهلة للمبتدئين (A1).
 من أين أنت؟ اكتب لنا بالإنجليزية في التعليقات!
@@ -43,8 +51,10 @@ DESCRIPTION:
 🎨 قصصنا أصلية. الأصوات والرسوم مصنوعة بالكمبيوتر.
 
 LANGUAGE: Indonesian
-TITLE: Ini Bukan Tasku! 🧳 Cerita Bahasa Inggris Pelan: Negara | Kursus Bahasa Inggris A1 #1
+TITLE: Cerita Bahasa Inggris Pelan: Ini Bukan Tasku! (Negara) | Kursus Bahasa Inggris A1 #1
 DESCRIPTION:
+📘 Pelajaran bahasa Inggris dari nol untuk remaja dan dewasa (A1). Topik: negara.
+
 Armin membuka koper di bandara. Sepatu merah? Hidung merah? Ayam? Ini bukan tasnya! Busnya berangkat 20 menit lagi. Bisakah dia menemukan pemiliknya?
 Pelajari 12 negara dan latih "I am", "You are", dan "Where are you from?" dengan cerita yang pelan dan mudah untuk pemula (A1).
 Kamu dari mana? Tulis dalam bahasa Inggris di kolom komentar!

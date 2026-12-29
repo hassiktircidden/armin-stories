@@ -10,3 +10,24 @@ def topicbox(c,n,topic,grammar=''):
     rr(c,60,722,370,130,34,'#ffd84d');T(c,'LESSON %d'%n,245,788,62,'#1d2b45')
     rr(c,60,806,640,226,40,'#1d2b45');T(c,topic,380,900 if grammar else 948,fit(topic,86,570),'#ffffff')
     if grammar: T(c,grammar,380,990,fit(grammar,66,570),'#ffd84d')
+
+def lesson(c,n,topic,lines,hook,top,bottom,people):
+    """Cover since 29 December 2026: it must look like an English lesson for teenagers and adults, not like a children's cartoon.
+    lines: two lists of (text,colour), the grammar pattern, the biggest thing on the cover. hook: the story sentence in the speech bubble, one or two lines. people(c): draws the right side (x over 1080)."""
+    import bg
+    bg.grad(c,0,0,1920,1080,top,bottom);people(c)
+    rr(c,0,0,1920,170,0,'#101a2e');rr(c,50,30,190,112,26,'#d6293a');T(c,'A1',145,115,84,'#ffffff')
+    c.select_font_face('Poppins',0,1);c.set_font_size(84);c.move_to(285,115);c.set_source_rgb(1,1,1);c.show_text('SLOW ENGLISH  |  LESSON %d'%n)
+    def width(L,z): c.set_font_size(z);return sum(c.text_extents(t)[4] for t,_ in L)
+    z=min(250,*(250*960/width(L,250) for L in lines))
+    for L,y in zip(lines,(455,735)):
+        x=60;c.set_font_size(z)
+        for t,h in L:
+            c.move_to(x,y);c.text_path(t);c.set_line_join(1);c.set_source_rgb(.06,.10,.18);c.set_line_width(30);c.stroke_preserve();r=[int(h[i:i+2],16)/255 for i in(1,3,5)];c.set_source_rgb(*r);c.fill();x+=c.text_extents(t)[4]
+    c.set_font_size(92);w=c.text_extents(topic)[4];k=min(1,800/w);rr(c,60,860,w*k+110,150,36,'#ffd84d');T(c,topic,60+(w*k+110)/2,968,92*k,'#101a2e')
+def bubble(c,lines,x,y,tx,ty,z=62):
+    """speech bubble with its middle at x,y and its point at tx,ty"""
+    c.select_font_face('Poppins',0,1);c.set_font_size(z);w=max(c.text_extents(t)[4] for t in lines)+80;h=len(lines)*z*1.2+50
+    c.move_to(x-45,y+h/2-8);c.line_to(tx,ty);c.line_to(x+45,y+h/2-8);c.close_path();c.set_source_rgb(1,1,1);c.fill()
+    rr(c,x-w/2,y-h/2,w,h,40,'#ffffff')
+    for i,t in enumerate(lines): T(c,t,x,y-h/2+25+z*(1.0+1.2*i),z,'#101a2e')
