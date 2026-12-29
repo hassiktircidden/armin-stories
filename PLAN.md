@@ -8,7 +8,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 02 | Learn Jobs and He is / She is with a Story \| A1 English #2 | Who is the real teacher at the new school? | planned 2026-12-28 |
 | 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | planned 2026-12-29 |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | planned 2026-12-30 |
-| 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | to do |
+| 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | finished, upload moved to 2026-12-29 11:20, public date 2026-12-31 (not confirmed yet) |
 | 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | to do |
 | 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | to do |
 | 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | to do |
@@ -48,6 +48,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 Lesson 2: its online test is online since 27 December 2026.
 Lesson 3: its online test is online since 28 December 2026.
 Lesson 4: its online test is online since 28 December 2026.
+Lesson 5: its online test is online since 29 December 2026. The video is finished and all files are in videos/. Do NOT make it again. The first upload on 29 December at 03:21 failed ("Quota exceeded ... Video Uploads per day", the limit of Metricool's own app); nothing reached YouTube. The same Metricool post was moved to 11:20. If it is PUBLISHED with a YouTube id and the workflow log says "scheduled for 2026-12-31T13:00:00Z", set the row to `planned 2026-12-31`. If it shows ERROR again, move that same post once more to a time after 11:20 Istanbul; never create a second post for it.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
