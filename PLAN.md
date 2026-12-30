@@ -9,7 +9,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | planned 2026-12-29 |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | planned 2026-12-30 |
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | planned 2026-12-31 |
-| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | to do |
+| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-01 (upload waits for 30 Dec 11:20, Metricool limit) |
 | 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | to do |
 | 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | to do |
 | 09 | Learn Places in Town and There is / There are with a Story \| A1 English #9 | Where is the X on the map? | to do |
@@ -49,6 +49,7 @@ Lesson 2: its online test is online since 27 December 2026.
 Lesson 3: its online test is online since 28 December 2026.
 Lesson 4: its online test is online since 28 December 2026.
 Lesson 5: its online test is online since 29 December 2026.
+Lesson 6: its online test is online since 30 December 2026.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
