@@ -1,47 +1,65 @@
-import sys,os,importlib
-N=int(sys.argv[1]);R='/home/claude/armin-stories'
-W='/home/claude/work/cov/%02d'%N
+"""Covers of lessons 1 to 5 in the same style as from lesson 6 on (owner's wish, 30 December 2026):
+the place of the story, darker, behind two big faces, two speech bubbles, one important thing in the middle.
+usage: python3 engine/cover_examples.py N  -> /home/claude/work/cov/Armin_A1_0N_Thumbnail.jpg"""
+import sys,os,ast,types
+N=int(sys.argv[1]);R='/home/claude/armin-stories';W='/home/claude/work/cov/%02d'%N
 os.system(f'rm -rf {W}; mkdir -p {W}/st; cp -r {R}/engine/. {W}/; cp {R}/episodes/%02d/*.py {W}/'%N)
 open(W+'/tl.json','w').write('{"segs":[],"total":1}')
-os.chdir(W);sys.path.insert(0,W);sys.argv=['x']
-import cairocffi as cairo,cv2,numpy as np,math
-import cover,re,types,cairosvg,io
+os.chdir(W)
+import soundfile,numpy;soundfile.write('voice.wav',numpy.zeros(48000),24000)   # empty voice, base.py wants one
+sys.path.insert(0,W)
+import cairocffi as cairo,cv2,numpy as np,math,random,re,cairosvg,io
+import cover,bg,rig
 from rig import *
-import bg
-from bg import T
-src=open('base.py').read().split('\n');g=dict(globals())
-exec('\n'.join(l for l in src if 0),g)
-a=[i for i,l in enumerate(src) if l.startswith('def flag') or l.startswith('def dflag') or l.startswith('_F') or l.startswith('FL')]
-code=[]
-for i in a:
-    j=i+1
-    while j<len(src) and src[j].startswith(' '): j+=1
-    code+=src[i:j]
-exec('\n'.join(code),globals());B=types.SimpleNamespace(dflag=dflag)
-Y='#ffd84d';Wh='#ffffff'
-s=cairo.ImageSurface(cairo.FORMAT_RGB24,1920,1080);c=cairo.Context(s)
+from bg import T,txt
+from parts import *
+from things import *
+def grab(f,names):
+    """take single drawing functions out of a file without running the rest"""
+    src=open(f).read()
+    for n in ast.parse(src).body:
+        nm=n.name if isinstance(n,ast.FunctionDef) else n.targets[0].id if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) else ''
+        if nm in names: exec(compile(ast.Module([n],[]),f,'exec'),globals())
+grab('base.py',{'flag','dflag','_F','FL'})
+B=types.SimpleNamespace(dflag=globals().get('dflag'))
+Y='#ffd84d'
+def place(c,fn,x,y,z,dark='#141a30',a=.45):
+    c.save();c.translate(x,y);c.scale(z,z);fn(c);c.restore();rr(c,0,0,1920,1080,0,dark,a);bg.lampglow(c,1000,420,900,.3)
+def two(c,a,b,tx=540):
+    cover.bubble(c,a,560,335,tx,580,128);cover.bubble(c,b,1440,215,1500,540,128)
+def disc(c,x,y,r,fn,p='#cfe6e4',q='#8fc0b8'):
+    ell(c,x,y,r+12,r+12,'#ffffff');c.save();c.new_path();c.arc(x,y,r,0,2*math.pi);c.clip();bg.grad(c,x-r-5,y-r-5,2*r+10,2*r+10,p,q);fn(c);c.restore()
 def p1(c):
-    person(c,'Armin',1500,1690,2.55,face=-1,pose='self',mood='wow',t=1.05,look=-1)
-    q=open('ep.py').read();i=q.index('def shoe');exec(q[i:q.index('def chicken')],globals())
-    rr(c,1150,820,740,330,40,'#23262f');rr(c,1190,858,660,300,24,'#d9ccb4');shoe(c,1385,1010,.95);shoe(c,1690,1010,.95)
+    grab('ep.py',{'shoe'});place(c,bg.baggage,-250,-170,1.3)
+    person(c,'Armin',540,1830,2.3,face=1,pose='rest',mood='wow',t=1.05,look=1)
+    person(c,'Adam',1510,1900,2.05,face=-1,pose='rest',mood='serious',t=1.2,look=-1)
+    disc(c,1010,670,195,lambda c:(shoe(c,985,625,.72),shoe(c,1040,745,.72)),'#f3e6c4','#d9c48f')
+    two(c,["This isn't",'my bag!'],["I'm not",'a clown!'])
 def p2(c):
-    person(c,'Omar',1250,1650,2.2,face=1,pose='self',mood='happy',t=1.2)
-    person(c,'Armin',1650,1850,2.65,face=-1,pose='rest',mood='wow',t=1.2,look=-1)
+    place(c,bg.classB,-250,-150,1.3)
+    person(c,'Armin',540,1830,2.3,face=1,pose='rest',mood='wow',t=1.05,look=1)
+    person(c,'Omar',1500,1850,2.2,face=-1,pose='rest',mood='serious',t=1.2,look=-1)
+    two(c,["I'm the",'teacher!'],["No! I'm the",'teacher!'])
 def p3(c):
-    B.dflag(c,'it',1130,60,300);B.dflag(c,'br',1560,60,300)
-    person(c,'Leo',1690,1760,2.3,face=-1,pose='rest',mood='serious',t=1.2)
-    person(c,'Armin',1250,1800,2.4,face=1,pose='rest',mood='wow',t=1.05,look=1)
+    place(c,bg.cafe,-250,-318,1.3)
+    person(c,'Armin',540,1830,2.3,face=1,pose='rest',mood='wow',t=1.05,look=1)
+    person(c,'Carla',1510,1820,2.25,face=-1,pose='rest',mood='sad',t=1.2,look=-1)
+    B.dflag(c,'it',860,540,300);B.dflag(c,'br',900,700,300)
+    two(c,['One team,','two flags?'],["It isn't",'so easy!'])
 def p4(c):
-    person(c,'Grace',1700,1700,2.05,face=-1,pose='phone',mood='nervous',t=1.2)
-    person(c,'Armin',1260,1800,2.5,face=1,pose='phone',mood='wow',t=1.05,look=1)
+    grab('ep.py',{'gown','box'});place(c,bg.parkstreet,-330,-300,1.3,'#10122c',.35)
+    person(c,'Grace',540,1850,2.2,face=1,pose='rest',mood='nervous',t=1.05,look=1)
+    person(c,'Armin',1510,1850,2.3,face=-1,pose='rest',mood='wow',t=1.2,look=-1)
+    disc(c,1010,670,200,lambda c:gown(c,1010,600,.85),'#cdbfe8','#8f78bd')
+    two(c,['Are you','Anna?'],['Wrong','number!'],470)
 def p5(c):
-    q=open('ep.py').read();i=q.index('def photo_');exec(q[i:q.index('def staff')],globals())
-    photo_(c,1600,390,.78,.05)
-    person(c,'Bride',1290,1880,2.5,face=1,pose='rest',mood='wow',t=1.05,look=1)
-D={1:('Countries','I am / You are',('NOT MY','BAG!'),'#2a6f97','#12304f',p1),
-2:('Jobs','He is / She is',('THE REAL','TEACHER?'),'#2f7d6c','#143a35',p2),
-3:('Nationalities','We are',('ONE TEAM','TWO FLAGS?'),'#3b66b0','#17295a',p3),
-4:('Names & Phone Numbers','',('WRONG','NUMBER!'),'#6a4391','#2b1a45',p4),
-5:('Family','my / his / her',('WHO IS','THIS MAN?'),'#1f7f88','#0b3a45',p5)}
-t,g_,l,a,b,p=D[N];cover.story(c,N,t,g_,l,a,b,p)
-s.write_to_png('t.png');im=cv2.resize(cv2.imread('t.png'),(1280,720),interpolation=cv2.INTER_AREA);cv2.imwrite('/home/claude/work/cov/Armin_A1_%02d_Thumbnail.jpg'%N,im,[1,93])
+    grab('ep.py',{'photo_'});place(c,bg.farm,-250,-170,1.3,'#0f2a30',.38)
+    person(c,'Bride',540,1830,2.25,face=1,pose='rest',mood='wow',t=1.05,look=1)
+    person(c,'Groom',1510,1870,2.2,face=-1,pose='rest',mood='serious',t=1.2,look=-1)
+    photo_(c,1010,640,.56,.05)
+    two(c,['Who is','this man?'],['Is he your','husband?'])
+D={1:('Countries','I am / You are',p1),2:('Jobs','He is / She is',p2),3:('Nationalities','We are',p3),4:('Names & Phone Numbers','',p4),5:('Family','my / his / her',p5)}
+if __name__=='__main__':
+    s=cairo.ImageSurface(cairo.FORMAT_RGB24,1920,1080);c=cairo.Context(s)
+    t,g_,p=D[N];cover.story(c,N,t,g_,(' ',' '),'#2a3a5c','#12182c',p)
+    s.write_to_png('t.png');im=cv2.resize(cv2.imread('t.png'),(1280,720),interpolation=cv2.INTER_AREA);cv2.imwrite('/home/claude/work/cov/Armin_A1_%02d_Thumbnail.jpg'%N,im,[1,93])
