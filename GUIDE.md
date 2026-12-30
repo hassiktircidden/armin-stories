@@ -43,6 +43,8 @@ If something breaks, the channel must still have videos for 3 days. This is newe
   6. One personal question to answer with today's grammar, then the next lesson in one sentence.
   Episode 2 already has parts 2 to 6: function lesson() in ep.py (shots sum1 to sum3, say0 to say5, talk0 to talk3, score, bigtest) and quiz1 to quiz5, silent music in mix.py. Reuse and adapt them, with a new look or idea now and then.
 
+The daily run starts at 11:10 Istanbul since 30 December 2026 (before: 02:43 at night), with the owner's yes, so that the upload, the workflow log and a second lesson fit into the same run. Older texts that say "night run" mean this run.
+
 ## Steps
 1. `bash engine/new.sh NN`, then work in /home/claude/work/NN. It holds a copy of the last episode.
 2. Write script.txt. `#n` scene, `@shot` or `@shot:Name` (close-up), `!1.5` extra pause, `Speaker: text`. Speakers and voices are in tts.py (V); add new ones there and in rig.py (K).

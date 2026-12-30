@@ -91,3 +91,5 @@ Lesson 6: its online test is online since 30 December 2026.
 - 38: party, snacks, drinks, dessert, sandwiches, salad, fruit, play games, listen to music, talk to friends, dance. I'm going to..., isn't going to.
 - 39: spring, summer, autumn, winter; next week / month / year, in March, on 5 May, for three days. Are you going to...? What are you going to do?
 - 40: Would you like to come? Would you like to have dinner with us? I'd love to, thanks. That would be great. Sorry, I can't, because... Let's meet at 12.
+
+OPEN on 30 December 2026: lesson 6 is finished and waits in Metricool as a private upload for 30 December 11:20 (post uuid -2703122112420426751; do not create a second one). The run of 11:10 that day first waits for it, starts the workflow, confirms 2027-01-01 16:00, 6 subtitles and 5 titles in the log, sets row 06 to `planned 2027-01-01`, deletes this paragraph, and only then makes lesson 7 (idea in episodes/06/notes.txt).
