@@ -4,7 +4,8 @@ V=dict(N='af_heart',Armin='am_michael',Jack='bm_george',Emma='bf_alice',Marco='a
 V.update(Enzo='bm_george',Carla='af_nova',Leo='am_fenrir');V['Emma']='bf_alice';V['Omar']='bm_fable'
 V.update(Grace='af_aoede',Black='am_onyx',Hanna='af_bella',Liam='bm_lewis')
 V.update(Mary='af_sarah')  # lesson 5: Hanna's mother
-PT=dict(Mary=.92,Black=.96)
+V.update(Dora='bf_isabella',Station='af_nova')  # lesson 6
+PT=dict(Mary=.92,Black=.96,Dora=.93)
 C=[('Turkey','Turkish'),('the UK','British'),('Ireland','Irish'),('Italy','Italian'),('Germany','German'),('Poland','Polish'),('Sweden','Swedish'),('Portugal','Portuguese'),('Greece','Greek'),('Spain','Spanish'),('Russia','Russian'),('Japan','Japanese'),('China','Chinese'),('India','Indian'),('Vietnam','Vietnamese'),('Egypt','Egyptian'),('Nigeria','Nigerian'),('Australia','Australian'),('the US','American'),('Mexico','Mexican'),('Brazil','Brazilian'),('Argentina','Argentinian'),('Colombia','Colombian')]
 DW='zero one two three four five six seven eight nine'.split()
 def speak(x):

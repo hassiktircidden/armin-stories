@@ -521,3 +521,120 @@ def blackroom(c):
     window(c,160,150,320,340);shelf(c,1360,250,430,seed=31);shelf(c,1360,390,430,seed=36)
     shadowbox(c,700,120,440,300);rr(c,700,120,440,300,8,'#6b4a34');rr(c,722,142,396,256,3,'#a9d8ea');rr(c,722,300,396,98,0,'#3f7fa8');poly(c,[(800,300),(1040,300),(1010,340),(830,340)],'#c8553d');rr(c,880,250,90,50,3,'#ffffff');rr(c,905,214,22,40,3,'#1d2b45');cloud(c,1040,190,.6)
     ell(c,960,968,620,40,'#1c2340',.14);rr(c,40,560,420,250,44,'#7a5a6a');rr(c,20,650,90,170,34,'#6b4d5c');rr(c,390,650,90,170,34,'#6b4d5c');plant(c,1830,770,1.2);vignette(c,.24)
+# ---- lesson 6: the train station and the Lost and Found office ----
+def soft(c,x,y,rx,ry,a=.18): ell(c,x,y,rx,ry,'#10182c',a*.5);ell(c,x,y,rx*.82,ry*.8,'#10182c',a*.5)
+def carton(c,x,y,w,h,cl='#c99a63',tape=True,open_=False,lab=True):
+    """storage box, base at y, x is the middle"""
+    d=h*.16;poly(c,[(x-w/2,y-h),(x+w/2,y-h),(x+w/2-w*.07,y-h-d),(x-w/2+w*.07,y-h-d)],shade(cl,1.12) if not open_ else shade(cl,.55))
+    grad(c,x-w/2,y-h,w,h,cl,shade(cl,.86));rr(c,x-w/2,y-h,w,max(2,h*.05),0,shade(cl,.8))
+    if open_:
+        poly(c,[(x-w/2,y-h),(x-w/2+w*.07,y-h-d),(x-w/2-w*.12,y-h-d*2.1),(x-w/2-w*.18,y-h-d*1.1)],shade(cl,1.1));poly(c,[(x+w/2,y-h),(x+w/2-w*.07,y-h-d),(x+w/2+w*.12,y-h-d*2.1),(x+w/2+w*.18,y-h-d*1.1)],shade(cl,1.1))
+    elif tape: rr(c,x-w*.07,y-h,w*.14,h*.34,0,shade(cl,1.18),.8)
+    if lab: rr(c,x-w*.36,y-h*.42,w*.3,h*.24,2,'#fffaf0');rr(c,x-w*.33,y-h*.35,w*.22,h*.035,0,'#8a93a8');rr(c,x-w*.33,y-h*.28,w*.15,h*.035,0,'#8a93a8')
+def traincar(c,x,y,w=1500,s=1,door=1,cl='#2f6f9f',n=5,win=None):
+    """side of a train, wheels on y, left edge x. door: 1 closed, 0 open. win: list of functions for the windows"""
+    c.save();c.translate(x,y);c.scale(s,s);grad(c,0,-560,w,500,'#f4f1ea','#d9d6cc');rr(c,0,-585,w,40,18,'#8b94a3');rr(c,0,-190,w,130,0,cl);rr(c,0,-204,w,14,0,'#ffd84d');rr(c,0,-70,w,40,0,'#2a2f3a')
+    for q in range(int(w//330)): X=110+q*330;ell(c,X,-22,42,42,'#1b1f28');ell(c,X,-22,22,22,'#8b94a3')
+    for i in range(n):
+        X=60+i*(w-120)/n;W_=(w-120)/n-50
+        if i==n-1:
+            rr(c,X+10,-505,W_-10,450,12,shade(cl,.9));g=(1-door)*(W_-50)
+            rr(c,X+22,-493,W_-34,430,8,'#20293a');c.save();c.rectangle(X+22,-493,W_-34,430);c.clip();rr(c,X+22-g,-493,(W_-34)/2-2,430,6,shade(cl,1.1));rr(c,X+22+(W_-34)/2+2+g,-493,(W_-34)/2,430,6,shade(cl,1.1));[rr(c,X+22+q*(W_-34)/2+18+(g if q else -g),-460,(W_-34)/2-36,210,10,'#a9d3e2') for q in(0,1)];c.restore()
+        else:
+            rr(c,X-10,-480,W_+20,250,22,'#8b94a3');rr(c,X,-470,W_,230,16,'#7fb4cb');c.save();rr(c,X,-470,W_,230,16);c.clip();grad(c,X,-470,W_,230,'#9fcbdc','#5f93ab')
+            if win and win[i]: win[i](X,W_)
+            else: poly(c,[(X+20,-240),(X+110,-470),(X+170,-470),(X+80,-240)],'#ffffff',.18)
+            c.restore()
+    for q in range(1,n): X=60+q*(w-120)/n-27;line(c,[(X,-540),(X,-70)],'#bdb9ad',3)
+    c.restore()
+def station(c,train=True):
+    grad(c,0,0,1920,740,'#e9dfcd','#d8c9b0')
+    # glass roof and arches with the platform behind
+    for i in range(5):
+        x=20+i*384;c.save();c.new_path();c.move_to(x,690);c.line_to(x,330);c.curve_to(x,90,x+330,90,x+330,330);c.line_to(x+330,690);c.close_path();c.clip();grad(c,x,80,330,610,'#a9d6ea','#eaf4f0');cloud(c,x+120+i*22,200,.7)
+        r=random.Random(i+3);q=x
+        while q<x+330: ww=r.randint(44,80);hh=r.randint(60,180);rr(c,q,470-hh,ww,hh+40,0,['#a9c6cf','#97b8c4','#bcd2d5'][r.randint(0,2)]);[rr(c,q+8+a*18,480-hh+b*26,9,14,1,'#e8f2f2',.8) for a in range(ww//20) for b in range(hh//30)];q+=ww
+        rr(c,x,500,330,200,0,'#b7b2a8');c.restore()
+    if train:
+        c.save();c.new_path()
+        for i in range(5): x=20+i*384;c.rectangle(x,330,330,345)
+        c.clip();traincar(c,-40,712,2100,.62,n=9);c.restore()
+    for i in range(5):
+        x=20+i*384;c.new_path();c.move_to(x,690);c.line_to(x,330);c.curve_to(x,90,x+330,90,x+330,330);c.line_to(x+330,690);col(c,'#8a6a4a');c.set_line_width(16);c.stroke();line(c,[(x+165,152),(x+165,690)],'#8a6a4a',7);line(c,[(x,330),(x+330,330)],'#8a6a4a',7)
+        for a in(.25,.5,.75): an=PI+a*PI;line(c,[(x+165,330),(x+165+math.cos(an)*158,330+math.sin(an)*172)],'#8a6a4a',5)
+    for i in range(6): x=-34+i*384;rr(c,x,120,50,590,6,'#cbb795');rr(c,x-10,108,70,26,6,'#b59f7b');rr(c,x-10,676,70,30,4,'#b59f7b');rr(c,x+36,134,14,542,0,'#10182c',.08)
+    rr(c,0,0,1920,96,0,'#c2ad89');rr(c,0,88,1920,12,0,'#a58d68')
+    # clock and board
+    rr(c,640,24,640,150,14,'#1c2536');rr(c,652,36,616,126,8,'#101827');T(c,'TRAINS',750,86,40,'#ffd84d');rr(c,672,104,150,34,4,'#26324a');T(c,'THE SEA',1040,86,40,'#ffffff');T(c,'THE CITY',1040,142,34,'#8fa0bd')
+    # shop on the left side, bench, floor
+    grad(c,0,706,1920,374,'#cfc3b0','#a99a83')
+    for i in range(-6,24): line(c,[(960+(i-8)*130,708),(960+(i-8)*340,1080)],'#b8aa93',3,.8)
+    for y in(752,824,930): line(c,[(0,y),(1920,y)],'#b8aa93',3,.8)
+    rr(c,0,700,1920,10,0,'#9a8765');glow(c,[(200,710),(560,710),(980,1080),(420,1080)],.26);glow(c,[(1000,710),(1330,710),(1900,1080),(1400,1080)],.22)
+    for x in(250,1650):
+        soft(c,x,806,170,14);rr(c,x-160,716,320,20,8,'#8a5a3c');rr(c,x-160,640,320,16,6,'#8a5a3c');rr(c,x-160,668,320,16,6,'#8a5a3c');[line(c,[(x+q,640),(x+q,800)],'#4a5160',9) for q in(-130,130)]
+    crowd(c,[36,1886],728,.5,21);vignette(c,.2)
+def racks(c,x,w,y0,y1,rows,seed=1,back='#6f7f86',blue=None,obj=None):
+    """shelves full of lost things"""
+    r=random.Random(seed);rr(c,x,y0,w,y1-y0,4,shade(back,.62));h=(y1-y0)/rows
+    for k in range(rows):
+        y=y0+(k+1)*h;q=x+12
+        while q<x+w-30:
+            bw=min(r.randint(54,104),x+w-12-q);bh=r.uniform(.42,.72)*h;t_=r.random()
+            if bw<40: break
+            if t_<.62: carton(c,q+bw/2,y-6,bw,bh,r.choice(['#c99a63','#b98a56','#d3a870','#a98f72','#8fa39a','#b7746a']))
+            elif t_<.72: rr(c,q+6,y-6-bh*.7,bw-12,bh*.7,10,r.choice(['#7a3f5a','#3f5f8a','#4b7a5a','#a8553d']));c.new_path();c.arc(q+bw/2,y-6-bh*.7,bw*.2,PI,2*PI);col(c,'#3a3040');c.set_line_width(5);c.stroke()
+            elif t_<.80: ell(c,q+bw/2,y-6-bh*.4,bh*.38,bh*.38,'#5d4030');ell(c,q+bw/2,y-6-bh*.4,bh*.31,bh*.31,'#fff8e8');line(c,[(q+bw/2,y-6-bh*.4),(q+bw/2,y-6-bh*.64)],'#1d2b45',4);line(c,[(q+bw/2,y-6-bh*.4),(q+bw/2+bh*.16,y-6-bh*.4)],'#1d2b45',4)
+            elif t_<.88: [rr(c,q+4+i*13,y-6-bh*(.6+.1*(i%3)),11,bh*(.6+.1*(i%3)),2,['#c8553d','#3f7fb8','#e0a23c','#4b9a78'][i%4]) for i in range(int((bw-6)//13))]
+            elif t_<.94: rr(c,q+8,y-6-bh*.6,bw-16,bh*.6,3,'#8a5a3c');rr(c,q+15,y-6-bh*.54,bw-30,bh*.48,1,'#cfe0e4');ell(c,q+bw/2,y-6-bh*.3,bh*.12,bh*.13,'#e2ad84')
+            else: line(c,[(q+bw/2,y-8),(q+bw/2,y-6-bh*1.0)],r.choice(['#d6293a','#2f6fc4','#2f9e63']),13);c.new_path();c.arc(q+bw/2+9,y-6-bh,9,PI,2*PI);col(c,'#5d4030');c.set_line_width(6);c.stroke()
+            q+=bw+r.randint(4,16)
+        rr(c,x,y-6,w,13,2,back);rr(c,x,y+7,w,10,0,'#10182c',.22)
+    for q in(x,x+w-14): rr(c,q,y0-10,14,y1-y0+16,3,shade(back,1.12))
+def lostfront(c):
+    """the office from outside"""
+    grad(c,0,0,1920,760,'#dfd2ba','#cbb998');grad(c,0,760,1920,320,'#bfb29d','#988a74');[line(c,[(960+(i-8)*130,762),(960+(i-8)*330,1080)],'#a99b85',3) for i in range(-6,24)]
+    for y in range(90,760,84):
+        for x in range(-60,1920,168): rr(c,x+(84 if (y//84)%2 else 0),y,162,78,3,'#d3c4a6',.45)
+    rr(c,560,150,1180,620,14,'#3f5f57');rr(c,590,300,560,330,8,'#263c38');c.save();c.rectangle(604,314,532,302);c.clip();grad(c,604,314,532,302,'#f3dca6','#c9a368');racks(c,600,260,300,600,3,5);racks(c,880,262,300,600,3,9);c.restore();rr(c,570,626,600,34,6,'#c99a63');line(c,[(870,314),(870,616)],'#263c38',10)
+    rr(c,1220,270,360,500,8,'#263c38');rr(c,1238,288,324,482,4,'#5f8579');rr(c,1268,322,264,230,6,'#f3dca6');c.save();c.rectangle(1268,322,264,230);c.clip();racks(c,1270,260,330,600,2,14);c.restore();rr(c,1318,420,164,64,6,'#fffaf0');T(c,'OPEN',1400,466,42,'#2f9e63');ell(c,1266,600,13,13,'#f4d06a')
+    rr(c,620,60,1060,150,18,'#1c2536');rr(c,634,74,1032,122,12,'#22304f');T(c,'LOST AND FOUND',1150,162,96,'#ffd84d')
+    for x in(700,1600): lampglow(c,x,230,260,.35)
+    rr(c,90,200,330,430,8,'#8a6a4a');rr(c,106,216,298,398,3,'#7fc0da');rr(c,106,470,298,144,0,'#2f7fa8');ell(c,330,290,40,40,'#ffe07a');poly(c,[(106,520),(260,500),(404,530),(404,614),(106,614)],'#f0d9a0');T(c,'THE SEA',255,275,50,'#ffffff')
+    soft(c,1650,800,90,12);plant(c,1660,800,1.2);vignette(c,.22)
+def lostoffice(c):
+    """behind the desk: shelves up to the ceiling and a way into the long room"""
+    grad(c,0,0,1920,760,'#e4d3b0','#cdb78d');grad(c,0,760,1920,320,'#a87a54','#7d583b');[line(c,[(960+(i-8)*120,762),(960+(i-8)*320,1080)],'#946a48',3) for i in range(-6,24)]
+    racks(c,60,560,70,744,5,3);racks(c,640,330,70,744,5,8);racks(c,1500,400,70,744,5,17)
+    # opening to the long room
+    rr(c,1000,60,470,700,8,'#5d4a38');c.save();c.rectangle(1022,84,426,676);c.clip();c.translate(1022,84);c.scale(426/1080*1.02,676/1080);c.translate(-420,0);longroom(c);c.restore();rr(c,1022,84,426,676,0,'#1a1430',.18)
+    for x in(420,1235): line(c,[(x,0),(x,30)],'#4a3a34',5);poly(c,[(x-62,74),(x+62,74),(x+24,28),(x-24,28)],'#2f5f56');ell(c,x,76,34,10,'#fff0b8');lampglow(c,x,90,460,.38)
+    vignette(c,.26)
+def longroom(c):
+    """one long room with shelves on both sides, drawn in perspective; vanishing point 960,430"""
+    vx,vy=960,430;col(c,'#6b5a48');c.paint();p=lambda x,y,z:(vx+(x-vx)/z,vy+(y-vy)/z);Z=[1,1.28,1.65,2.15,2.9,4.0,5.6]
+    poly(c,[p(-300,1130,1),p(2220,1130,1),p(2220,1130,5.6),p(-300,1130,5.6)],'#9a6f4c');poly(c,[p(-300,-320,1),p(2220,-320,1),p(2220,-320,5.6),p(-300,-320,5.6)],'#cdbb98')
+    for q in range(-300,2221,180): line(c,[p(q,1130,1),p(q,1130,5.6)],'#83593b',3)
+    a,b=p(-300,-320,5.6),p(2220,1130,5.6);grad(c,a[0],a[1],b[0]-a[0],b[1]-a[1],'#e6cf9c','#b89a68')
+    for sg,X0 in((-1,-300),(1,2220)):
+        for k in range(len(Z)-1):
+            z0,z1=Z[k],Z[k+1];r=random.Random(k*7+(3 if sg>0 else 40));poly(c,[p(X0,-250,z0),p(X0,-250,z1),p(X0,1130,z1),p(X0,1130,z0)],shade('#4d5a60',1+.06*k))
+            for row in range(5):
+                yb=-250+(row+1)*276
+                n=3
+                for i in range(n):
+                    u0,u1=i/n+.03,(i+1)/n-.03;za,zb=z0+(z1-z0)*u0,z0+(z1-z0)*u1;h=r.uniform(120,205);cl=r.choice(['#c99a63','#b98a56','#d3a870','#8fa39a','#b7746a','#7a8fb0','#c9a24a','#a98f72','#6f9a86']);X=X0-sg*r.uniform(40,70)
+                    poly(c,[p(X0,yb-h,za),p(X,yb-h,za),p(X,yb,za),p(X0,yb,za)],shade(cl,.72));poly(c,[p(X,yb-h,za),p(X,yb-h,zb),p(X,yb,zb),p(X,yb,za)],shade(cl,.92+.03*k))
+                    if row>1: poly(c,[p(X0,yb-h,za),p(X,yb-h,za),p(X,yb-h,zb),p(X0,yb-h,zb)],shade(cl,1.15))
+                    if r.random()<.6: m0,m1=za+(zb-za)*.25,za+(zb-za)*.7;poly(c,[p(X,yb-h*.6,m0),p(X,yb-h*.6,m1),p(X,yb-h*.28,m1),p(X,yb-h*.28,m0)],'#fffaf0',.9)
+                X=X0-sg*84;poly(c,[p(X,yb,z0),p(X,yb,z1),p(X,yb+18,z1),p(X,yb+18,z0)],'#93a3aa');poly(c,[p(X0,yb,z0),p(X,yb,z0),p(X,yb,z1),p(X0,yb,z1)],'#7f8f96')
+            X=X0-sg*84;poly(c,[p(X,-250,z0),p(X-sg*26,-250,z0),p(X-sg*26,1130,z0),p(X,1130,z0)],'#a9b7bc')
+    for z in(1.45,2.5,4.4): x,y=p(960,-290,z);w=150/z;poly(c,[(x-w,y+44/z),(x+w,y+44/z),(x+w*.4,y-20/z),(x-w*.4,y-20/z)],'#2f5f56');line(c,[(x,y-60/z),(x,y-20/z)],'#4a3a34',6/z);ell(c,x,y+46/z,w*.6,14/z,'#fff0b8');lampglow(c,x,y+70/z,620/z,.34)
+    vignette(c,.3)
+def platform(c):
+    """the platform without the train"""
+    grad(c,0,0,1920,560,'#a5d8ee','#f6efdc');cloud(c,350,150,1.2);cloud(c,1350,110,1.0);r=random.Random(8);q=0
+    while q<1920: ww=r.randint(90,170);hh=r.randint(90,260);rr(c,q,560-hh,ww,hh+40,0,['#b3cbd2','#a0bcc6','#c6d6d8'][r.randint(0,2)]);[rr(c,q+14+a*30,580-hh+b*40,14,22,1,'#eef5f5',.8) for a in range(ww//34) for b in range(hh//44)];q+=ww+4
+    rr(c,0,560,1920,250,0,'#8f8a80');[rr(c,x,700,60,20,2,'#6b5a4a') for x in range(0,1920,96)];rr(c,0,688,1920,12,0,'#c9ced8')
+    rr(c,0,0,1920,64,0,'#5f6f7a');rr(c,0,60,1920,14,0,'#43505a')
+    grad(c,0,800,1920,280,'#cdc4b6','#a49a8a');rr(c,0,790,1920,16,0,'#e8e0d2');rr(c,0,824,1920,22,0,'#ffd84d');[line(c,[(960+(i-8)*150,850),(960+(i-8)*330,1080)],'#b5ab9b',3) for i in range(-6,24)];line(c,[(0,940),(1920,940)],'#b5ab9b',3);vignette(c,.14)

@@ -1,0 +1,294 @@
+#0
+@open
+N: Armin is at the train station, with Hanna and Liam. Their train is in thirty minutes.
+@noring
+!0.3
+N: But look at Liam's hand!
+Liam: My wedding ring is lost!
+!0.2
+Hanna: My father's ring! Where is it?
+@lcard
+!0.3
+Armin: Lesson six. This, that, these and those. Let's find the lost ring!
+#1
+@hall:Liam
+!0.3
+Liam: The ring is in a small box. A small, blue box.
+Hanna: And where is the box?
+Liam: It isn't in my bag. It isn't in my car.
+@msg
+!0.3
+N: There is a message on Armin's phone. It's from Omar, the taxi driver.
+Armin: "There is a blue box in my taxi. It isn't my box."
+Armin: "Now it's in the Lost and Found office, at the train station."
+@hall:Armin
+!0.3
+Armin: At the train station? We are at the train station!
+@sign
+!0.4
+N: This is the Lost and Found office.
+N: Here are the lost things from trains, buses and taxis.
+#2
+@desk:Dora
+N: This is Dora. She's a very serious woman.
+Dora: Good morning. How can I help you?
+@desk:Armin
+Armin: Good morning! We are here for a blue box. There is a ring in it.
+@tour
+!0.4
+Dora: One moment, please. This is my desk.
+Dora: This is my computer. And this is my cup, with my pens.
+Dora: And the lost things are there, behind me.
+@view
+!0.5
+N: What a long room! There are books, phones, chairs and clocks.
+N: And there, far away, is a blue box!
+@rule
+!0.4
+Dora: Rule number one: don't touch! You speak, and I bring it.
+@desk:Armin
+!0.3
+Armin: OK! This box, please!
+@desk:Dora
+Dora: This box? Here you are.
+@teeth
+!0.9
+N: Oh no! It's the box on Dora's desk.
+Hanna: What are these?
+Dora: These are teeth.
+!0.4
+Dora: Are these your teeth, sir?
+@teeth2
+!0.4
+Liam: No! These are my teeth!
+@teach1
+!0.6
+Armin: Stop the story! Is it here, or is it there?
+@teach1a
+Armin: The box is here, near me: this box.
+Armin: The box is there, far from me: that box.
+#3
+@desk:Armin
+Armin: Sorry, Dora. Not this box. That box, please!
+@ladder
+!0.4
+N: That box is very high. And Dora is not fast.
+!0.8
+Dora: This box?
+Armin: Yes! That box!
+@books
+!0.6
+N: The box is blue. But it's a big box, and there is no ring.
+Dora: These are books. A student's books.
+@desk:Hanna
+!0.3
+Liam: It's the wrong box! And our train is in twenty minutes!
+Hanna: Dora, please. It's my father's ring. And my father is dead.
+@quiet
+!0.8
+N: Dora is quiet. She looks at the long room.
+Dora: That chair is an old man's chair. Those shoes are a little girl's shoes.
+Dora: These aren't only things. They are people.
+@rule2
+!0.8
+Dora: Rule number two: for a father's ring, there are no rules. Come in!
+#4
+@inside
+N: Now they are behind the desk, in the long room.
+@teach2
+!0.4
+Armin: Stop again! Look at my hands, and look at the wall.
+@teach2a
+Armin: Here: one phone, this phone. Two phones, these phones.
+Armin: There: one clock, that clock. Two clocks, those clocks.
+@cups
+!0.5
+N: So many boxes! Hanna opens a box.
+Hanna: These are cups.
+@pens
+Armin: And these are pens. A thousand pens!
+@photos
+Hanna: What are those, on that table?
+Armin: Those are photos. Old family photos.
+@chair
+!0.5
+N: Liam sits on a chair.
+Liam: This is a good chair.
+@crash
+!1.4
+Dora: That is a very old chair!
+!0.3
+Liam: Sorry! Now these are two chairs.
+@under
+!0.6
+N: And then, Hanna is under a table. What's that, behind the old computer?
+@found
+!0.4
+Hanna: It's small, and it's blue. This is the box! This is our box!
+@closed
+!0.6
+N: But the box is closed. And where is the key?
+@wall
+!0.5
+Dora: The lost keys? Those are the lost keys.
+!0.5
+N: Oh no! So many keys!
+@try
+!0.3
+Liam: This key? No. That key? No. These keys? No, no, no!
+#5
+@pair:Hanna
+Station: The train to the sea is here. Five minutes, please.
+!0.3
+Hanna: Liam, look at me. With a ring, or with no ring, you are my husband.
+!0.5
+Liam: And you are my wife.
+@go
+!0.3
+N: They take the closed box, and they run to the train.
+@alone
+!0.8
+N: Now the room is quiet. Armin is sad.
+Dora: Sit down, Armin. This is my chair. It's a good chair!
+@look
+!0.5
+N: Armin looks at the desk. The computer, the phone, the cup.
+@cup
+!0.4
+Armin: Dora? What's that, in your cup?
+Dora: These? These are my pens.
+Armin: Not those. That!
+@key
+!0.5
+Dora: This? This is a key. It's from Omar's taxi, too!
+!0.4
+N: And look! The key is on a gold ring.
+@letters
+!0.4
+Armin: H and L. Hanna and Liam!
+!0.4
+Armin: This isn't a key ring. It's the wedding ring!
+#6
+@run
+N: Two minutes! Run, Armin!
+Station: The train to the sea is ready. Goodbye!
+@door
+!0.5
+N: The door is closed. But that window is open!
+Armin: Liam! Here! This is your key!
+@cake
+!0.6
+N: It's the right key. The box is open!
+!0.7
+Liam: Oh no! There is no ring in this box. There is only cake!
+!0.3
+Hanna: Wedding cake? This is your sister's son's box!
+@window
+!0.5
+Armin: The ring isn't in that box! It's in your hand!
+Liam: This? This is a key ring.
+Armin: No! That's your ring!
+@ring
+!1.0
+Liam: Hanna! This is our ring!
+!0.5
+Hanna: My father's ring.
+@bye
+!1.2
+N: The train goes to the sea, and Armin is very happy.
+Armin: Goodbye! Goodbye!
+@fall
+!0.4
+N: But what's that, behind him?
+!1.6
+Armin: Ow! My foot!
+@bag
+!0.4
+Dora: Armin! Don't touch that bag! It's lost!
+#7
+@sum1
+!0.4
+N: Today you learned.
+N: A book, a pen, a phone and a computer.
+N: A desk, a table, a chair and a clock.
+N: A photo, a cup, a box and a key.
+@sum2
+!0.5
+Armin: Here: this key, these keys.
+Armin: There: that key, those keys.
+#8
+@say0
+!0.7
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: This is my phone.
+!2.6
+Armin: This is my phone.
+@say2
+!2.6
+Armin: That's our train!
+!2.6
+Armin: That's our train!
+@say3
+!2.6
+Armin: These are my keys.
+!2.7
+Armin: These are my keys.
+@say4
+!2.7
+Armin: Are those your books?
+!2.9
+Armin: Are those your books?
+@say5
+!2.9
+Armin: What's that, on the table?
+!3
+Armin: What's that, on the table?
+@talk0
+!3
+Armin: Very good! Now you are in Dora's office. Answer me.
+@talk1
+!0.5
+Armin: Good morning! How can I help you?
+@talk2
+!4.8
+Armin: OK! Is this your phone?
+@talk3
+!4.8
+Armin: Good! And what are these, in my hand?
+@talk4
+!4.8
+Armin: That's right! Nothing is lost now!
+#9
+@quiz1
+N: Test time! Question one. The book is here, near me.
+!4.2
+N: This book.
+@quiz2
+N: Question two. The clocks are there, far away.
+!4.2
+N: Those clocks.
+@quiz3
+N: Question three. What's the right question?
+!4.2
+N: What are these?
+@quiz4
+N: Question four. In the office, where is the small key?
+!4.2
+N: It's in Dora's cup.
+@quiz5
+N: Question five. What is in the small, blue box?
+!4.2
+N: Cake! There is no ring in it.
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: And now, the big test! Twenty questions, only for you.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: What is on your table now? Tell us in the comments!
+N: Next lesson: numbers from one to one hundred. Armin is at the doctor, and his number is thirteen. Or is it thirty?

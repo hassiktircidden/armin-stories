@@ -154,6 +154,8 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         line(c,[(-26,-416),(0,-386),(26,-416)],'#ffffff',8);T_(c,'9',0,-270,84,'#ffffff')
     if 'n=' in ex:
         line(c,[(-26,-416),(0,-386),(26,-416)],'#ffffff',8);T_(c,re.search(r'n=(\d+)',ex).group(1),0,-270,84,'#ffffff')
+    if 'uSling' in ex:
+        line(c,[(-46,-412),(62,-238)],'#6b4a34',13);line(c,[(-46,-412),(62,-238)],'#8a6246',5);rr(c,24,-262,74,62,12,'#6b4a34');rr(c,24,-262,74,30,12,'#8a6246');rr(c,54,-240,14,14,3,'#f2c230')
     if 'uRef' in ex:
         poly(c,[(-26,-418),(0,-388),(26,-418)],'#ffd84d');line(c,[(-22,-412),(0,-330),(22,-412)],'#ffd84d',4);rr(c,-14,-336,30,18,8,'#d6293a');rr(c,26,-350,34,40,4,'#ffd84d')
     if 'uApron' in ex:
@@ -373,3 +375,15 @@ def trumpet(c,x,y,s=1,f=1,rot=0):
     line(c,[(0,0),(150,0)],d,13);line(c,[(0,-1),(150,-2)],g,9);rr(c,-6,-8,12,16,4,d);rr(c,44,2,74,32,15);col(c,d);c.set_line_width(10);c.stroke();rr(c,44,1,74,32,15);col(c,g);c.set_line_width(6);c.stroke()
     for q in(62,80,98): rr(c,q-6,-22,12,46,4,'#f6d272');rr(c,q-4,-32,8,12,3,'#fff3c4')
     c.new_path();c.move_to(140,-6);c.curve_to(168,-8,182,-20,192,-38);c.line_to(192,36);c.curve_to(182,18,168,6,140,5);c.close_path();col(c,g);c.fill();ell(c,192,-1,8,37,d);ell(c,193,-1,5,29,'#8a5a12');c.restore()
+
+# lesson 6: Lost and Found
+K['Dora']=('#c58d66','#b3adb0','curlys','#8c3f4c','blazer','#33404f',.96,'old glasses badge')
+K['HannaT']=K['Hanna'][:3]+('#e58aa0','sweater','#46506e',.98,'')
+K['LiamT']=K['Liam'][:3]+('#6f8f52','sweater','#3f659c',1.05,'')
+K['ArminT']=K['Armin'][:7]+('uSling',)
+K['Dora2']=K['Dora'][:7]+('old glasses',)
+K['OldM']=('#f0c9ae','#e9e5e2','short','#5a7a8a','sweater','#3a3a48',1.0,'beard old')
+K['GirlL']=('#f3c9ac','#8a4b2c','pony','#d6293a','dress','#8a2b34',.72,'')
+K['HanF']=('#f3ccb2','#c9a24a','side','#5a6a7a','blazer','#3a3a48',1.03,'mous')
+POSES['back']=((120,-250),(-140,-420))
+K['Station']=('#ffffff','#ffffff','short','#2f6f9f','tee','#ffffff',1.0,'')
