@@ -9,7 +9,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | planned 2026-12-29 |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | planned 2026-12-30 |
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | planned 2026-12-31 |
-| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-01 (upload waits for 30 Dec 11:20, Metricool limit) |
+| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-01 |
 | 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | to do |
 | 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | to do |
 | 09 | Learn Places in Town and There is / There are with a Story \| A1 English #9 | Where is the X on the map? | to do |
@@ -91,5 +91,3 @@ Lesson 6: its online test is online since 30 December 2026.
 - 38: party, snacks, drinks, dessert, sandwiches, salad, fruit, play games, listen to music, talk to friends, dance. I'm going to..., isn't going to.
 - 39: spring, summer, autumn, winter; next week / month / year, in March, on 5 May, for three days. Are you going to...? What are you going to do?
 - 40: Would you like to come? Would you like to have dinner with us? I'd love to, thanks. That would be great. Sorry, I can't, because... Let's meet at 12.
-
-OPEN on 30 December 2026: lesson 6 is finished and waits in Metricool as a private upload for 30 December 11:20 (post uuid -2703122112420426751; do not create a second one). The run of 11:10 that day first waits for it, starts the workflow, confirms 2027-01-01 16:00, 6 subtitles and 5 titles in the log, sets row 06 to `planned 2027-01-01`, deletes this paragraph, and only then makes lesson 7 (idea in episodes/06/notes.txt).
