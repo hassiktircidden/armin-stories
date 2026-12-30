@@ -50,6 +50,7 @@ Lesson 3: its online test is online since 28 December 2026.
 Lesson 4: its online test is online since 28 December 2026.
 Lesson 5: its online test is online since 29 December 2026.
 Lesson 6: its online test is online since 30 December 2026.
+Lesson 7: its online test is online since 30 December 2026.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.

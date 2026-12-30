@@ -1,0 +1,25 @@
+Lesson 7 against lesson 6 (different in at least 5 of 6)
+place: health centre: waiting room, stairs, a sport room on the fourth floor, the doctor's room, a lift / train station, Lost and Found office. different
+problem: a sore foot, and nobody knows where the doctor is / a lost wedding ring. different
+structure: one word heard wrong (fourteen, forty) sends Armin to the wrong room; numbers count up and down all the time; the doctor he looks for is a student in the wrong room / a strict rule and a search for a box. different
+ending: a birthday cake with 100 candles, then no money for the foot cream / ring through the train window. different
+music: marimba and walking bass in B flat (counts to five), electric piano and flute in E flat (Bea), tuba and wood blocks in C minor (stairs) / plucked strings and vibraphone. different
+jokes: ten people copy "Ow!", the son of 79 is too old for sport, the foot is 84, a lift that Armin does not see / teeth, two chairs. different
+One likeness with lesson 2, to know: Armin's job as a teacher causes a mix-up again (there two teachers, here he is taken for the new sport teacher). Leave this idea out for a long time now.
+New in the pictures: five new rooms with light, tiles, windows and trees; ten older people with their own hair and clothes; shoes in colours, a sock and a bandage, standing on one foot, holding hands, a stick, a party hat, a cake with exactly 100 candles, a lift with doors that open.
+
+World: Tom is the nurse at the health centre (beard, blue-green clothes). Nora is the doctor, 71, grey hair, red shoes; in the break she is in the sport class of room 40. Walter is 84. Bea is 100 on this day (Wednesday or later the same week), her son is 79. Armin's foot has a bandage, he has Bea's stick, no stairs for 14 days (use ArminW and the stick in the next lesson).
+Open question for lesson 8: the foot cream is 14 euros, and Armin's money is not in his bag. Where is it?
+
+New tools: rig.py: person(hop=), item='stick', poses stick, handR, handL, extras sh=#colour, uSock, uBand, hBand, hParty, tired=3 (asleep). bg.py: waiting, stairs, corr40, gym, consult, lift_(), cdoor(), wallpic(). tts.py: speaker "Class" speaks with four voices. ep.py has numcard, ticket, track, confetti, dp (door plate), bigcake.
+
+Last look with the owner's eyes
+1. Key words "my foot hurts" and "Where is the doctor?": cover (My foot hurts!), title, story sentence (0:09), description, five translated titles. yes
+2. Lesson 7, numbers 1 to 100, How old are you? on cover, lesson card, description, comment, test page. yes
+3. Cover beside lessons 4 to 6 at 320x180: same badge, same lesson box, a real place and two speech bubbles like lesson 6. yes
+4. Armin says the big test, card BIG TEST; link in description and comment; 20 questions answered with a browser at 400 px, page opened online; chapters from the voice times; next lesson = PLAN.md. yes
+5. Fixed: name labels over faces in the first seconds, number cards over faces (6 places), a black edge in the 99 steps, HAPPY BIRTHDAY behind the hat, angry looking waiting people, a visible wall edge, the foot circle cut on the cover, a test question that could also be right. yes now
+6. 3 seconds: "My foot hurts!", "Number 13, please!", Lesson 7, Numbers 1-100. yes
+Nobody has listened with human ears; speech recognition understood all lines except the shouted "Ow!" of the crowd.
+
+Idea for lesson 8 (only an idea; everyday place: supermarket): Armin with bandage and stick, he pays later at the health centre and looks for his money; at the till things are already on the belt. How much is it / are they, by card, cash, change, here you are. The money could be in the sock or in the other shoe.

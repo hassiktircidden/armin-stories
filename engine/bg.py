@@ -638,3 +638,94 @@ def platform(c):
     rr(c,0,560,1920,250,0,'#8f8a80');[rr(c,x,700,60,20,2,'#6b5a4a') for x in range(0,1920,96)];rr(c,0,688,1920,12,0,'#c9ced8')
     rr(c,0,0,1920,64,0,'#5f6f7a');rr(c,0,60,1920,14,0,'#43505a')
     grad(c,0,800,1920,280,'#cdc4b6','#a49a8a');rr(c,0,790,1920,16,0,'#e8e0d2');rr(c,0,824,1920,22,0,'#ffd84d');[line(c,[(960+(i-8)*150,850),(960+(i-8)*330,1080)],'#b5ab9b',3) for i in range(-6,24)];line(c,[(0,940),(1920,940)],'#b5ab9b',3);vignette(c,.14)
+
+# ---------- lesson 7: at the doctor's ----------
+def tiles_(c,fy,a='#d3dcda',b='#aebbb9',ln='#bcc8c6'):
+    grad(c,0,fy,1920,1080-fy,a,b)
+    for i in range(-8,26): line(c,[(960+(i-8)*130,fy+2),(960+(i-8)*350,1080)],ln,3,.8)
+    y=fy;k=26
+    while y<1080: line(c,[(0,y),(1920,y)],ln,3,.8);y+=k;k*=1.45
+def wallpic(c,x,y,w,h,kind):
+    shadowbox(c,x,y,w,h,8);rr(c,x,y,w,h,8,'#ffffff');rr(c,x+10,y+10,w-20,h-20,4,{'heart':'#fbe3e0','apple':'#e5f2dc','eye':'#e3eef8','walk':'#fdf0cf'}[kind]);X,Y=x+w/2,y+h/2;s=w/200
+    if kind=='heart': c.save();c.translate(X,Y);c.scale(s*1.1,s*1.1);c.new_path();c.move_to(0,56);c.curve_to(-100,-20,-50,-88,0,-36);c.curve_to(50,-88,100,-20,0,56);c.close_path();col(c,'#d6394a');c.fill();line(c,[(-60,0),(-22,0),(-8,-26),(10,26),(22,0),(60,0)],'#ffffff',7);c.restore()
+    if kind=='apple': ell(c,X-20*s,Y+12*s,38*s,46*s,'#c8402f');ell(c,X+20*s,Y+12*s,38*s,46*s,'#d6493a');line(c,[(X,Y-24*s),(X+8*s,Y-54*s)],'#6b4a34',8*s);ell(c,X+28*s,Y-48*s,22*s,10*s,'#4f9a5b',1,-.4)
+    if kind=='eye': c.new_path();c.move_to(X-70*s,Y);c.curve_to(X-30*s,Y-52*s,X+30*s,Y-52*s,X+70*s,Y);c.curve_to(X+30*s,Y+52*s,X-30*s,Y+52*s,X-70*s,Y);c.close_path();col(c,'#ffffff');c.fill();ell(c,X,Y,30*s,30*s,'#3f7fb8');ell(c,X,Y,14*s,14*s,'#1d2b45');ell(c,X+8*s,Y-9*s,6*s,6*s,'#ffffff')
+    if kind=='walk': ell(c,X+8*s,Y-58*s,17*s,17*s,'#2f8f9f');line(c,[(X+4*s,Y-34*s),(X-2*s,Y+14*s)],'#2f8f9f',22*s);line(c,[(X-2*s,Y+14*s),(X+30*s,Y+66*s)],'#2f8f9f',13*s);line(c,[(X-2*s,Y+14*s),(X-34*s,Y+62*s)],'#2f8f9f',13*s);line(c,[(X+4*s,Y-28*s),(X+36*s,Y-2*s)],'#2f8f9f',10*s);line(c,[(X+4*s,Y-28*s),(X-28*s,Y+2*s)],'#2f8f9f',10*s)
+def dplate(c,x,y,n,s=1): shadowbox(c,x-90*s,y-56*s,180*s,112*s,16*s);rr(c,x-90*s,y-56*s,180*s,112*s,16*s,'#1f6f7c');rr(c,x-82*s,y-48*s,164*s,96*s,12*s,'#ffffff');T(c,str(n),x,y+30*s,88*s,'#1f6f7c')
+def cdoor(c,x,y,w,h,n=None,cl='#7fb0a8'):
+    """door with its foot at y"""
+    rr(c,x-18,y-h-18,w+36,h+18,6,'#f4f7f6');grad(c,x,y-h,w,h,cl,shade(cl,.88));rr(c,x+w*.62,y-h+46,w*.2,h*.36,6,'#d9eef0');line(c,[(x+w*.65,y-h+h*.3),(x+w*.79,y-h+70)],'#ffffff',6,.8);rr(c,x+w*.84,y-h*.47,16,64,8,'#8a97a0');rr(c,x+w*.1,y-60,w*.8,38,4,'#b9c6c8')
+    if n: dplate(c,x+w*.31,y-h*.68,n,min(1,w/300))
+def clinicwall(c,fy=740,a='#e4f0ec',b='#cfe2dc'):
+    grad(c,0,0,1920,fy,a,b);rr(c,0,fy-190,1920,190,0,'#9cc7c0',.55);rr(c,0,fy-200,1920,12,0,'#6fa8a0');rr(c,0,fy-24,1920,24,0,'#f4f7f6');rr(c,0,fy-2,1920,5,0,'#8fa3a0')
+    for x in(320,960,1600): poly(c,[(x-150,0),(x+150,0),(x+120,22),(x-120,22)],'#ffffff');lampglow(c,x,20,420,.22)
+def waiting(c):
+    """waiting room of the health centre; the screen for the numbers is drawn by ep.py at 690..1230, 70..330"""
+    clinicwall(c);tiles_(c,740);window(c,70,130,380,340,'#a8d6ee');glow(c,[(120,760),(480,760),(820,1080),(300,1080)],.25)
+    rr(c,676,56,568,300,22,'#1c2536');line(c,[(800,0),(800,56)],'#7d8894',10);line(c,[(1120,0),(1120,56)],'#7d8894',10)
+    wallpic(c,505,190,130,170,'heart');wallpic(c,1285,170,140,180,'apple')
+    cdoor(c,1500,744,300,540,14)
+    # seats in a row, plant, water, small table with magazines
+    for i in range(6):
+        x=130+i*215;soft(c,x+85,790,110,12);rr(c,x,470,170,190,26,'#3f7f9c');rr(c,x+12,482,146,60,18,'#ffffff',.14);rr(c,x-6,650,182,44,16,'#356d87');line(c,[(x+18,694),(x+10,786)],'#5d6a74',10);line(c,[(x+152,694),(x+160,786)],'#5d6a74',10)
+    rr(c,120,676,1270,12,4,'#5d6a74');plant(c,1452,800,1.0)
+    rr(c,1838,470,70,150,16,'#bfe3f2');rr(c,1830,610,90,180,8,'#eef3f3');rr(c,1850,640,30,16,4,'#3f7fb8')
+    vignette(c,.2)
+def lift_(c,x,y,w,h,op=0,inside=None,num='4'):
+    """lift with its foot at y; op 0..1 opens the doors"""
+    rr(c,x-30,y-h-70,w+60,h+70,8,'#8b98a2');rr(c,x-14,y-h-10,w+28,h+10,2,'#5d6a74');rr(c,x+w/2-62,y-h-62,124,46,8,'#1c2536');T(c,num,x+w/2,y-h-25,38,'#ffb52e')
+    c.save();c.rectangle(x,y-h,w,h);c.clip();grad(c,x,y-h,w,h,'#f0e6cf','#c9b48f');rr(c,x,y-46,w,46,0,'#8f7a5e');line(c,[(x+w*.12,y-h),(x+w*.12,y-46)],'#b7a27e',4);line(c,[(x+w*.88,y-h),(x+w*.88,y-46)],'#b7a27e',4);rr(c,x+20,y-h*.48,w-40,12,6,'#a08a66')
+    if inside: inside()
+    hw=w/2
+    for sg in(-1,1):
+        X=x-hw*op if sg<0 else x+hw+hw*op;g=cairo.LinearGradient(X,0,X+hw,0);g.add_color_stop_rgb(0,.72,.77,.80);g.add_color_stop_rgb(.5,.86,.89,.91);g.add_color_stop_rgb(1,.68,.73,.77);c.rectangle(X,y-h,hw,h);c.set_source(g);c.fill();line(c,[(X+(hw if sg<0 else 0),y-h),(X+(hw if sg<0 else 0),y)],'#7d8a94',5)
+    c.restore();rr(c,x+w+50,y-h*.55,44,90,10,'#d6dde0');ell(c,x+w+72,y-h*.55+28,13,13,'#ffd84d');ell(c,x+w+72,y-h*.55+62,13,13,'#ffffff')
+def stairs_(c,fl='1',lift=True):
+    clinicwall(c,790,'#e9e6dc','#d6d0c0');tiles_(c,790,'#cfcabd','#a9a294','#bbb4a5')
+    dplate(c,1240,150,fl,1.0);T(c,'FLOOR',1240,78,40,'#1f6f7c')
+    if lift: lift_(c,1470,790,280,480);rr(c,1520,130,180,74,12,'#d6293a');T(c,'LIFT',1610,184,54,'#ffffff')
+def stairs(c):
+    """stairs go up to the left; a lift stands beside them and Armin does not see it"""
+    stairs_(c);n=11
+    for i in range(n):
+        x=1130-i*118;y=930-i*70;grad(c,-10,y-70,x+10,1160-y,shade('#d9c7a6',1-.022*i),shade('#b59d78',1-.022*i));rr(c,-10,y-74,x+16,18,4,'#f0e2c4');rr(c,-10,y-56,x+6,6,0,'#8a7452',.5)
+    for i in range(0,n,2): x=1090-i*118;y=930-i*70;line(c,[(x,y-70),(x,y-250)],'#6f7f86',9)
+    line(c,[(1130,650),(1130-11*118,650-11*70)],'#7a4a2c',26);line(c,[(1130,645),(1130-11*118,645-11*70)],'#a8703f',10);vignette(c,.2)
+def corr40(c):
+    """fourth floor: the door of room 40"""
+    clinicwall(c,800,'#efe6d6','#dccfb8');rr(c,0,600,1920,176,0,'#d9a06a',.45);tiles_(c,800,'#cfcabd','#a9a294','#bbb4a5');cdoor(c,760,804,400,640,40,'#c98a4e');window(c,110,170,420,330,'#a8d6ee')
+    rr(c,1290,180,360,250,10,'#8a5a3c');rr(c,1306,196,328,218,4,'#d8b98a')
+    for x,y,w,h,k in((1326,214,120,90,'#ffffff'),(1466,220,140,70,'#ffd84d'),(1330,322,150,72,'#bfe3f2'),(1500,306,110,92,'#f6c4b8')): rr(c,x,y,w,h,3,k);[rr(c,x+12,y+16+q*18,w-24-(q%2)*20,6,2,'#5a6275',.6) for q in range((h-20)//18)]
+    plant(c,1740,850,1.25);rr(c,1300,640,330,26,8,'#a9714b');[line(c,[(q,666),(q,840)],'#6f4730',14) for q in(1320,1610)];vignette(c,.22)
+def gym(c):
+    """room 40: sport for people over seventy, high windows, a mirror, balls, mats, wall bars"""
+    grad(c,0,0,1920,720,'#f3e8d2','#e2d0ae');grad(c,0,720,1920,360,'#d9a567','#b67f46')
+    for i in range(-8,26): line(c,[(960+(i-8)*120,722),(960+(i-8)*330,1080)],'#c08c52',3,.7)
+    c.new_path();c.save();c.translate(960,930);c.scale(1,.28);c.arc(0,0,560,0,2*PI);c.restore();col(c,'#ffffff',.55);c.set_line_width(12);c.stroke()
+    for x in(110,470,830):
+        rr(c,x-14,76,308,474,10,'#ffffff');c.save();c.rectangle(x,90,280,446);c.clip();grad(c,x,90,280,446,'#9fd4ef','#e8f4ee');cloud(c,x+120+(x%90),190,.9);tree(c,x+70,600,1.25,'#6fae72');tree(c,x+230,640,1.2,'#5f9e68');c.restore();line(c,[(x+140,90),(x+140,536)],'#ffffff',9);line(c,[(x,300),(x+280,300)],'#ffffff',9);rr(c,x-24,548,328,18,6,'#d9c7a6');glow(c,[(x,730),(x+280,730),(x+430,1080),(x+90,1080)],.22)
+    # wall bars and mirror
+    for x in(1220,1450): rr(c,x,90,20,600,4,'#a9714b')
+    for y in range(120,690,62): rr(c,1230,y,226,14,7,'#c98f5b')
+    rr(c,1530,120,330,560,8,'#a9714b');grad(c,1546,136,298,528,'#dceaee','#b9cfd6');line(c,[(1580,420),(1720,200)],'#ffffff',22,.5);line(c,[(1640,440),(1760,250)],'#ffffff',10,.5)
+    rr(c,0,694,1920,28,0,'#f8f2e4');rr(c,0,718,1920,5,0,'#8a6a44')
+    for x,cl,r_ in((70,'#d6394a',56),(176,'#3f7fb8',44),(1860,'#2f9a7a',62)): soft(c,x,790,r_,10);ell(c,x,790-r_,r_,r_,cl);ell(c,x-r_*.3,790-r_*1.4,r_*.25,r_*.18,'#ffffff',.5)
+    for i,k in enumerate(('#6b5aa8','#2f8f9f','#d9604a')): rr(c,1560,740-i*24,220,24,12,k);ell(c,1572,752-i*24,10,12,shade(k,.7))
+    for x in(400,1100): poly(c,[(x-120,0),(x+120,0),(x+96,20),(x-96,20)],'#ffffff');lampglow(c,x,20,420,.25)
+    vignette(c,.2)
+def consult(c):
+    """room 14: desk with a computer, a white coat on the chair, bed, eye test"""
+    clinicwall(c,740,'#eaf1f4','#d3e1e8');tiles_(c,740);window(c,90,120,400,330,'#a8d6ee')
+    rr(c,590,90,250,400,6,'#ffffff');rr(c,590,90,250,400,6);col(c,'#9fb0b8');c.set_line_width(6);c.stroke()
+    for y,s,z in((180,'E',96),(262,'F P',66),(330,'T O Z',50),(388,'L P E D',38),(436,'P E C F D',28)): T(c,s,715,y,z,'#1d2b45')
+    wallpic(c,900,120,150,190,'eye')
+    # bed
+    soft(c,1560,850,330,20);rr(c,1240,600,640,56,20,'#6fa8a0');rr(c,1240,560,170,56,24,'#ffffff');rr(c,1400,598,480,30,8,'#ffffff');rr(c,1250,650,620,20,4,'#8b98a2');[line(c,[(q,670),(q,850)],'#8b98a2',16) for q in(1280,1840)]
+    rr(c,1200,120,260,260,8,'#ffffff');[rr(c,1214,134+k*80,232,68,4,'#dfe9ec') for k in range(3)];[rr(c,1230+a*36,150+b*80,24,46,5,['#c8553d','#3f7fb8','#e0a23c','#ffffff','#4b9a78'][(a+b)%5]) for a in range(6) for b in range(3)]
+    line(c,[(1600,60),(1600,300)],'#8b98a2',8)
+    # desk and chair with the coat
+    soft(c,560,900,420,22);rr(c,300,520,190,210,30,'#39465e');rr(c,280,540,230,150,26,'#fbfcfd');poly(c,[(290,560),(330,560),(318,860),(262,850)],'#f1f4f6');poly(c,[(500,560),(460,560),(472,860),(528,850)],'#f1f4f6');line(c,[(395,545),(395,700)],'#c7d0da',4)
+    rr(c,200,700,740,36,8,'#d9a06a');rr(c,220,736,700,160,4,'#b87a48');rr(c,240,756,190,56,5,'#c98f5b');rr(c,240,822,190,56,5,'#c98f5b');[ell(c,335,y,6,6,'#f2c230') for y in(784,850)]
+    rr(c,640,560,220,130,10,'#2a303c');rr(c,652,572,196,106,4,'#9fd0e4');rr(c,740,690,24,14,0,'#39414f');rr(c,540,684,70,18,4,'#d6293a');line(c,[(575,684),(590,640)],'#39465e',6)
+    vignette(c,.2)
+def lifthall(c): clinicwall(c,820);tiles_(c,820)

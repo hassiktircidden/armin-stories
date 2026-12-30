@@ -1,0 +1,291 @@
+#0
+@open
+N: Armin is at the doctor's. This is the waiting room, and it is full.
+@foot
+!0.2
+N: And this is Armin's foot.
+!0.2
+Armin: Ow! My foot hurts! Where is the doctor?
+@lcard
+!0.3
+Armin: Lesson seven. Numbers from one to one hundred. Let's count with a story!
+#1
+@ticket
+N: Armin has a small paper with a number.
+N: There are numbers on the wall, too. Ten. Eleven. Twelve.
+@wait:Tom
+Tom: Number thirteen, please!
+@wait:Armin
+Armin: Thirteen? That's me!
+@wait:Walter
+Walter: Sorry, young man. That's me! I'm Walter, and I'm number thirteen.
+@papers
+!0.3
+Walter: Look at my number. One, three. Thirteen.
+Tom: And look at your number. Three, zero. Thirty!
+@wait2:Armin
+Armin: Thirty? Oh no! Not thirteen. Thirty!
+@teach1
+!0.5
+Armin: Stop the story! Thirteen or thirty? Listen to the end of the word.
+@teach1a
+!0.3
+Armin: Thirteen. Fourteen. Fifteen. The end is long: teen.
+!0.3
+Armin: Thirty. Forty. Fifty. The end is short: ty.
+#2
+@count
+N: So Armin sits down again, and he waits.
+N: Fourteen. Fifteen. Sixteen. Seventeen.
+N: Eighteen. Nineteen. Twenty.
+@sleep
+!0.4
+N: Twenty-one. Twenty-two. Twenty-three.
+N: It is a long morning. And Armin is very tired.
+@call
+!0.9
+Tom: Number thirty! Number thirty, please!
+!0.3
+Armin: What? Yes! That's me!
+Tom: The doctor is in room fourteen.
+Armin: Room forty! Thank you!
+@mistake
+!0.4
+N: Oh no! Not room forty, Armin. Room fourteen!
+@stairs
+!0.3
+N: Room forty is on floor four. That's sixty stairs!
+Armin: One. Ow! Two. Ow! Three. Ow!
+@stairs2
+!0.5
+N: Fifty-eight. Fifty-nine. Sixty!
+#3
+@door
+N: This is room forty. Armin opens the door.
+@class
+!0.6
+N: But where is the doctor? There are ten people in the room, and they aren't young.
+@class:Walter
+Walter: Hey! It's number thirty! Are you our new teacher?
+@class:Armin
+Armin: Yes, I'm a teacher. But...
+@class:Nora
+Nora: A teacher! Five weeks with no teacher, and now you're here!
+@ow
+!0.3
+Armin: No, no! It's my foot! Ow! Ow!
+N: Armin is on one foot. And now, everyone is on one foot.
+!0.2
+Class: Ow! Ow! Ow!
+!0.2
+Walter: Very good, teacher!
+@sign
+!0.4
+N: Armin looks at the door. It's a sport class, for people over seventy!
+@ages
+Armin: How old are you, Walter?
+Walter: I'm eighty-four. And this is Nora. She's only seventy-one.
+Nora: I'm the baby of the class! And you, teacher? How old are you?
+Armin: I'm twenty-four.
+Nora: Twenty-four! And how old is your foot?
+@teach2
+!0.5
+Armin: Stop again! This question is important. How old are you?
+@teach2a
+!0.3
+Armin: We don't say: I have twenty-four years. We say: I am twenty-four.
+!0.3
+Armin: How old is she? She is seventy-one.
+!0.3
+Armin: Seventy and one: seventy-one. Eighty and four: eighty-four.
+#4
+@bea
+N: One woman isn't on one foot. She is on a chair, at the window.
+N: She is very small, and very quiet.
+@bea:Armin
+Armin: Hello! I'm Armin. And how old are you?
+@bea:Bea
+!0.3
+Bea: I'm Bea. Today, I'm one hundred.
+@hundred
+!0.9
+Armin: One hundred? Today? Happy birthday, Bea!
+@bea2
+!0.3
+Bea: Thank you. My son is at home. He's seventy-nine. He's too old for sport.
+!0.4
+Bea: Every day, people say: Sit down, Bea. You're old, Bea.
+!0.3
+Bea: But I'm not only a number. I'm Bea.
+@idea
+!0.9
+N: Armin looks at his foot. He looks at Bea.
+Armin: One hundred years. So, one hundred steps! You and I!
+@walk
+!0.6
+N: Bea stands up. Her hand is in his hand.
+!0.4
+N: Ten. Twenty. Thirty.
+!0.3
+Class: Forty! Fifty! Sixty!
+!0.3
+Class: Seventy! Eighty! Ninety!
+@walk2
+!0.5
+Bea: Ninety-eight. Ninety-nine.
+!0.8
+Bea: One hundred!
+@happy
+!1.2
+N: Everyone is very happy. And Bea? She isn't on her chair now.
+#5
+@speaker
+Tom: Number thirty! Where are you? Room fourteen! One, four. Fourteen!
+Armin: One, four? Fourteen? Oh no! I'm in the wrong room!
+@stick
+!0.3
+Bea: Here, teacher. This is my stick. It's for you. Today, I'm not old!
+@down
+!0.4
+N: Sixty stairs again! Fifty. Forty. Thirty. Twenty. Ten.
+@room
+!0.5
+N: This is room fourteen. There is a desk, and there is a white coat.
+N: But there is no doctor!
+@room:Tom
+Tom: Ah, number thirty! You're here. But now the doctor isn't here!
+@room:Armin
+Armin: Who is she? How old is she?
+@room:Tom
+Tom: She's seventy-one. And her shoes are red.
+@think
+!0.3
+Armin: Seventy-one? Red shoes? One moment...
+!0.4
+Armin: The doctor is in room forty!
+@lift
+!0.6
+N: Sixty stairs again? No! There is a lift. And who is in the lift?
+@lift2
+!0.8
+Nora: Hello, teacher! I'm the doctor!
+!0.2
+Armin: Nora! You're the doctor? And I'm number thirty!
+#6
+@toes
+!0.2
+Nora: One, two, three, four, five. Five toes. Good!
+@exam:Nora
+Nora: You are twenty-four. But today, your foot is eighty-four!
+@exam:Walter
+Walter: Hey! I'm eighty-four, and my feet are very good!
+@exam:Nora
+Nora: Your foot is OK, Armin. But no stairs for fourteen days!
+@exam:Armin
+Armin: Fourteen, or forty?
+@exam
+!0.2
+Class: Fourteen!
+@cake
+!0.6
+N: And in the waiting room, there is a big cake. It's for Bea.
+N: One, two, three!
+@cake2
+!1.5
+Walter: Happy birthday, Bea! And how old are you next year?
+Bea: Next year? One hundred and one!
+@pay
+!0.8
+Tom: Armin, this is for your foot. It's fourteen euros, please.
+Armin: Fourteen, not forty! Good! One moment, please.
+@wallet
+!0.6
+Armin: Oh no. Where is my money?
+#7
+@sum1
+!0.4
+N: Today you learned the numbers.
+N: One, two, three, four, five, six, seven, eight, nine, ten.
+N: Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.
+@sum2
+!0.3
+N: Thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
+@sum3
+!0.4
+Armin: How old are you? I'm twenty-four. How old is he? He's eighty-four.
+#8
+@say0
+!0.7
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: I'm number thirty.
+!2.6
+Armin: I'm number thirty.
+@say2
+!2.6
+Armin: How old are you?
+!2.6
+Armin: How old are you?
+@say3
+!2.6
+Armin: I'm twenty-four.
+!2.6
+Armin: I'm twenty-four.
+@say4
+!2.6
+Armin: How old is your mother?
+!2.8
+Armin: How old is your mother?
+@say5
+!2.8
+Armin: She's seventy-one.
+!2.7
+Armin: She's seventy-one.
+@talk0
+!2.7
+Armin: Very good! Now you are at the doctor's. Answer me.
+@talk1
+!0.5
+Armin: Good morning! What's your number, please?
+@talk2
+!4.8
+Armin: Thank you! And how old are you?
+@talk3
+!4.8
+Armin: Good! Look at the door. What room is this?
+@talk4
+!4.8
+Armin: Right! Room fourteen, not forty. Now you are my teacher!
+#9
+@quiz1
+N: Test time! Question one. Listen. What number is it? Fifty.
+!4.2
+N: Fifty. Five, zero.
+@quiz2
+N: Question two. Look at the number. How do we say it?
+!4.2
+N: We say: eighty-four.
+@quiz3
+N: Question three. What's the right question?
+!4.2
+N: How old are you?
+@quiz4
+N: Question four. What's the right word?
+!4.2
+N: I am twenty-four.
+@quiz5
+N: Question five. Armin is in room fourteen. Where is the doctor?
+!4.2
+N: She's in room forty!
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Five questions are not enough? Then do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: What is your favourite number? Write it in words in the comments!
+N: Next lesson: shopping. How much is it? And where is Armin's money?
