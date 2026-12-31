@@ -1,0 +1,27 @@
+Big question (asked at 0:19): why does everyone BEHIND Armin laugh? Answer at 5:06: his wallet is in the hood of his hoodie. Hint at 0:14: the wallet flies up and does not come down in front of him. Second hint: people in front of him (Sam) never laugh, the mirror shows only his front. The eggs: 12 fly up, only 11 at the till.
+Three ends that were thought of: 1) the wallet is in the woman's trolley (the idea told to the owner), 2) she buys everything that he gives back, 3) the wallet is in his hood, the woman who laughs is Grace's mother and stands at his door in the evening, and egg number twelve breaks in the hood. Taken: 3.
+
+Lesson 8 against lesson 7 (different in at least 5 of 6)
+place: supermarket (coffee shelf, cheese, fish, flowers, till), Armin's flat in the evening / health centre. different
+problem: everyone laughs and he does not know why; 47 euros and no wallet / a sore foot, nobody knows where the doctor is. different
+structure: a joke that everyone sees except the hero, the number of laughing people grows, then the price goes down step by step / one word heard wrong. different
+ending: dinner for three with the mother, an egg breaks / birthday cake. different
+music: whistled bossa nova in G, clarinet over a falling bass in E minor, warm swing in D / marimba, electric piano, tuba. different
+jokes: Sam is behind every counter (hat, flowers in his hair, bow tie), one flower for "a very good friend", Sam disappears behind the pile of food, "Everything? Again?", egg number twelve / ten people copy Ow. different
+Likeness to know: Armin is again somebody who does not see the simple thing. Next lesson: let him be the one who knows it.
+New in the pictures: shelves with hundreds of packets, tins and jars with price tags, five new places in one shop, glass-clear trolley with a baby, food drawn in detail, money, card and card reader, Armin from behind, a table with candles and a hot fish.
+
+World: Sam (moustache) does everything in the small supermarket. Ruth (grey curls, glasses, orange scarf) is Grace's mother. Armin likes Grace; the first dinner was a dinner for three. Tom has his 14 euros. Armin's foot still has the bandage, no stick any more.
+Open question for lesson 9: Ruth has an old map with a red X. What is there?
+
+New tools: shop.py: good(), price(), wallet(), note(), coin(), bankcard(), trolley(), counter(), hoodback() (Armin from behind), shelves(), backgrounds market, freshbg, fishbg, flowerbg, tillbg, dining, homedoor. rig.py: Sam, SamF, SamB, SamT, Ruth, GraceD, Cu1 to Cu4, Baby, ArminD, ArminAp; colours for apron (ap=#) and scarf (sc=#); pose hair. tts.py: voices Sam and Ruth.
+Voice: "They're four euros" sounds like "therefore" in every voice we have. Use another number. Speech recognition understood all other lines (only flower / flour, which sound the same).
+
+Last look with the owner's eyes
+1. Key word "wallet": cover (I have no wallet!), title, story (3:38 and 4:50), description, five translated titles. yes
+2. Lesson 8, Shopping, How much is it? on cover, lesson card, description, comment, test page. yes
+3. Cover beside lessons 5 to 7 at 320x180: same badge, box, two faces, two bubbles, one thing in the middle. yes
+4. Armin says the big test, card BIG TEST; link in description and comment; 20 questions answered with a browser at 400 px; chapters from the voice times; next lesson = PLAN.md. The page was deployed (GitHub says success); WebFetch had no permission this time, so it was not opened online. yes
+5. Fixed: a cut sign on the cover, a wrong price beside the coffee, a black strip beside the mirror, an arm over the mouth, Armin's face hidden behind the fish, a baby nobody could see, his back that ended above the edge of the picture, an answer (in euros) that was also right, a price that sounded like another word. yes now
+6. 3 seconds: "I have no wallet!" "47 euros, please!", Lesson 8, Shopping: How much is it? yes
+Nobody has listened with human ears.

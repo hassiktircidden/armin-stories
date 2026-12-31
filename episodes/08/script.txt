@@ -1,0 +1,308 @@
+#0
+@open
+N: Armin is at the supermarket. Tonight, there is a dinner for two, for Armin and Grace.
+@hands
+!0.2
+N: In his hands: his wallet, and twelve eggs. And now, the coffee!
+@fly
+!0.5
+N: Oh no!
+!0.4
+Armin: Everything is OK!
+@laugh1
+!0.2
+N: But behind him, a woman is laughing. Why?
+@lcard
+!0.3
+Armin: Lesson eight. Shopping. How much is it? Let's go to the supermarket!
+#1
+@list
+!.4
+N: This is Armin's shopping list. The coffee and the eggs are here.
+N: Now he needs tomatoes, cheese, a fish, chocolate, a small cake, and a flower.
+@veg
+!0.4
+Sam: Hello! I'm Sam. How can I help you?
+@veg:Armin
+Armin: Hello! How much are these tomatoes?
+@veg:Sam
+Sam: They're five euros.
+@veg:Armin
+Armin: And how much is this cheese?
+@veg:Sam
+Sam: It's eight euros.
+@veg
+Armin: The tomatoes and the cheese, please.
+Sam: Here you are.
+Armin: Thank you!
+@front
+!0.4
+N: Sam is in front of Armin. He isn't laughing.
+N: But behind Armin, two people are laughing now!
+!0.3
+Armin: What is it? Is it my hair?
+@teach1
+!0.5
+Armin: Stop the story! How much is? Or how much are?
+@teach1a
+!0.3
+Armin: One thing: How much is the cheese? It's eight euros.
+!0.3
+Armin: Two, three, four things: How much are the tomatoes? They're five euros.
+#2
+@mirror
+!.4
+N: Look, a mirror! Armin looks at his hair. It's OK.
+N: He looks at his face. It's OK.
+!0.2
+N: And his foot? It's big, and it's white. But it isn't funny.
+@fish
+!0.5
+N: This is the fish. And who is behind the fish?
+@fish:Armin
+Armin: Sam! You're here, too?
+@fish:Sam
+Sam: It's a very small supermarket.
+@fish
+Armin: How much is this fish?
+Sam: It's fourteen euros.
+Armin: Fourteen, or forty?
+Sam: Fourteen!
+Armin: Good! Here is the fish. And where are the flowers?
+@baby
+!0.4
+N: Now three people are laughing. And a baby, too!
+#3
+@flowers
+!0.2
+N: And who is at the flowers?
+!0.4
+Armin: Sam!
+@flowers:Armin
+Armin: How much are these flowers?
+@flowers:Sam
+Sam: They're thirty euros. Are they for your wife?
+@flowers:Armin
+Armin: No, no! For a friend.
+!0.3
+Armin: And how much is one flower?
+@flowers:Sam
+Sam: One flower? It's three euros.
+@one
+!0.3
+Armin: One flower, please. She's a very good friend!
+@ruth
+!0.5
+Ruth: Excuse me, young man. Your...
+Armin: One moment, please! I have no time!
+#4
+@till
+!.4
+N: Now Armin has everything. And who is at the till?
+!0.3
+Armin: Hello, Sam.
+Sam: Hello, again!
+@beep
+!0.4
+Sam: The cake is one euro. The chocolate is six euros. The coffee is seven euros.
+Sam: And twelve eggs. One moment. There are only eleven eggs!
+Armin: Eleven? OK. Eleven eggs are good, too.
+@total
+!0.4
+Sam: It's forty-seven euros, please. By card, or in cash?
+@teach2
+!0.6
+Armin: Stop again! There are two ways to pay.
+@teach2a
+Armin: This is my card. I pay by card.
+Armin: This is my money. I pay in cash.
+!0.3
+Armin: It's four euros. I pay five euros. One euro comes back: this is my change.
+@wallet
+!0.6
+Armin: By card, please! One moment. Where is my wallet?
+#5
+@bag
+!.4
+N: He looks in his bag. There is a key. There is a red nose. But there is no wallet!
+@queue
+!0.4
+N: Behind him, there is a long queue. And now, everyone is laughing!
+Ruth: Young man! Your...
+Armin: One moment, please!
+@five
+!0.3
+Armin: I have five euros, in cash.
+Sam: Five euros? But it's forty-seven euros!
+@down
+!0.4
+Armin: OK. How much is the fish?
+Sam: Fourteen euros.
+Armin: No fish, thank you. How much is the cheese?
+Sam: Eight euros.
+Armin: No cheese, thank you!
+@down2
+!0.3
+N: No coffee. No chocolate. No tomatoes. And no eggs!
+@four
+!0.4
+Sam: One small cake, and one flower. It's four euros, please.
+Armin: Here you are.
+Armin: Five euros.
+Sam: Thank you. And here is your change. One euro.
+@sad
+!0.7
+N: Dinner for two: one small cake, and one flower.
+@angry
+!0.9
+Armin: Stop, please! I have a bad foot. I have no wallet. And I have no dinner!
+!0.3
+Armin: Why are you laughing?
+@quiet
+!0.8
+N: Now it is very quiet.
+!0.3
+Ruth: Young man. Your wallet isn't lost.
+#6
+@hood
+!0.9
+Ruth: It's in your hood!
+!1.6
+Armin: My wallet! In my hood?
+@think
+!0.4
+N: The eggs, the coffee, the wallet! Now Armin is laughing, too.
+@all
+!0.5
+Armin: Sam! The fish, please! And the cheese! Everything, please!
+!0.3
+Sam: Everything? Again?
+Class: Oh no!
+@pay
+!0.4
+Sam: It's forty-three euros. By card, or in cash?
+Armin: By card, please!
+!0.8
+Tom: Armin! And fourteen euros for your foot!
+Armin: Here you are, Tom. In cash!
+@bye
+!0.6
+Ruth: Have a good dinner, young man. Is she nice?
+Armin: She's very nice!
+Ruth: Yes. I know.
+#7
+@dinner
+!1.0
+N: It is seven o'clock. The fish is hot, and the table is ready.
+@door
+!1.0
+Grace: Good evening, Armin! This is my mother.
+!0.5
+Ruth: Good evening, young man!
+!0.3
+Armin: You!
+@two
+!0.6
+N: Two women, and only one flower. Oh no!
+!0.6
+Armin: This is for you, Grace. And this is for your mother!
+@two2
+!0.8
+Ruth: A cake? For me? Thank you!
+@crack
+!0.5
+N: Now it's a dinner for three. Armin sits down.
+!1.6
+Armin: What's that?
+@egg
+!0.4
+Grace: Armin! There is an egg in your hood!
+!0.3
+Ruth: That's number twelve!
+#8
+@sum1
+!0.4
+N: Today you learned.
+N: How much is it? It's eight euros. How much are they? They're five euros.
+@sum2
+!0.4
+N: By card. In cash. The change. Here you are!
+@sum3
+!0.4
+N: The supermarket. The till. The queue. The wallet.
+#9
+@say0
+!0.7
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: How much is this cheese?
+!2.7
+Armin: How much is this cheese?
+@say2
+!2.7
+Armin: How much are these tomatoes?
+!2.9
+Armin: How much are these tomatoes?
+@say3
+!2.9
+Armin: It's fourteen euros.
+!2.6
+Armin: It's fourteen euros.
+@say4
+!2.6
+Armin: By card, please.
+!2.4
+Armin: By card, please.
+@say5
+!2.4
+Armin: Thank you. Here you are.
+!2.6
+Armin: Thank you. Here you are.
+@talk0
+!2.6
+Armin: Very good! Now you are in the supermarket, and I am Sam. Talk to me.
+@talk1
+!0.5
+Armin: Hello! Look at this cheese. Ask me: how much?
+@talk2
+!4.8
+Armin: It's eight euros. By card, or in cash?
+@talk3
+!4.8
+Armin: Good! Here is your cheese. Here you are!
+@talk4
+!4.2
+Armin: Goodbye! And where is your wallet? Look in your hood!
+#10
+@quiz1
+N: Test time! Question one. What's the right word?
+!4.2
+N: How much are these tomatoes?
+@quiz2
+N: Question two. How does Armin pay?
+!4.2
+N: He pays by card.
+@quiz3
+N: Question three. It's seven euros. You pay ten euros. What's your change?
+!4.2
+N: Three euros.
+@quiz4
+N: Question four. What's the right question?
+!4.2
+N: How much is this fish?
+@quiz5
+N: Question five. Where is the wallet?
+!4.2
+N: It's in his hood!
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Do you want more? Then do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: How much is a coffee in your town? Tell us in the comments!
+N: Next lesson: places in town. Grace's mother has an old map, with a red X. What is there?

@@ -170,9 +170,9 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if 'uRef' in ex:
         poly(c,[(-26,-418),(0,-388),(26,-418)],'#ffd84d');line(c,[(-22,-412),(0,-330),(22,-412)],'#ffd84d',4);rr(c,-14,-336,30,18,8,'#d6293a');rr(c,26,-350,34,40,4,'#ffd84d')
     if 'uApron' in ex:
-        rr(c,-46,-352,92,170,12,'#c8453c')
-        for sg in(-1,1): line(c,[(sg*38,-346),(sg*30,-420)],'#c8453c',11)
-        rr(c,-28,-276,56,44,8,'#a93830')
+        q_=re.search(r'ap=(#\w{6})',ex);q_=q_.group(1) if q_ else '#c8453c';rr(c,-46,-352,92,170,12,q_)
+        for sg in(-1,1): line(c,[(sg*38,-346),(sg*30,-420)],q_,11)
+        rr(c,-28,-276,56,44,8,shade(q_,.84))
     c.restore()
     # arms
     (rx,ry),(lx,ly)=POSES[pose]
@@ -183,7 +183,7 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if pose in('up',) or dance:
         ry+=math.sin(t*5+ph)*24;ly+=math.sin(t*5+ph+2)*24
     if walk: ry+=0;rx+=math.sin(t*7)*20;lx+=math.sin(t*7)*20
-    if face<0 and pose in('point','show','wave','stick'): (rx,ry),(lx,ly)=(-lx,ly),(-rx,ry)
+    if face<0 and pose in('point','show','wave','stick','give'): (rx,ry),(lx,ly)=(-lx,ly),(-rx,ry)
     front=pose in('hold','clap','self','eat','shy','desk')
     def arm(sg,h):
         sh=(sg*68,-384);e,h=ik(sh,h,98,94,sg*(1 if h[1]>-420 else -1)*(1 if pose=='open' and not dance else -1))
@@ -206,7 +206,7 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         c.save();c.translate(0,-278);rr(c,-70,-18,140,38,8,'#3a2520')
         for q in range(4): ell(c,-48+q*32,-14,13,11,'#ffffff');ell(c,-48+q*32,-18,9,6,['#f27d52','#e24b4b'][q%2])
         c.restore()
-    if 'uScarf' in ex: rr(c,-46,-440,92,36,17,'#2f6fc4');rr(c,12,-420,32,96,8,'#2f6fc4');[line(c,[(14,q),(42,q)],'#ffffff',5,.85) for q in(-392,-366,-340)]
+    if 'uScarf' in ex: q_=re.search(r'sc=(#\w{6})',ex);q_=q_.group(1) if q_ else '#2f6fc4';rr(c,-46,-440,92,36,17,q_);rr(c,12,-420,32,96,8,q_);[line(c,[(14,q),(42,q)],'#ffffff',5,.85) for q in(-392,-366,-340)]
     if 'uBow' in ex: poly(c,[(0,-398),(-36,-420),(-36,-376)],'#d6293a');poly(c,[(0,-398),(36,-420),(36,-376)],'#d6293a');ell(c,0,-398,9,10,'#a81f2d')
     # head
     c.save();hd()
@@ -422,3 +422,16 @@ for i_,(sk_,hc_,hs_,tc_,ts_,lc_,ht_,e_) in enumerate((('#7a4a30','#d8d5d2','curl
     K['Se%d'%i_]=(sk_,hc_,hs_,tc_,ts_,lc_,ht_,'old sh=#f4f1ea '+e_)
 for i_,(sk_,hc_,hs_,tc_,ts_,lc_,ht_,e_) in enumerate((('#f3c9ac','#8a4b2c','long','#5a8a6a','sweater','#3a4a70',.98,''),('#c98f62','#1f1715','short','#6b5aa8','shirt','#3a3340',1.0,'mous'),('#7a4a30','#1b1312','bun','#e0a23c','dress','#a8452a',.98,''),('#f6cfb4','#c98a3c','side','#3f7fb8','hoodie','#30343f',1.05,'beard'),('#f5d2b2','#1f1a22','bob','#c86a7a','blazer','#3b4468',.94,'glasses'))):
     K['Wa%d'%i_]=(sk_,hc_,hs_,tc_,ts_,lc_,ht_,e_)
+
+# lesson 8: the supermarket
+_s=('#efc69e','#5a3a28','side','#f4f6f8','shirt','#2f3a55',1.05)
+K['Sam']=_s+('uApron ap=#2f8f5b mous sh=#f4f1ea',)          # tomatoes and cheese
+K['SamF']=_s+('uApron ap=#2f6fa8 hChef mous sh=#f4f1ea',)    # fish
+K['SamB']=_s+('uApron ap=#c86a9a hFlower mous sh=#f4f1ea',)  # flowers
+K['SamT']=_s[:3]+('#c8453c','shirt','#2f3a55',1.05,'uBow mous sh=#f4f1ea')  # till
+K['Ruth']=('#8a5636','#cfcac6','curly','#5b4a8c','blazer','#3a3358',.96,'old uScarf sc=#e8752a glasses sh=#5a2f3a')
+K['GraceD']=K['Grace'][:3]+('#d9604a','dress','#a8452a',.99,'')
+K['ArminD']=K['Armin'][:7]+('uBand',)
+for n_,v_ in dict(Cu1=('#f3ccb2','#b9b4b0','short','#3f7fb8','sweater','#3a3a48',1.07,'beard sh=#6b4a34'),Cu2=('#e2ad84','#2b1d18','pony','#2f9a7a','tee','#46506e',.97,'sh=#f4f1ea'),Cu3=('#f5d2b2','#1f1a22','bob','#e0a23c','hoodie','#2f3a55',.94,'glasses'),Cu4=('#7a4a30','#1b1312','curlys','#6b5aa8','shirt','#30343f',1.09,'glasses'),Baby=('#eab98f','#4a2c20','tousle','#ffd84d','tee','#ffffff',.55,'')).items(): K[n_]=v_
+K['ArminAp']=K['Armin'][:7]+('uBand uApron ap=#2f8f5b',)
+POSES['hair']=((66,-572),(-86,-198))

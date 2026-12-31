@@ -6,9 +6,10 @@ V.update(Grace='af_aoede',Black='am_onyx',Hanna='af_bella',Liam='bm_lewis')
 V.update(Mary='af_sarah')  # lesson 5: Hanna's mother
 V.update(Dora='bf_isabella',Station='af_nova')  # lesson 6
 V.update(Tom='am_puck',Walter='bm_george',Nora='bf_emma',Bea='af_sarah')  # lesson 7
+V.update(Sam='bm_lewis',Ruth='af_nova')  # lesson 8
 CROWD=('am_fenrir','bf_emma','bm_george','af_sarah')   # speaker Class: four voices at once
 V['Class']=CROWD[0]
-PT=dict(Walter=.93,Nora=.95,Bea=.9,Mary=.92,Black=.96,Dora=.93)
+PT=dict(Walter=.93,Nora=.95,Bea=.9,Ruth=.91,Mary=.92,Black=.96,Dora=.93)
 C=[('Turkey','Turkish'),('the UK','British'),('Ireland','Irish'),('Italy','Italian'),('Germany','German'),('Poland','Polish'),('Sweden','Swedish'),('Portugal','Portuguese'),('Greece','Greek'),('Spain','Spanish'),('Russia','Russian'),('Japan','Japanese'),('China','Chinese'),('India','Indian'),('Vietnam','Vietnamese'),('Egypt','Egyptian'),('Nigeria','Nigerian'),('Australia','Australian'),('the US','American'),('Mexico','Mexican'),('Brazil','Brazilian'),('Argentina','Argentinian'),('Colombia','Colombian')]
 DW='zero one two three four five six seven eight nine'.split()
 def speak(x):
@@ -38,7 +39,7 @@ k=Kokoro('model.onnx','voices.bin')
 os.makedirs('a',exist_ok=True);t=0.6;SR=24000;prev=None;parts=[]
 for i,s in enumerate(segs):
     v=V[s['spk']];gb=v[0]=='b'
-    say=s['text'].strip('"').replace('Leila','Layla').replace('Bea','Bee').replace(': ty.',': tee.').replace('short: ty','short: tee').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!').replace('Café','Cafay').replace('café','cafay');say=speak(say)
+    say=s['text'].strip('"').replace('Leila','Layla').replace('Bea','Bee').replace(': ty.',': tee.').replace('short: ty','short: tee').replace('He\'s... he\'s','He\'s, he\'s').replace("I'm...","I'm").replace('Shh!','Shhh!').replace('Café','Cafay').replace('café','cafay').replace('Your...','Your,');say=speak(say)
     sp=0.76 if s['spk']=='N' else 0.7 if re.search(r'\b[A-Z]-[A-Z]-',s['text']) else 0.8
     pt=PT.get(s['spk'],1)   # deeper voice for old people: below 1
     cf='a/'+hashlib.md5((f'{v}|{sp}|{say}'+(f'|{pt}' if pt!=1 else '')).encode()).hexdigest()+'.npy'   # lines that did not change are not spoken again

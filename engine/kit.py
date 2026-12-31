@@ -91,7 +91,7 @@ def quiz(c,b,r,t):
         g=back((t-r['a']-.5-i*.2)/.35)
         if g<=0: continue
         c.save();c.translate(1330,390+i*190);w=1.04 if dn and i==an else 1;c.scale(g*w,g*w);cl='#ffffff' if not dn else ('#2f9e63' if i==an else '#efe6d2')
-        rr(c,-460,-68,920,156,40,'#1c2340',.13);rr(c,-460,-78,920,156,40,cl);tc='#1d2b45' if not dn else ('#ffffff' if i==an else '#b0a898');ell(c,-385,0,42,42,'#ffd84d' if not dn or i==an else '#e2d8c2');T(c,'ABC'[i],-385,17,48,'#1d2b45' if not dn or i==an else '#b0a898');z_=76 if len(o)<16 else 60 if len(o)<22 else 40;T(c,o,45,z_*.34,z_,tc);c.restore()
+        rr(c,-460,-68,920,156,40,'#1c2340',.13);rr(c,-460,-78,920,156,40,cl);tc='#1d2b45' if not dn else ('#ffffff' if i==an else '#b0a898');ell(c,-385,0,42,42,'#ffd84d' if not dn or i==an else '#e2d8c2');T(c,'ABC'[i],-385,17,48,'#1d2b45' if not dn or i==an else '#b0a898');z_=76 if len(o)<16 else 60 if len(o)<25 else 40;T(c,o,45,z_*.34,z_,tc);c.restore()
     if not dn:
         t1=S[r['seg'][-2]]['t1'];u=(t-t1)/(z['t0']-t1-.05)
         if u>0: bar(c,900,945,840,u);T(c,str(max(1,math.ceil((1-u)*4))),1800,985,72,'#e0483c')
