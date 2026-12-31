@@ -45,7 +45,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 39 | Learn Seasons and Future Plans with a Story \| A1 English #39 | Will Armin leave the school? | to do |
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
 
-Outside the course: Armin_S_01 (clothes, a job interview in pyjamas) is planned for 2027-01-01. It is a test video of the main chat (see GUIDE.md); lesson 9 comes on 2027-01-05.
+Outside the course: Armin_S_01 (clothes, a job interview in pyjamas) is uploaded and scheduled for 2027-01-01 (video 8DRFlsjQMzg). It is a test video of the main chat (see GUIDE.md); lesson 9 comes on 2027-01-05.
 
 Lesson 2: its online test is online since 27 December 2026.
 Lesson 3: its online test is online since 28 December 2026.
