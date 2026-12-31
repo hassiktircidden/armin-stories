@@ -3,13 +3,14 @@
 YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool brand id 9296421, time zone Europe/Istanbul.
 One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
 
-## Reserve: 5 finished lessons always waiting (owner's decision, 31 December 2026; before that it was 3)
-If something breaks, the channel must still have videos for 5 days. This is newer than any older text that says to stop at 3 waiting lessons or to make only one a night.
-- Waiting = uploaded as private, all checks passed, a future date confirmed in the workflow log. Drafts and unchecked videos do not count.
-- One lesson goes public every day at 16:00, so 6 must be waiting at the end of each run; then 5 are left after 16:00. Today's video counts as waiting until 16:00, a story outside the course (Armin_S_NN) counts too.
-- At the start of the run count the waiting lessons. 6 or more: make none. 5: make one. 4 or fewer: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started. Never more than two a night.
-- Still ONE lesson public per day: each new lesson gets its own next free day, never two on one day. The reserve is no reason for lower quality. If time or usage does not carry a proper second lesson, finish the first, leave the second as a draft and say so.
-- Every report says how many lessons are waiting and until which date they last. Fewer than 5 after 16:00: say it at the top, with the reason.
+## Reserve: 1 finished lesson waiting (owner's decision, 31 December 2026, 23:08; before that it was 5 for a few minutes, and 3 since 28 December)
+His reason: many videos at once might look to YouTube like simple content made by AI. This is newer than any other text about 3, 4, 5 or 6 waiting lessons.
+- Waiting = uploaded as private, all checks passed, a future date confirmed in the workflow log. Drafts and unchecked videos do not count. A story outside the course (Armin_S_NN) counts.
+- One lesson goes public every day at 16:00. At the end of a run 2 must be waiting (today's and tomorrow's); then 1 is left after 16:00.
+- At the start of the run count the waiting lessons, today's included until 16:00. 2 or more: make none, only report. 1: make one. 0: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started.
+- Videos that are already uploaded stay as they are; the reserve gets smaller by itself, one a day. Never delete or unschedule them for this rule.
+- Still ONE lesson public per day, never two on one day. Use the time that is saved for a better story and better checks. If a proper lesson is not possible, leave a draft and say so.
+- Every report says how many lessons are waiting and until which date they last. None left after 16:00: say it at the top, with the reason.
 
 ## What every episode must be
 - PRIORITY (owner's decision, 27 December 2026): teaching comes first. The aim is that a beginner really learns something in every lesson. The drawing style stays 2D: no 3D, do not suggest it again. Small picture improvements are welcome, but never at the cost of the lesson, the story or a clean result. When time or usage is short, spend it on script, clear teaching and checks.
