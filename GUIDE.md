@@ -3,13 +3,13 @@
 YouTube channel: Armin's English Stories (@ArminsEnglishStories). Metricool brand id 9296421, time zone Europe/Istanbul.
 One episode per day, in the order of PLAN.md. This repo is PUBLIC: never add personal data, textbooks or textbook names.
 
-## Reserve: at least 3 finished lessons always waiting (owner's decision, 28 December 2026)
-If something breaks, the channel must still have videos for 3 days. This is newer than any older text that says to stop at 3 waiting lessons or to make only one a night.
+## Reserve: 5 finished lessons always waiting (owner's decision, 31 December 2026; before that it was 3)
+If something breaks, the channel must still have videos for 5 days. This is newer than any older text that says to stop at 3 waiting lessons or to make only one a night.
 - Waiting = uploaded as private, all checks passed, a future date confirmed in the workflow log. Drafts and unchecked videos do not count.
-- One lesson goes public every day at 16:00, so 4 must be waiting at the end of each night run; then 3 are left after 16:00.
-- At the start of the run count the waiting lessons. 4 or more: make none. 3: make one. 2 or fewer: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started. Never more than two a night.
+- One lesson goes public every day at 16:00, so 6 must be waiting at the end of each run; then 5 are left after 16:00. Today's video counts as waiting until 16:00, a story outside the course (Armin_S_NN) counts too.
+- At the start of the run count the waiting lessons. 6 or more: make none. 5: make one. 4 or fewer: make two, one completely finished (uploaded, scheduled, PLAN.md pushed) before the second is started. Never more than two a night.
 - Still ONE lesson public per day: each new lesson gets its own next free day, never two on one day. The reserve is no reason for lower quality. If time or usage does not carry a proper second lesson, finish the first, leave the second as a draft and say so.
-- Every report says how many lessons are waiting and until which date they last. Fewer than 3 after 16:00: say it at the top, with the reason.
+- Every report says how many lessons are waiting and until which date they last. Fewer than 5 after 16:00: say it at the top, with the reason.
 
 ## What every episode must be
 - PRIORITY (owner's decision, 27 December 2026): teaching comes first. The aim is that a beginner really learns something in every lesson. The drawing style stays 2D: no 3D, do not suggest it again. Small picture improvements are welcome, but never at the cost of the lesson, the story or a clean result. When time or usage is short, spend it on script, clear teaching and checks.
@@ -36,6 +36,7 @@ If something breaks, the channel must still have videos for 3 days. This is newe
   2. A small new question or a small step towards the answer in every chapter, so that nobody can guess the end after one minute. The question must be worth it for adults (money, love, a mistake, a job), not only a lost thing: lessons 1, 5 and 6 already look for something or somebody.
   3. At least three funny moments that work by the picture alone, for beginners who do not catch every word: a misunderstanding, the wrong person, a serious face in a silly situation, something that comes back later at the worst moment. Humour for adults, never at the cost of a country, a body or an illness; no shouting, no slapstick for small children.
   4. The end surprises, is fair (a hint was visible before) and is funny or warm. No spoiler in title, cover, chapters or description.
+  0. CHOOSE THE IDEA (owner's decision, 31 December 2026; he now has more usage, and it goes into better videos, not more videos): before any script write at least 4 clearly different story ideas for the topic, two lines each: the comic situation that is visible in the first picture, the big question, the end. Give each 1 to 5 points for: funny without words, wanting to know the end, how naturally the target words come, how different it is from the last 5 lessons. Take the best one and write the list with the points and the reason in notes.txt. An unused good idea may be kept for later.
   5. Before making the voice, write three different ends and take the one that nobody expects. The lesson comes first: the funny moments use the target words.
 - NO TEMPLATE STORIES. Read the scripts of the last episodes first. Change the place, the kind of problem, the structure and the ending. YouTube may refuse to pay for repetitive, mass-produced videos, and viewers get bored. Do not repeat "Armin asks person after person the same question".
 - VIEWERS MUST SEE THAT THIS IS A COURSE, not random stories (owner's wish, 27 December 2026). In every episode: (1) after the opening scene, about 5 seconds, a card "Lesson N of 40", the topic and the grammar, SPOKEN and not silent (see OPENING); (2) the story really teaches the topic: every key word is said clearly, shown as a picture or label, and used in at least 3 different situations; (3) after the story the "Today you learned" card; (4) at the end the next lesson and its topic; (5) the block "LESSON N OF 40" in the description and in the translations, and "Lesson N of 40" in the comment, as in episode 1. Words from earlier lessons come back. Say "course" and "lesson"; never name or hint at a textbook or publisher.
@@ -102,6 +103,9 @@ The owner found these mistakes himself in lesson 1 and was sad about it. He must
 5. Is any sign, word or face cut off or covered?
 6. Would a beginner of 15, 40 or 65 know in 3 seconds what he will learn?
 Fix every "no" and look again. In the report, write one line: what this last look found and what was fixed.
+
+## Second full check of the finished file (owner's decision, 31 December 2026, no exceptions)
+After the last look, go through the FINISHED mp4 once more from the first to the last second, as a viewer: one frame for every spoken line (`python3 ep.py sheet` for the times, or ffmpeg from the mp4), at a size where faces and labels can be read, and engine/listen.py for every line of sound. Look for: a label over a face, black or empty areas, cut heads, words outside their box, wrong person speaking, picture and sentence that do not match, letters read one by one, missing translations. Fix every find, build again and check the changed places in the new file. In notes.txt write what was found; in the report one line. If usage does not carry this check, the video is not finished and is not uploaded.
 
 ## Publishing
 1. Copy the mp4, jpg, srt, Translations.txt, Description.txt and Comment.txt files to videos/, the sources (script.txt, ep.py, mix.py, thumb.py, tr.txt) to episodes/NN, and changed engine files to engine/. Commit and push to main.
