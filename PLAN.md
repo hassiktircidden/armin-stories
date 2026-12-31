@@ -9,9 +9,9 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 03 | Learn Nationalities and We are / They are with a Story \| A1 English #3 | Why does the team carry two flags? | planned 2026-12-29 |
 | 04 | Learn Names, Emails and Phone Numbers with a Story \| A1 English #4 | A message goes to the wrong number | planned 2026-12-30 |
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | planned 2026-12-31 |
-| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-01 |
-| 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | planned 2027-01-02 |
-| 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | planned 2027-01-03 |
+| 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-02 |
+| 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | planned 2027-01-03 |
+| 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | planned 2027-01-04 |
 | 09 | Learn Places in Town and There is / There are with a Story \| A1 English #9 | Where is the X on the map? | to do |
 | 10 | Learn Rooms and Is there? / Are there? with a Story \| A1 English #10 | What is wrong with this cheap flat? | to do |
 | 11 | Learn Adjectives for Places with a Story \| A1 English #11 | Is the hotel in the brochure real? | to do |
@@ -44,6 +44,8 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 38 | Learn Going to with a Story \| A1 English #38 | Who is the surprise party for? | to do |
 | 39 | Learn Seasons and Future Plans with a Story \| A1 English #39 | Will Armin leave the school? | to do |
 | 40 | Learn Invitations with a Story \| A1 English #40 | What is Rosa's last invitation? | to do |
+
+Outside the course: Armin_S_01 (clothes, a job interview in pyjamas) is planned for 2027-01-01. It is a test video of the main chat (see GUIDE.md); lesson 9 comes on 2027-01-05.
 
 Lesson 2: its online test is online since 27 December 2026.
 Lesson 3: its online test is online since 28 December 2026.

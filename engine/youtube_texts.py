@@ -1,5 +1,5 @@
 """Adds subtitles and translated titles to published episodes. Runs in GitHub Actions; standard library only.
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt; on a public video it only adds the 'how it is made' line (NOTE) when nothing else in the description differs. A public video listed in videos/refresh.json (only after the owner said yes) also gets a new title and description. A private video listed in videos/schedule.json gets that publishing time. It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. It never changes tags; title and description only while a video is still private, from videos/titles.json and videos/*_Description.txt; on a public video it only adds the 'how it is made' line (NOTE) when nothing else in the description differs. A public video listed in videos/refresh.json (only after the owner said yes) also gets a new title and description. A private video listed in videos/schedule.json gets that publishing time, also when it had another one (change schedule.json to move a video). It deletes a video only if its id is in videos/remove.json (put there only after the owner said yes) and it is still private. A new public video gets one comment from the channel (videos/*_Comment.txt)."""
 import datetime,json,os,re,sys,uuid,urllib.request,urllib.parse,urllib.error
 CHANNEL='UCn3cuchUkci6yH4kQJkO53w'
 API='https://www.googleapis.com/youtube/v3/'
@@ -87,15 +87,17 @@ def main():
                 if not t['title'].startswith('OLD VERSION'): call('PUT','videos',dict(id=v['id'],snippet=dict({k:t[k] for k in('description','tags','categoryId','defaultLanguage','defaultAudioLanguage') if k in t},title=old[:100])),part='snippet');print(v['id']+': old version, renamed')
             except ApiError as e: bad+=1;print(v['id']+f': HOLD ERROR {e}')
             continue
-        s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English (?:Course )?#(\d+)',s['title'])
-        if not m: continue
-        pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}';vid=v['id'];changed=False;st=v.get('status',{})
-        if st.get('privacyStatus')=='public': eps.append((m.group(1),int(m.group(2)),vid))
+        s=v['snippet'];m=re.search(r'\b(A1|A2|B1|B2) English (?:Course )?#(\d+)',s['title']);sp=[k for k,t in names.items() if k.startswith('Armin_S_') and t==s['title']]
+        if not m and not sp: continue
+        # Armin_S_NN: a story outside the course, no lesson number; it is recognised by its exact title in titles.json and never goes into the course playlist
+        pre=f'Armin_{m.group(1)}_{int(m.group(2)):02d}' if m else sp[0];named=lambda w:bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',w)) if m else w==s['title'];vid=v['id'];changed=False;st=v.get('status',{})
+        if m and st.get('privacyStatus')=='public': eps.append((m.group(1),int(m.group(2)),vid))
         try:
             if st.get('privacyStatus')=='private' and pre in plan:
-                if st.get('publishAt'): print(f'{pre}: already scheduled for {st["publishAt"]}')
+                when=datetime.datetime.fromisoformat(plan[pre]).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                if st.get('publishAt')==when: print(f'{pre}: already scheduled for {st["publishAt"]}')
                 else:
-                    when=datetime.datetime.fromisoformat(plan[pre]).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                    if st.get('publishAt'): print(f'{pre}: new publishing time in schedule.json, was {st["publishAt"]}')
                     n={k:st[k] for k in('license','embeddable','publicStatsViewable','selfDeclaredMadeForKids') if k in st};n.update(privacyStatus='private',publishAt=when)
                     r=call('PUT','videos',dict(id=vid,status=n),part='status');print(f'{pre}: scheduled for {r.get("status",{}).get("publishAt")}')
             else: print(f'{pre}: {st.get("privacyStatus")}')
@@ -119,8 +121,8 @@ def main():
         except ApiError as e: bad+=1;print(f'{pre}: SUBTITLE ERROR {e}')
         try:
             f=os.path.join(ROOT,pre+'_Translations.txt');loc=dict(v.get('localizations') or {});want=names.get(pre) or s['title'];f=os.path.join(ROOT,pre+'_Description.txt');text=open(f,encoding='utf-8').read().strip() if os.path.exists(f) else s.get('description','')
-            ren=st.get('privacyStatus')=='private' and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want))
-            if st.get('privacyStatus')=='public' and pre in again and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and bool(re.search(rf'\b{m.group(1)} English (?:Course )?#{int(m.group(2))}$',want)): ren=True
+            ren=st.get('privacyStatus')=='private' and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and named(want)
+            if st.get('privacyStatus')=='public' and pre in again and (want!=s['title'] or text!=s.get('description','').strip()) and len(want)<=100 and len(text)<=4900 and named(want): ren=True
             elif st.get('privacyStatus')=='public' and NOTE in text and NOTE not in s.get('description','') and plain(text)==plain(s.get('description','')) and len(text)<=4900: ren=True;want=s['title']
             if ren: loc={};s['title']=want;s['description']=text
             f=os.path.join(ROOT,pre+'_Translations.txt')

@@ -1,0 +1,266 @@
+#0
+@open
+N: This is Ben. Today, he has a job interview on his computer.
+@top
+!0.2
+N: He is wearing a white shirt, a blue tie, and a black jacket. Perfect!
+@down
+!0.5
+N: And under the table?
+!0.7
+N: He is wearing yellow pyjamas. With ducks!
+@ask
+!0.3
+Ben: It's OK! The boss can't see my legs.
+!0.2
+N: Don't stand up, Ben. Please, don't stand up!
+@lcard
+!0.3
+Armin: Hello! I'm Armin. Today's story is about clothes. What is Ben wearing? Let's see!
+#1
+@kate
+!0.4
+N: It is five to nine. This is Kate, his wife.
+Kate: Ben! Where are your trousers?
+Ben: They're in the washing machine.
+Kate: But the interview is at nine o'clock!
+@plan
+!0.2
+Ben: No problem. Up here, I am a boss. Down here, I am a duck.
+@nina
+!0.4
+N: And this is Nina, their daughter. She is making toast.
+!0.2
+Nina: Dad! You're wearing ducks!
+Ben: Quiet, please! It's nine o'clock!
+#2
+@call
+!0.4
+Stone: Good morning, Mr Hill. I'm Miss Stone, from Sleep Well.
+Ben: Good morning, Miss Stone!
+Stone: What a nice tie!
+Ben: Thank you. It's new.
+@ready
+!0.2
+Stone: Mr Hill, are you always ready for work?
+Ben: Yes! Always.
+@teach1
+!0.6
+Armin: Stop the story! What is Ben wearing?
+@teach1a
+!0.3
+Armin: One thing: He is wearing a shirt. He is wearing a tie.
+!0.3
+Armin: And here? Two legs! He is wearing trousers. He is wearing pyjamas. No "a"!
+#3
+@cat
+!0.4
+N: Now, there is a cat under the table. And cats like ducks!
+!0.6
+Ben: Ha ha! Oh! Stop! Stop!
+@okay
+Stone: Stop? Mr Hill, is everything OK?
+Ben: Yes! Everything is perfect!
+@photo
+!0.3
+Stone: There is a photo behind you. Is that your family? Show me, please.
+!0.3
+N: Oh no. The photo is on the wall. And Ben can't stand up!
+@roll
+!0.4
+N: But his chair has wheels.
+!2.4
+Ben: Here! This is my family.
+@tea
+!0.2
+Stone: Very nice! One moment, please. My tea.
+!1.6
+N: Look. Miss Stone isn't standing up. Her chair has wheels, too!
+#4
+@wash
+!0.4
+Kate: Ben's trousers! They're clean. And they're...
+!0.7
+Kate: Oh no. They're very small!
+Nina: They're perfect. For the cat!
+@bell
+!1.4
+Armin: Good morning, Kate! Have you got some milk?
+!0.3
+Kate: Armin! You're wearing trousers!
+Armin: Yes. I am.
+Kate: Good. Give them to me!
+Armin: What?
+@skirt
+!0.6
+N: One minute later, Armin is wearing a long skirt. With flowers.
+Nina: Nice skirt, Armin!
+Armin: Thank you. And my milk?
+@under
+!0.4
+N: Now Ben has Armin's trousers. But they are under the table.
+Stone: Mr Hill? Where are you?
+Ben: One moment! My pen is on the floor!
+@leg
+!0.3
+N: One leg. Good. And now, the other leg...
+#5
+@toast
+!0.4
+N: But who is looking at the toast? Nobody!
+@alarm
+!1.3
+Nina: The toast! The toast!
+Kate: Everyone, out!
+@standup
+!0.3
+Stone: Is that a fire alarm? Go out, Mr Hill! Now!
+!0.3
+N: And Ben stands up.
+@street
+!1.0
+N: Now everyone is in the street. And everyone is looking at Ben.
+!0.2
+N: A black jacket. A blue tie. And yellow ducks!
+@behind
+!0.3
+N: And behind Ben? Armin, in a skirt.
+Armin: Good morning!
+@teach2
+!0.5
+Armin: Stop again! What are you wearing? I'm wearing a hoodie, and a skirt.
+@teach2a
+!0.3
+Armin: And you? What are you wearing today? Tell me!
+!4.5
+Armin: Very nice!
+@computer
+!0.5
+N: It is only toast. Everything is OK. But the computer is in Ben's hands. And it is open!
+#6
+@see
+!0.5
+Stone: Mr Hill. I can see the street. And I can see your legs.
+!0.8
+Stone: What are you wearing?
+@tell
+!0.8
+Ben: I'm wearing a shirt, a tie, and a jacket. And pyjamas. With ducks.
+@quiet
+!0.8
+N: Now it is very quiet.
+!0.6
+Stone: Turn around, please.
+@turn
+!1.8
+Stone: Mr Hill! Those are our ducks!
+Ben: Your ducks?
+@sleep
+!0.3
+Stone: Sleep Well! We make pyjamas!
+!0.3
+N: Look! The moon, the beds, the pyjamas. They are all behind her!
+@job
+!0.4
+Stone: You are ready for work, Mr Hill. The job is yours!
+!0.2
+Class: Hooray!
+@where
+!0.6
+Armin: And where are my trousers?
+!0.4
+Nina: The cat is sleeping on them.
+#7
+@monday
+!0.6
+N: It is Monday. It is Ben's first day at work.
+N: He is wearing a white shirt, a blue tie, a black jacket, and black trousers. Everything is perfect!
+@office
+!0.4
+N: He opens the door.
+!1.6
+N: Everyone is wearing pyjamas!
+@office2
+!0.5
+Stone: Good morning, Mr Hill! Where are your ducks?
+!0.3
+Ben: Oh no!
+#8
+@sum1
+!0.6
+N: Today you learned.
+N: He is wearing a shirt, a tie, and a jacket. One thing: a.
+@sum2
+!0.4
+N: He is wearing trousers. He is wearing pyjamas. No a.
+@sum3
+!0.4
+N: What are you wearing? I'm wearing a skirt!
+#9
+@say0
+!0.7
+Armin: Now you speak! Listen and repeat.
+@say1
+!0.4
+Armin: He is wearing a blue tie.
+!2.7
+Armin: He is wearing a blue tie.
+@say2
+!2.7
+Armin: Where are your trousers?
+!2.6
+Armin: Where are your trousers?
+@say3
+!2.6
+Armin: What are you wearing?
+!2.5
+Armin: What are you wearing?
+@say4
+!2.5
+Armin: I'm wearing a white shirt.
+!2.7
+Armin: I'm wearing a white shirt.
+@talk0
+!2.7
+Armin: Very good! Now I am the boss. Talk to me.
+@talk1
+!0.5
+Armin: Good morning! What's your name?
+@talk2
+!4.8
+Armin: Nice to meet you! And what are you wearing today?
+@talk3
+!5.2
+Armin: Very good! The job is yours!
+#10
+@quiz1
+N: Test time! Question one. What is Ben wearing under the table?
+!4.2
+N: He is wearing pyjamas.
+@quiz2
+N: Question two. What's the right sentence?
+!4.2
+N: He is wearing a tie.
+@quiz3
+N: Question three. Where are Ben's trousers?
+!4.2
+N: They're in the washing machine.
+@quiz4
+N: Question four. Armin is wearing a hoodie, and...?
+!4.2
+N: A skirt!
+@quiz5
+N: Question five. What does Sleep Well make?
+!4.2
+N: Pyjamas!
+@score
+N: How many points? Write your score in the comments!
+@bigtest
+!0.7
+Armin: Do you want more? Then do the big test! Twenty questions.
+!0.3
+Armin: It's free. The link is under the video.
+@end
+!0.8
+N: What are you wearing today? Tell us in the comments!
+N: Do you want to learn English step by step? Start with lesson one of our course.

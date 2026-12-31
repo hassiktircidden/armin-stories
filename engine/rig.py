@@ -87,7 +87,7 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if legs:
         if sit:
             for sg in(-1,1):
-                line(c,[(sg*40,-128),(sg*42,-14)],lc,40);foot(sg*42,-14,sg) if not(bandage and sg>0) else [rr(c,sg*42-24,-34,54,38,16,'#ffffff'),line(c,[(sg*42-18,-20),(sg*42+22,-12)],'#c9d3dc',4),line(c,[(sg*42-18,-8),(sg*42+22,-26)],'#c9d3dc',4),rr(c,sg*42-20,-60,40,34,6,'#ffffff')]
+                line(c,[(sg*40,-128),(sg*42,-14)],'#22262f' if 'half' in ex and sg<0 else lc,40);foot(sg*42,-14,sg) if not(bandage and sg>0) else [rr(c,sg*42-24,-34,54,38,16,'#ffffff'),line(c,[(sg*42-18,-20),(sg*42+22,-12)],'#c9d3dc',4),line(c,[(sg*42-18,-8),(sg*42+22,-26)],'#c9d3dc',4),rr(c,sg*42-20,-60,40,34,6,'#ffffff')]
         else:
             for sg in(-1,1):
                 sw=math.sin(t*7+(PI if sg>0 else 0))*34 if walk else 0
@@ -100,9 +100,10 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
                     line(c,[k,f],sk,27);line(c,[(k[0]+(f[0]-k[0])*.45,k[1]+(f[1]-k[1])*.45),f],tc,30);line(c,[(sg*27+dx,-215),(k[0],k[1]-14)],lc,48)
                 else: line(c,[(sg*27+dx,-215),k,f],lc,42)
                 foot(f[0],f[1],sg)
+    if legs and 'pat=' in ex and not hop and not walk: legpat(c,ex,sit,dx)
     c.translate(dx,drop+br)
     if sit and legs:
-        for sg in(-1,1): ell(c,sg*40,-222,32,27,shade(lc,1.12))
+        for sg in(-1,1): ell(c,sg*40,-222,32,27,shade('#22262f' if 'half' in ex and sg<0 else lc,1.12))
     hx0=face*7;hy=-498
     bob=math.sin(t*3.3+ph)*1.5+talk*3
     hd=lambda:(c.translate(hx0*.4,bob),c.translate(0,-425),c.rotate(math.sin(t*1.3+ph)*.018+(dance and math.sin(t*5+ph)*.07)),c.translate(0,425))
@@ -118,6 +119,10 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if hs=='bun': ell(c,0,-598,34,31,shade(hc,.9))
     if hs=='pony': c.save();c.translate(-60,-545);c.rotate(.35);ell(c,-22,48,27,72,shade(hc,.85));c.restore()
     c.restore()
+    if 'uSkirt' in ex and legs and not sit:
+        c.new_path();c.move_to(-60,-250);c.curve_to(-74,-170,-104,-90,-112,-26);c.curve_to(-50,-8,50,-8,112,-26);c.curve_to(104,-90,74,-170,60,-250);c.close_path();col(c,'#d9486e');c.fill()
+        for q in(-60,-20,20,60): line(c,[(q*.55,-230),(q*1.35,-26)],'#b93359',4,.6)
+        for i,(a_,b_) in enumerate(((-48,-196),(6,-206),(50,-180),(-22,-158),(28,-140),(-72,-118),(-30,-98),(18,-84),(70,-104),(-84,-52),(-46,-48),(0,-36),(46,-50),(86,-56))): [ell(c,a_+math.cos(k_*1.257)*8,b_+math.sin(k_*1.257)*8,7,7,'#ffffff' if i%2 else '#ffd84d') for k_ in range(5)];ell(c,a_,b_,5,5,'#e8752a')
     # skirt for dress
     if ts=='dress' and legs and not sit: poly(c,[(-58,-250),(58,-250),(88,-105),(-88,-105)],tc)
     if 'uGown' in ex and legs:
@@ -132,6 +137,8 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
         for q in range(4): ell(c,7,-370+q*42,3.5,3.5,'#ffffff',.8)
     if ts=='blazer':
         poly(c,[(-28,-417),(28,-417),(0,-300)],'#fbf6ee');line(c,[(-28,-417),(0,-300),(28,-417)],td,9);line(c,[(0,-300),(0,-206)],td,3)
+    if 'uTie' in ex: poly(c,[(-13,-404),(13,-404),(9,-380),(20,-318),(0,-296),(-20,-318),(-9,-380)],'#2f6fc4');line(c,[(-9,-380),(9,-380)],'#1d4f94',4);[line(c,[(-14,-346+q*16),(12,-356+q*16)],'#7fb0ea',4) for q in range(3)]
+    if 'pat=' in ex and 'pj' in ex: toppat(c,ex)
     if ts=='sweater':
         for q in(-340,-318): line(c,[(-74,q),(74,q)],shade(tc,1.22),8)
         line(c,[(-28,-414),(-12,-404),(12,-404),(28,-414)],td,8)
@@ -301,6 +308,22 @@ def person(c,name,x,y,s=1,face=0,pose='rest',mood='happy',talk=0.,t=0.,sit=False
     if item=='pizza':
         c.save();c.translate(hr[0]-4,hr[1]-16);c.rotate(-.5);poly(c,[(-30,-26),(30,-26),(0,42)],'#f4c04c');rr(c,-34,-36,68,16,8,'#c98540');ell(c,-8,-8,8,8,'#c8402f');ell(c,9,4,7,7,'#c8402f');c.restore()
     c.restore()
+def duck(c,x,y,s=1,f=1,cl='#ffffff'):
+    c.save();c.translate(x,y);c.scale(s*f,s);ell(c,0,0,17,11,cl);poly(c,[(-12,-4),(-24,-12),(-14,6)],cl);ell(c,12,-12,9,9,cl);poly(c,[(19,-15),(31,-10),(19,-7)],'#f08a24');ell(c,14,-14,2.2,2.2,'#1d2b45');c.restore()
+def motif(c,ex,x,y,i,s=1):
+    p=re.search(r'pat=(\w+)',ex).group(1);k=re.search(r'pc=(#\w{6})',ex);k=k.group(1) if k else '#ffffff'
+    if p=='duck': duck(c,x,y,.82*s,1 if i%2 else -1,k)
+    elif p=='dot': ell(c,x,y,8*s,8*s,k)
+    elif p=='moon': ell(c,x,y,11*s,11*s,k);ell(c,x+5*s,y-3*s,9*s,9*s,re.search(r'pg=(#\w{6})',ex).group(1))
+    elif p=='star': poly(c,[(x+math.sin(a*PI/5)*(13 if a%2==0 else 5.5)*s,y-math.cos(a*PI/5)*(13 if a%2==0 else 5.5)*s) for a in range(10)],k)
+    elif p=='heart': ell(c,x-5*s,y-3*s,6.5*s,6.5*s,k);ell(c,x+5*s,y-3*s,6.5*s,6.5*s,k);poly(c,[(x-11*s,y),(x+11*s,y),(x,y+13*s)],k)
+def legpat(c,ex,sit,dx=0):
+    for sg in((1,) if 'half' in ex else (-1,1)):
+        for i,y in enumerate((-108,-74,-40) if sit else (-196,-160,-124,-88,-52)): motif(c,ex,(41 if sit else 29+i*.7)*sg+(5 if i%2 else -5)+dx,y,i+(sg>0))
+def toppat(c,ex):
+    c.save();c.new_path();c.move_to(-30,-418);c.curve_to(-70,-412,-82,-396,-80,-360);c.line_to(-66,-206);c.curve_to(-40,-196,40,-196,66,-206);c.line_to(80,-360);c.curve_to(82,-396,70,-412,30,-418);c.close_path();c.clip()
+    for i in range(15): motif(c,ex,-52+(i%4)*36+(18 if (i//4)%2 else 0),-376+(i//4)*46,i)
+    c.restore()
 def T_(c,s,x,y,z,h):
     c.select_font_face('Poppins',0,1);c.set_font_size(z);e=c.text_extents(s);col(c,h);c.move_to(x-e[4]/2,y);c.show_text(s)
 def hash_(n): return sum((i+3)*ord(ch)*7 for i,ch in enumerate(n))
@@ -435,3 +458,18 @@ K['ArminD']=K['Armin'][:7]+('uBand',)
 for n_,v_ in dict(Cu1=('#f3ccb2','#b9b4b0','short','#3f7fb8','sweater','#3a3a48',1.07,'beard sh=#6b4a34'),Cu2=('#e2ad84','#2b1d18','pony','#2f9a7a','tee','#46506e',.97,'sh=#f4f1ea'),Cu3=('#f5d2b2','#1f1a22','bob','#e0a23c','hoodie','#2f3a55',.94,'glasses'),Cu4=('#7a4a30','#1b1312','curlys','#6b5aa8','shirt','#30343f',1.09,'glasses'),Baby=('#eab98f','#4a2c20','tousle','#ffd84d','tee','#ffffff',.55,'')).items(): K[n_]=v_
 K['ArminAp']=K['Armin'][:7]+('uBand uApron ap=#2f8f5b',)
 POSES['hair']=((66,-572),(-86,-198))
+
+# special story S01: the duck pyjamas
+YD='#ffcf3f'
+K['Ben']=('#f0c3a0','#6b3f26','side','#262d3d','blazer',YD,1.06,'uTie pat=duck sh=#d9604a')
+K['BenT']=K['Ben'][:5]+('#22262f',1.06,'uTie')
+K['Kate']=('#f3c9ac','#a8452a','bun','#2f8f6b','sweater','#3a4a70',.98,'')
+K['Nina']=('#f3c9ac','#8a4b2c','pony','#7d5fc0','tee','#4a6fa5',.84,'')
+K['Stone']=('#8a5636','#1b1312','bob','#a8325a','blazer','#a8d0ea',.98,'glasses')
+K['StoneP']=K['Stone'][:3]+('#a8d0ea','shirt','#a8d0ea',.98,'glasses pj pat=moon pc=#fff6d0 pg=#a8d0ea sh=#ffffff')
+K['ArminSk']=K['Armin'][:7]+('uSkirt',)
+for n_,sk_,hc_,hs_,cl_,p_,pc_,ht_,e_ in (('Pj1','#f6cfb4','#d9b25a','short','#d9604a','dot','#ffffff',1.05,'beard'),('Pj2','#e2ad84','#2b1d18','long','#8a6fd0','star','#ffd84d',.97,''),('Pj3','#c48a5e','#1f1715','side','#4fa57d','dot','#eaf6d0',1.03,'glasses'),('Pj4','#f5d2b2','#1f1a22','bob','#f29bb2','heart','#c8324e',.94,''),('Pj5','#7a4a30','#1b1312','curlys','#3f7fb8','star','#ffffff',1.08,''),('Pj6','#f0c9ae','#c9c4bd','bun','#f0a94a','dot','#ffffff',.95,'old')): K[n_]=(sk_,hc_,hs_,cl_,'shirt',cl_,ht_,f'{e_} pj pat={p_} pc={pc_} sh=#ffffff')
+K['BenH']=K['Ben'][:7]+('uTie half pat=duck sh=#d9604a',)
+POSES['lap']=((96,-268),(-96,-268))
+POSES['give2']=((150,-330),(-120,-230))
+POSES['hold2']=((62,-292),(-62,-292))

@@ -7,6 +7,7 @@ V.update(Mary='af_sarah')  # lesson 5: Hanna's mother
 V.update(Dora='bf_isabella',Station='af_nova')  # lesson 6
 V.update(Tom='am_puck',Walter='bm_george',Nora='bf_emma',Bea='af_sarah')  # lesson 7
 V.update(Sam='bm_lewis',Ruth='af_nova')  # lesson 8
+V.update(Ben='am_fenrir',Kate='af_sarah',Nina='af_jessica',Stone='bf_emma')  # special story S01
 CROWD=('am_fenrir','bf_emma','bm_george','af_sarah')   # speaker Class: four voices at once
 V['Class']=CROWD[0]
 PT=dict(Walter=.93,Nora=.95,Bea=.9,Ruth=.91,Mary=.92,Black=.96,Dora=.93)

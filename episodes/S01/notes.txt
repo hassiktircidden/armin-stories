@@ -1,0 +1,12 @@
+Armin_S_01: "He Wears Pyjamas to a Job Interview... Then He Stands Up!" Test video outside the course, public 1 January 2027.
+Idea: shirt, tie and jacket on top, duck pyjamas under the table. Big question (first 25 seconds): will the boss see his legs? Steps: cat, photo on the wall, trousers too small, Armin's trousers, burnt toast, street. End: the boss makes pyjamas, the ducks are hers; twist on Monday: he comes in a suit and everyone wears pyjamas.
+Fair clue: the sign with the moon and the pyjamas are behind Miss Stone from her first picture.
+Other ends that were not used: the boss stands up and wears pyjamas too; Ben gets no job but sells ducks.
+New: engine/home.py (rooms, laptop, cat, washing machine, toaster, trousers, Sleep Well), characters Ben, Kate, Nina, Stone, Pj1-6, pyjama patterns in rig.py.
+Last look with the owner's eyes:
+1. Sound: every line heard by the machine check; one "Shh" was read as letters and became "Quiet, please!".
+2. Cover, title, card, description, comment and test page: all say clothes, no lesson number.
+3. Cover beside lessons 6 to 8: same badge and bubble, other scene, the joke is visible without reading.
+4. Links: test page answered 20 / 20 by the machine; course link is lesson 1.
+5. Not the same as earlier lessons: new family, new rooms, new music, new game (one thing "a", two legs no "a").
+6. No real brand, no real person, no children's show.

@@ -87,7 +87,7 @@ def caption(c,i,t):
             xx=960-lw[q]/2
             for w,d in l: k.select_font_face('Poppins',0,1);k.set_font_size(z);col(k,color(w));k.move_to(xx,y0+66+q*66);k.show_text(w);xx+=d+sp
         if s['spk']!='N':
-            nm=dict(Class='Everyone').get(s['spk'],s['spk']);k.set_font_size(32);d=k.text_extents(nm)[4];h=shade(rig.K[s['spk']][3],.72);rr(k,960-bw/2+26,y0-32,d+44,50,25,h);T(k,nm,960-bw/2+48+d/2,y0+4,32,'#ffffff')
+            nm=dict(Class='Everyone',Stone='Miss Stone').get(s['spk'],s['spk']);k.set_font_size(32);d=k.text_extents(nm)[4];h=shade(rig.K[s['spk']][3],.72);rr(k,960-bw/2+26,y0-32,d+44,50,25,h);T(k,nm,960-bw/2+48+d/2,y0+4,32,'#ffffff')
         CAP[i]=sf_
     c.set_source_surface(CAP[i],0,800+(1-ease((t-s['t0']+.2)/.18))*14);c.paint_with_alpha(ease((t-s['t0']+.2)/.18))
 def card(c,k,t0,t):
