@@ -11,7 +11,7 @@ The Title column gives the topic only; the real title follows the title rule in 
 | 05 | Learn Family Words with a Story \| A1 English #5 | Who is the man in the old photo? | planned 2026-12-31 |
 | 06 | Learn This, That, These, Those with a Story \| A1 English #6 | What hides in the lost property box? | planned 2027-01-01 |
 | 07 | Learn Numbers 1-100 with a Story \| A1 English #7 | What is the door code? | planned 2027-01-02 |
-| 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | to do |
+| 08 | Learn Shopping English with a Story \| A1 English #8 | How does Armin pay without his wallet? | planned 2027-01-03 |
 | 09 | Learn Places in Town and There is / There are with a Story \| A1 English #9 | Where is the X on the map? | to do |
 | 10 | Learn Rooms and Is there? / Are there? with a Story \| A1 English #10 | What is wrong with this cheap flat? | to do |
 | 11 | Learn Adjectives for Places with a Story \| A1 English #11 | Is the hotel in the brochure real? | to do |
@@ -51,6 +51,7 @@ Lesson 4: its online test is online since 28 December 2026.
 Lesson 5: its online test is online since 29 December 2026.
 Lesson 6: its online test is online since 30 December 2026.
 Lesson 7: its online test is online since 30 December 2026.
+Lesson 8: its online test is online since 31 December 2026.
 
 ## Target words (the story must cover them; own sentences only)
 - 02: doctor, nurse, teacher, pilot, farmer, taxi driver, office worker, football player. He is / She is, Is he? / Is she?, short forms.
