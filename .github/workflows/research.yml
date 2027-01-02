@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: python3 engine/research8.py
+      - run: python3 engine/research9.py
         env:
           YT_CLIENT_ID: 987225232000-doch0mkmc13q7e6qjjtbj97191jq8vl9.apps.googleusercontent.com
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
